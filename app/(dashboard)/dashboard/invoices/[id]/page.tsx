@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import { Download, ExternalLink, RotateCcw } from "lucide-react";
+import { Download, ExternalLink } from "lucide-react";
 
 import { PaymentDialog } from "@/components/crm/paymentDialog";
+import { SendInvoiceButton } from "@/components/crm/sendInvoiceButton";
 import {
   Dot,
   FieldLabel,
@@ -55,10 +56,7 @@ export default async function InvoiceDetailPage({
               <Download className="size-3.5" />
               Unduh PDF
             </Link>
-            <button type="button" className={btnGhost}>
-              <RotateCcw className="size-3.5" />
-              Kirim ulang
-            </button>
+            <SendInvoiceButton invoiceId={invoice.id} />
             <PaymentDialog
               invoiceId={invoice.id}
               invoiceNumber={invoice.number}

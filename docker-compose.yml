@@ -128,9 +128,15 @@ services:
     profiles:
       - cleanup
 
-networks:
-  ${COMPOSE_PROJECT_NAME}-app-network:
-    driver: bridge
+# Service memakai network default compose (`<project>_default`). Key map di
+# compose tidak menjalani interpolasi variabel, jadi nama seperti
+# `${COMPOSE_PROJECT_NAME}-app-network` ditolak schema. Bila suatu saat butuh
+# network bernama, taruh variabelnya di `name:`, bukan di key:
+#
+#   networks:
+#     app-network:
+#       name: ${COMPOSE_PROJECT_NAME}-app-network
+#       driver: bridge
 
 # PENTING: Batasi volume size (jika didukung driver)
 volumes:

@@ -20,40 +20,49 @@ import { crmRequest } from "@/lib/crm/client";
 import { idr } from "@/lib/crm/data";
 import { cn } from "@/lib/shadcn/utils";
 
-type Line = { id: number; description: string; detail: string; qty: number; price: number };
-
-const TAX_RATE = 0.11;
+type Line = { id: number; description: string; qty: number; price: number };
 
 /** Create-invoice form, persisted through /api/invoices. */
-export function InvoiceForm({ customers }: { customers: { id: string; name: string }[] }) {
+export function InvoiceForm({
+  customers,
+  taxPercent,
+  note: defaultNote,
+}: {
+  customers: { id: string; name: string }[];
+  taxPercent: number;
+  note: string;
+}) {
   const router = useRouter();
   const [customerId, setCustomerId] = useState(customers[0]?.id ?? "");
+  const [issueDate, setIssueDate] = useState(new Date().toISOString().slice(0, 10));
   const [dueDate, setDueDate] = useState(
     new Date(Date.now() + 14 * 86_400_000).toISOString().slice(0, 10),
   );
-  const [lines, setLines] = useState<Line[]>([
-    { id: 1, description: "Desain identitas merek", detail: "Logo utama, variasi, dan lockup", qty: 1, price: 15_000_000 },
-    { id: 2, description: "Revisi & finalisasi", detail: "2 putaran revisi, final file", qty: 1, price: 7_500_000 },
-  ]);
+  const [lines, setLines] = useState<Line[]>([{ id: 1, description: "", qty: 1, price: 0 }]);
   const [taxed, setTaxed] = useState(true);
-  const [note, setNote] = useState("Pembayaran ke BCA 1234567890 a.n. Santosa Studio.");
-  const [nextId, setNextId] = useState(3);
+  const [note, setNote] = useState(defaultNote);
+  const [nextId, setNextId] = useState(2);
   const [saving, setSaving] = useState(false);
 
+  const hasCustomer = customers.length > 0;
   const subtotal = lines.reduce((sum, line) => sum + line.qty * line.price, 0);
-  const tax = taxed ? Math.round(subtotal * TAX_RATE) : 0;
+  const tax = taxed ? Math.round(subtotal * (taxPercent / 100)) : 0;
   const total = subtotal + tax;
 
   const update = (id: number, patch: Partial<Line>) =>
     setLines((prev) => prev.map((line) => (line.id === id ? { ...line, ...patch } : line)));
 
   const submit = async (status: "Draft" | "Terkirim") => {
-    if (!customerId) {
-      toast.error("Pilih klien dulu.");
+    if (!hasCustomer) {
+      toast.error("Tambahkan klien dulu di menu Klien.");
       return;
     }
     if (lines.every((line) => !line.description.trim())) {
       toast.error("Isi minimal satu item invoice.");
+      return;
+    }
+    if (new Date(issueDate) > new Date(dueDate)) {
+      toast.error("Jatuh tempo tidak boleh sebelum tanggal terbit.");
       return;
     }
 
@@ -61,17 +70,36 @@ export function InvoiceForm({ customers }: { customers: { id: string; name: stri
     try {
       const invoice = await crmRequest<{ id: string }>("/api/invoices", "POST", {
         customerId,
+        issueDate: new Date(`${issueDate}T12:00:00`).toISOString(),
         dueDate: new Date(`${dueDate}T12:00:00`).toISOString(),
-        status,
+        status: "Draft",
         note,
         items: [
           ...lines
             .filter((line) => line.description.trim())
             .map((line) => ({ description: line.description, qty: line.qty, price: line.price })),
-          ...(tax > 0 ? [{ description: "PPN 11%", qty: 1, price: tax }] : []),
+          ...(tax > 0 ? [{ description: `PPN ${taxPercent}%`, qty: 1, price: tax }] : []),
         ],
       });
-      toast.success(status === "Draft" ? "Draft invoice disimpan." : "Invoice dikirim ke klien.");
+
+      if (status === "Terkirim") {
+        try {
+          const result = await crmRequest<{ sentTo: string }>(
+            `/api/invoices/${invoice.id}/send`,
+            "POST",
+          );
+          toast.success(`Invoice dikirim ke ${result.sentTo}.`);
+        } catch (error) {
+          toast.error(
+            `Draft tersimpan, tetapi email gagal: ${
+              error instanceof Error ? error.message : "coba lagi dari detail invoice."
+            }`,
+          );
+        }
+      } else {
+        toast.success("Draft invoice disimpan.");
+      }
+
       router.push(`/dashboard/invoices/${invoice.id}`);
       router.refresh();
     } catch (error) {
@@ -92,11 +120,21 @@ export function InvoiceForm({ customers }: { customers: { id: string; name: stri
             <Link href="/dashboard/invoices" className={btnGhost}>
               Batal
             </Link>
-            <button type="button" disabled={saving} className={btnGhost} onClick={() => submit("Draft")}>
+            <button
+              type="button"
+              disabled={saving || !hasCustomer}
+              className={btnGhost}
+              onClick={() => submit("Draft")}
+            >
               {saving ? <Loader2 className="size-3.5 animate-spin" /> : null}
               Simpan draft
             </button>
-            <button type="button" disabled={saving} className={btnPrimary} onClick={() => submit("Terkirim")}>
+            <button
+              type="button"
+              disabled={saving || !hasCustomer}
+              className={btnPrimary}
+              onClick={() => submit("Terkirim")}
+            >
               <Send className="size-3.5" />
               Kirim invoice
             </button>
@@ -104,24 +142,48 @@ export function InvoiceForm({ customers }: { customers: { id: string; name: stri
         }
       />
 
+      {hasCustomer ? null : (
+        <div className="rounded-lg border border-amber-400/30 bg-amber-400/10 px-4 py-3 text-[11.5px] text-amber-200">
+          Belum ada klien di workspace ini.{" "}
+          <Link href="/dashboard/clients" className="font-semibold underline underline-offset-2">
+            Tambah klien dulu
+          </Link>
+          .
+        </div>
+      )}
+
       <div className="grid gap-3 xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
         <div className="space-y-3">
           <Panel>
             <PanelHead title="Klien & tanggal" hint="wajib" />
-            <PanelBody className="grid gap-3 sm:grid-cols-2">
+            <PanelBody className="grid gap-3 sm:grid-cols-3">
               <label className="flex flex-col gap-1.5">
                 <FieldLabel>Klien</FieldLabel>
                 <select
                   value={customerId}
                   onChange={(event) => setCustomerId(event.target.value)}
                   className={fieldCls}
+                  disabled={!hasCustomer}
                 >
-                  {customers.map((customer) => (
-                    <option key={customer.id} value={customer.id}>
-                      {customer.name}
-                    </option>
-                  ))}
+                  {customers.length === 0 ? (
+                    <option value="">Belum ada klien</option>
+                  ) : (
+                    customers.map((customer) => (
+                      <option key={customer.id} value={customer.id}>
+                        {customer.name}
+                      </option>
+                    ))
+                  )}
                 </select>
+              </label>
+              <label className="flex flex-col gap-1.5">
+                <FieldLabel>Tanggal terbit</FieldLabel>
+                <input
+                  type="date"
+                  value={issueDate}
+                  onChange={(event) => setIssueDate(event.target.value)}
+                  className={cn(fieldCls, "[color-scheme:dark]")}
+                />
               </label>
               <label className="flex flex-col gap-1.5">
                 <FieldLabel>Jatuh tempo</FieldLabel>
@@ -145,7 +207,7 @@ export function InvoiceForm({ customers }: { customers: { id: string; name: stri
                   onClick={() => {
                     setLines((prev) => [
                       ...prev,
-                      { id: nextId, description: "", detail: "", qty: 1, price: 0 },
+                      { id: nextId, description: "", qty: 1, price: 0 },
                     ]);
                     setNextId((id) => id + 1);
                   }}
@@ -200,6 +262,7 @@ export function InvoiceForm({ customers }: { customers: { id: string; name: stri
                 rows={3}
                 value={note}
                 onChange={(event) => setNote(event.target.value)}
+                placeholder="Instruksi pembayaran, rekening, atau syarat."
                 className={cn(fieldCls, "h-auto py-2")}
               />
             </PanelBody>
@@ -222,7 +285,7 @@ export function InvoiceForm({ customers }: { customers: { id: string; name: stri
                     onChange={(event) => setTaxed(event.target.checked)}
                     className="size-3.5 accent-[#0A84FF]"
                   />
-                  PPN 11%
+                  PPN {taxPercent}%
                 </span>
                 <span className="font-medium text-white">{idr(tax)}</span>
               </label>
@@ -235,8 +298,8 @@ export function InvoiceForm({ customers }: { customers: { id: string; name: stri
 
           <Panel>
             <PanelBody className="py-3 text-[10.5px] leading-relaxed text-white/35">
-              Invoice tersimpan sebagai draft sebelum dikirim. Klien bisa menandatangani lewat link
-              publik tanpa akun.
+              Invoice tersimpan sebagai draft, lalu dikirim ke email klien lewat Resend. Email
+              berisi tautan publik agar klien bisa melihat dan menyimpan PDF tanpa akun.
             </PanelBody>
           </Panel>
         </div>

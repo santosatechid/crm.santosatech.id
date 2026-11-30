@@ -33,12 +33,29 @@ export function formatRelative(value: Date | string | null | undefined): string 
 }
 
 /** Invoice number for the current year, e.g. INV-2026-0150. */
-export function nextInvoiceNumber(lastNumber: string | undefined, year = new Date().getFullYear()): string {
-  const match = lastNumber?.match(/-(\d+)$/);
+export function nextInvoiceNumber(
+  lastNumber: string | undefined,
+  year = new Date().getFullYear(),
+  prefix = "INV-{tahun}-{urut}",
+): string {
+  const match = lastNumber?.match(/(\d+)\s*$/);
   const next = match ? Number(match[1]) + 1 : 1;
-  return `INV-${year}-${String(next).padStart(4, "0")}`;
+  const sequence = String(next).padStart(4, "0");
+  const template = prefix.includes("{urut}") ? prefix : `${prefix}-{urut}`;
+  return template.replaceAll("{tahun}", String(year)).replaceAll("{urut}", sequence);
 }
 
 export function invoiceTotal(items: { qty: number; price: number }[]): number {
   return items.reduce((sum, item) => sum + item.qty * item.price, 0);
+}
+
+/** Two-letter avatar label from a company name: "PT Contoh Jaya" → "PC". */
+export function formatInitials(name: string): string {
+  return name
+    .split(" ")
+    .filter(Boolean)
+    .map((part) => part[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
 }

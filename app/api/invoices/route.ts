@@ -45,26 +45,40 @@ export async function POST(request: Request) {
       return Response.json({ success: false, message: "Klien tidak ditemukan" }, { status: 404 });
     }
 
+    const workspace = await prisma.client.findUnique({
+      where: { id: clientId },
+      select: { invoicePrefix: true },
+    });
+    const prefix = workspace?.invoicePrefix ?? "INV-{tahun}-{urut}";
+
     const last = await prisma.invoice.findFirst({
       where: { workspaceId: clientId },
       orderBy: { createdAt: "desc" },
       select: { number: true },
     });
-    const number = input.number?.trim() || nextInvoiceNumber(last?.number);
+    let number = input.number?.trim() || nextInvoiceNumber(last?.number, undefined, prefix);
 
-    const invoice = await prisma.invoice.create({
-      data: {
-        workspaceId: clientId,
-        customerId: input.customerId,
-        number,
-        issueDate: input.issueDate ? new Date(input.issueDate) : new Date(),
-        dueDate: new Date(input.dueDate),
-        status: input.status,
-        note: input.note,
-        items: input.items,
-      },
-    });
+    const data = {
+      workspaceId: clientId,
+      customerId: input.customerId,
+      issueDate: input.issueDate ? new Date(input.issueDate) : new Date(),
+      dueDate: new Date(input.dueDate),
+      status: input.status,
+      note: input.note,
+      items: input.items,
+    };
 
-    return Response.json({ success: true, data: invoice }, { status: 201 });
+    // Nomor bisa bentrok saat dua orang menyimpan hampir bersamaan: coba
+    // urutan berikutnya sebelum menyerahkan error unique ke klien.
+    for (let attempt = 0; ; attempt += 1) {
+      try {
+        const invoice = await prisma.invoice.create({ data: { ...data, number } });
+        return Response.json({ success: true, data: invoice }, { status: 201 });
+      } catch (error) {
+        const unique = (error as { code?: unknown }).code === "P2002";
+        if (attempt >= 2 || unique === false || input.number?.trim()) throw error;
+        number = nextInvoiceNumber(number, undefined, prefix);
+      }
+    }
   });
 }

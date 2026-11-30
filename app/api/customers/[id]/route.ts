@@ -2,6 +2,7 @@ import { z } from "zod";
 
 import { prisma } from "@/services/prisma";
 import { withWorkspace, parseJson } from "@/lib/crm/route";
+import { formatInitials } from "@/lib/crm/format";
 
 const updateSchema = z.object({
   name: z.string().trim().min(2).optional(),
@@ -27,7 +28,11 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ id
       return Response.json({ success: false, message: "Klien tidak ditemukan" }, { status: 404 });
     }
 
-    const customer = await prisma.customer.update({ where: { id }, data: parsed.data });
+    const data = parsed.data.name
+      ? { ...parsed.data, initials: formatInitials(parsed.data.name) }
+      : parsed.data;
+
+    const customer = await prisma.customer.update({ where: { id }, data });
     return Response.json({ success: true, data: customer });
   });
 }

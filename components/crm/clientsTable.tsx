@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
 
 import { Initials, Pill, Td, Th, btnGhost, fieldCls } from "@/components/crm/primitives";
+import { EditCustomerDialog } from "@/components/crm/editCustomerDialog";
 import { RowActions } from "@/components/crm/rowActions";
 import { idrShort, type Client } from "@/lib/crm/data";
 import { cn } from "@/lib/shadcn/utils";
@@ -22,6 +23,7 @@ export function ClientsTable({ clients }: { clients: Client[] }) {
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState("Semua");
   const [sort, setSort] = useState<Sort>("recent");
+  const [editing, setEditing] = useState<Client | null>(null);
 
   const rows = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -143,7 +145,7 @@ export function ClientsTable({ clients }: { clients: Client[] }) {
                   <Td className="text-right">
                     <RowActions
                       detailHref={`/dashboard/clients/${client.id}`}
-                      editHref={`/dashboard/clients/${client.id}`}
+                      extra={[{ label: "Edit", onClick: () => setEditing(client) }]}
                       deletePath={`/api/customers/${client.id}`}
                       ariaLabel={`Aksi ${client.name}`}
                     />
@@ -162,23 +164,14 @@ export function ClientsTable({ clients }: { clients: Client[] }) {
         </div>
         <div className="flex items-center justify-between border-t border-white/[0.06] px-4 py-2 text-[10.5px] text-white/35">
           <span>
-            Menampilkan {rows.length} dari 128 klien
+            Menampilkan {rows.length} dari {clients.length} klien
           </span>
-          <div className="flex items-center gap-1">
-            {["‹", "1", "2", "3", "…", "12", "›"].map((p, i) => (
-              <span
-                key={`${p}-${i}`}
-                className={cn(
-                  "flex size-6 items-center justify-center rounded border border-white/[0.08]",
-                  p === "1" ? "bg-white/[0.09] text-white" : "text-white/40",
-                )}
-              >
-                {p}
-              </span>
-            ))}
-          </div>
         </div>
       </div>
+
+      {editing ? (
+        <EditCustomerDialog client={editing} onClose={() => setEditing(null)} />
+      ) : null}
     </div>
   );
 }

@@ -2,6 +2,7 @@ import { z } from "zod";
 
 import { prisma } from "@/services/prisma";
 import { withWorkspace, parseJson } from "@/lib/crm/route";
+import { formatInitials } from "@/lib/crm/format";
 
 const createSchema = z.object({
   name: z.string().trim().min(2, "Nama klien minimal 2 karakter"),
@@ -31,14 +32,7 @@ export async function POST(request: Request) {
     if (parsed.response) return parsed.response;
     const input = parsed.data;
 
-    const initials =
-      input.initials?.toUpperCase() ||
-      input.name
-        .split(" ")
-        .map((part) => part[0])
-        .join("")
-        .slice(0, 2)
-        .toUpperCase();
+    const initials = input.initials?.toUpperCase() || formatInitials(input.name);
 
     const customer = await prisma.customer.create({
       data: {

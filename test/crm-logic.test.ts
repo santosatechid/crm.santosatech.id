@@ -1,7 +1,8 @@
 import { describe, expect, it } from "bun:test";
 
 import { invoiceStatusAfterPayment, itemsTotal } from "@/lib/crm/payments";
-import { formatDate, nextInvoiceNumber } from "@/lib/crm/format";
+import { canChangeInvoiceStatus, invoiceMoveHint } from "@/lib/crm/invoiceStatus";
+import { formatDate, formatInitials, nextInvoiceNumber } from "@/lib/crm/format";
 
 describe("invoiceStatusAfterPayment", () => {
   const future = new Date(Date.now() + 7 * 86_400_000);
@@ -40,11 +41,40 @@ describe("invoice numbering", () => {
     expect(nextInvoiceNumber("INV-2026-0149", 2026)).toBe("INV-2026-0150");
     expect(nextInvoiceNumber(undefined, 2026)).toBe("INV-2026-0001");
   });
+
+  it("follows the workspace prefix template", () => {
+    expect(nextInvoiceNumber("INV-2026-0149", 2026, "TGH/{tahun}/{urut}")).toBe("TGH/2026/0150");
+    expect(nextInvoiceNumber(undefined, 2026, "FAKTUR")).toBe("FAKTUR-0001");
+  });
+});
+
+describe("formatInitials", () => {
+  it("takes the first two words and ignores extra spaces", () => {
+    expect(formatInitials("PT Contoh Jaya")).toBe("PC");
+    expect(formatInitials("  Nusantara  ")).toBe("N");
+  });
 });
 
 describe("formatDate", () => {
   it("formats ISO dates in Indonesian short form", () => {
     expect(formatDate(new Date(2026, 10, 28))).toBe("28 Nov 2026");
     expect(formatDate(null)).toBe("—");
+  });
+});
+
+describe("invoice status moves", () => {
+  it("allows only the manual transitions", () => {
+    expect(canChangeInvoiceStatus("Draft", "Terkirim")).toBe(true);
+    expect(canChangeInvoiceStatus("Draft", "Dibatalkan")).toBe(true);
+    expect(canChangeInvoiceStatus("Terkirim", "Dibatalkan")).toBe(true);
+    expect(canChangeInvoiceStatus("Terkirim", "Lunas")).toBe(false);
+    expect(canChangeInvoiceStatus("Lunas", "Terkirim")).toBe(false);
+    expect(canChangeInvoiceStatus("Sebagian", "Lunas")).toBe(false);
+  });
+
+  it("explains why computed states cannot be dragged", () => {
+    expect(invoiceMoveHint("Terkirim", "Lunas")).toContain("pembayaran");
+    expect(invoiceMoveHint("Draft", "Jatuh tempo")).toContain("otomatis");
+    expect(invoiceMoveHint("Draft", "Terkirim")).toBeNull();
   });
 });

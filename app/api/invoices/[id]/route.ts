@@ -2,6 +2,8 @@ import { z } from "zod";
 
 import { prisma } from "@/services/prisma";
 import { withWorkspace, parseJson } from "@/lib/crm/route";
+import type { InvoiceStatus } from "@/lib/crm/data";
+import { canChangeInvoiceStatus, invoiceMoveHint } from "@/lib/crm/invoiceStatus";
 
 const itemSchema = z.object({
   description: z.string().trim().min(1),
@@ -38,10 +40,23 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ id
 
     const existing = await prisma.invoice.findFirst({
       where: { id, workspaceId: clientId },
-      select: { id: true },
+      select: { id: true, status: true },
     });
     if (!existing) {
       return Response.json({ success: false, message: "Invoice tidak ditemukan" }, { status: 404 });
+    }
+
+    const nextStatus = parsed.data.status;
+    if (nextStatus && !canChangeInvoiceStatus(existing.status as InvoiceStatus, nextStatus)) {
+      return Response.json(
+        {
+          success: false,
+          message:
+            invoiceMoveHint(existing.status as InvoiceStatus, nextStatus) ??
+            "Status invoice tidak dapat diubah.",
+        },
+        { status: 400 },
+      );
     }
 
     const invoice = await prisma.invoice.update({
