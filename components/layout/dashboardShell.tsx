@@ -3,28 +3,30 @@
 import { type ReactNode } from "react";
 
 import { AppSidebar } from "@/components/layout/appSidebar";
-import Footer from "@/components/layout/footer";
-import InstallButton from "@/components/layout/installButton";
-import {
-  SidebarInset,
-  SidebarProvider,
-  SidebarTrigger,
-} from "@/components/ui/sidebar";
+import { CrmTopbar } from "@/components/layout/crmTopbar";
 
-export default function DashboardShell({ children }: { children: ReactNode }) {
+/**
+ * The workspace frame: fixed rail on the left, topbar, then the page. The
+ * dark-glass theme is scoped to `.crm` so the public screens stay light.
+ */
+export default function DashboardShell({
+  children,
+  workspaceName,
+  userName,
+  memberCount,
+}: {
+  children: ReactNode;
+  workspaceName: string;
+  userName: string;
+  memberCount: number;
+}) {
   return (
-    <SidebarProvider>
-      <AppSidebar />
-      <SidebarInset className="bg-background flex min-h-screen flex-col">
-        <header className="bg-background/95 supports-backdrop-filter:bg-background/60 border-border sticky flex shrink-0 items-center gap-2 border-b px-4 py-7 backdrop-blur md:px-6">
-          <SidebarTrigger />
-        </header>
-        <main className="flex-1 overflow-auto">
-          <div className="mx-auto space-y-6 p-4 md:p-6 lg:p-8">{children}</div>
-        </main>
-        <Footer />
-        <InstallButton />
-      </SidebarInset>
-    </SidebarProvider>
+    <div className="crm crm-canvas flex min-h-svh">
+      <AppSidebar workspaceName={workspaceName} userName={userName} memberCount={memberCount} />
+      <div className="relative z-10 flex min-w-0 flex-1 flex-col">
+        <CrmTopbar workspaceName={workspaceName} />
+        <main className="flex-1 px-4 py-5 md:px-5">{children}</main>
+      </div>
+    </div>
   );
 }

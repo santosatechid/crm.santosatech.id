@@ -32,6 +32,14 @@ export type ClientMinAggregateOutputType = {
   phone: string | null
   address: string | null
   logoUrl: string | null
+  bank: string | null
+  accountNumber: string | null
+  accountName: string | null
+  branch: string | null
+  invoiceColor: string | null
+  invoicePrefix: string | null
+  taxDefault: string | null
+  paymentTerm: string | null
   isActive: boolean | null
   createdAt: Date | null
   updatedAt: Date | null
@@ -45,6 +53,14 @@ export type ClientMaxAggregateOutputType = {
   phone: string | null
   address: string | null
   logoUrl: string | null
+  bank: string | null
+  accountNumber: string | null
+  accountName: string | null
+  branch: string | null
+  invoiceColor: string | null
+  invoicePrefix: string | null
+  taxDefault: string | null
+  paymentTerm: string | null
   isActive: boolean | null
   createdAt: Date | null
   updatedAt: Date | null
@@ -58,6 +74,14 @@ export type ClientCountAggregateOutputType = {
   phone: number
   address: number
   logoUrl: number
+  bank: number
+  accountNumber: number
+  accountName: number
+  branch: number
+  invoiceColor: number
+  invoicePrefix: number
+  taxDefault: number
+  paymentTerm: number
   isActive: number
   createdAt: number
   updatedAt: number
@@ -73,6 +97,14 @@ export type ClientMinAggregateInputType = {
   phone?: true
   address?: true
   logoUrl?: true
+  bank?: true
+  accountNumber?: true
+  accountName?: true
+  branch?: true
+  invoiceColor?: true
+  invoicePrefix?: true
+  taxDefault?: true
+  paymentTerm?: true
   isActive?: true
   createdAt?: true
   updatedAt?: true
@@ -86,6 +118,14 @@ export type ClientMaxAggregateInputType = {
   phone?: true
   address?: true
   logoUrl?: true
+  bank?: true
+  accountNumber?: true
+  accountName?: true
+  branch?: true
+  invoiceColor?: true
+  invoicePrefix?: true
+  taxDefault?: true
+  paymentTerm?: true
   isActive?: true
   createdAt?: true
   updatedAt?: true
@@ -99,6 +139,14 @@ export type ClientCountAggregateInputType = {
   phone?: true
   address?: true
   logoUrl?: true
+  bank?: true
+  accountNumber?: true
+  accountName?: true
+  branch?: true
+  invoiceColor?: true
+  invoicePrefix?: true
+  taxDefault?: true
+  paymentTerm?: true
   isActive?: true
   createdAt?: true
   updatedAt?: true
@@ -185,6 +233,14 @@ export type ClientGroupByOutputType = {
   phone: string | null
   address: string | null
   logoUrl: string | null
+  bank: string | null
+  accountNumber: string | null
+  accountName: string | null
+  branch: string | null
+  invoiceColor: string
+  invoicePrefix: string
+  taxDefault: string
+  paymentTerm: string
   isActive: boolean
   createdAt: Date
   updatedAt: Date
@@ -219,6 +275,14 @@ export type ClientWhereInput = {
   phone?: Prisma.StringNullableFilter<"Client"> | string | null
   address?: Prisma.StringNullableFilter<"Client"> | string | null
   logoUrl?: Prisma.StringNullableFilter<"Client"> | string | null
+  bank?: Prisma.StringNullableFilter<"Client"> | string | null
+  accountNumber?: Prisma.StringNullableFilter<"Client"> | string | null
+  accountName?: Prisma.StringNullableFilter<"Client"> | string | null
+  branch?: Prisma.StringNullableFilter<"Client"> | string | null
+  invoiceColor?: Prisma.StringFilter<"Client"> | string
+  invoicePrefix?: Prisma.StringFilter<"Client"> | string
+  taxDefault?: Prisma.StringFilter<"Client"> | string
+  paymentTerm?: Prisma.StringFilter<"Client"> | string
   isActive?: Prisma.BoolFilter<"Client"> | boolean
   createdAt?: Prisma.DateTimeFilter<"Client"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Client"> | Date | string
@@ -227,6 +291,12 @@ export type ClientWhereInput = {
   roles?: Prisma.RoleListRelationFilter
   branches?: Prisma.BranchListRelationFilter
   announcements?: Prisma.AnnouncementListRelationFilter
+  customers?: Prisma.CustomerListRelationFilter
+  invoices?: Prisma.InvoiceListRelationFilter
+  tasks?: Prisma.TaskListRelationFilter
+  documents?: Prisma.DocumentListRelationFilter
+  invites?: Prisma.WorkspaceInviteListRelationFilter
+  logs?: Prisma.WorkspaceLogListRelationFilter
 }
 
 export type ClientOrderByWithRelationInput = {
@@ -237,6 +307,14 @@ export type ClientOrderByWithRelationInput = {
   phone?: Prisma.SortOrderInput | Prisma.SortOrder
   address?: Prisma.SortOrderInput | Prisma.SortOrder
   logoUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  bank?: Prisma.SortOrderInput | Prisma.SortOrder
+  accountNumber?: Prisma.SortOrderInput | Prisma.SortOrder
+  accountName?: Prisma.SortOrderInput | Prisma.SortOrder
+  branch?: Prisma.SortOrderInput | Prisma.SortOrder
+  invoiceColor?: Prisma.SortOrder
+  invoicePrefix?: Prisma.SortOrder
+  taxDefault?: Prisma.SortOrder
+  paymentTerm?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
@@ -245,6 +323,12 @@ export type ClientOrderByWithRelationInput = {
   roles?: Prisma.RoleOrderByRelationAggregateInput
   branches?: Prisma.BranchOrderByRelationAggregateInput
   announcements?: Prisma.AnnouncementOrderByRelationAggregateInput
+  customers?: Prisma.CustomerOrderByRelationAggregateInput
+  invoices?: Prisma.InvoiceOrderByRelationAggregateInput
+  tasks?: Prisma.TaskOrderByRelationAggregateInput
+  documents?: Prisma.DocumentOrderByRelationAggregateInput
+  invites?: Prisma.WorkspaceInviteOrderByRelationAggregateInput
+  logs?: Prisma.WorkspaceLogOrderByRelationAggregateInput
 }
 
 export type ClientWhereUniqueInput = Prisma.AtLeast<{
@@ -258,6 +342,14 @@ export type ClientWhereUniqueInput = Prisma.AtLeast<{
   phone?: Prisma.StringNullableFilter<"Client"> | string | null
   address?: Prisma.StringNullableFilter<"Client"> | string | null
   logoUrl?: Prisma.StringNullableFilter<"Client"> | string | null
+  bank?: Prisma.StringNullableFilter<"Client"> | string | null
+  accountNumber?: Prisma.StringNullableFilter<"Client"> | string | null
+  accountName?: Prisma.StringNullableFilter<"Client"> | string | null
+  branch?: Prisma.StringNullableFilter<"Client"> | string | null
+  invoiceColor?: Prisma.StringFilter<"Client"> | string
+  invoicePrefix?: Prisma.StringFilter<"Client"> | string
+  taxDefault?: Prisma.StringFilter<"Client"> | string
+  paymentTerm?: Prisma.StringFilter<"Client"> | string
   isActive?: Prisma.BoolFilter<"Client"> | boolean
   createdAt?: Prisma.DateTimeFilter<"Client"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Client"> | Date | string
@@ -266,6 +358,12 @@ export type ClientWhereUniqueInput = Prisma.AtLeast<{
   roles?: Prisma.RoleListRelationFilter
   branches?: Prisma.BranchListRelationFilter
   announcements?: Prisma.AnnouncementListRelationFilter
+  customers?: Prisma.CustomerListRelationFilter
+  invoices?: Prisma.InvoiceListRelationFilter
+  tasks?: Prisma.TaskListRelationFilter
+  documents?: Prisma.DocumentListRelationFilter
+  invites?: Prisma.WorkspaceInviteListRelationFilter
+  logs?: Prisma.WorkspaceLogListRelationFilter
 }, "id" | "slug">
 
 export type ClientOrderByWithAggregationInput = {
@@ -276,6 +374,14 @@ export type ClientOrderByWithAggregationInput = {
   phone?: Prisma.SortOrderInput | Prisma.SortOrder
   address?: Prisma.SortOrderInput | Prisma.SortOrder
   logoUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  bank?: Prisma.SortOrderInput | Prisma.SortOrder
+  accountNumber?: Prisma.SortOrderInput | Prisma.SortOrder
+  accountName?: Prisma.SortOrderInput | Prisma.SortOrder
+  branch?: Prisma.SortOrderInput | Prisma.SortOrder
+  invoiceColor?: Prisma.SortOrder
+  invoicePrefix?: Prisma.SortOrder
+  taxDefault?: Prisma.SortOrder
+  paymentTerm?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
@@ -295,6 +401,14 @@ export type ClientScalarWhereWithAggregatesInput = {
   phone?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
   address?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
   logoUrl?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
+  bank?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
+  accountNumber?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
+  accountName?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
+  branch?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
+  invoiceColor?: Prisma.StringWithAggregatesFilter<"Client"> | string
+  invoicePrefix?: Prisma.StringWithAggregatesFilter<"Client"> | string
+  taxDefault?: Prisma.StringWithAggregatesFilter<"Client"> | string
+  paymentTerm?: Prisma.StringWithAggregatesFilter<"Client"> | string
   isActive?: Prisma.BoolWithAggregatesFilter<"Client"> | boolean
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"Client"> | Date | string
   updatedAt?: Prisma.DateTimeWithAggregatesFilter<"Client"> | Date | string
@@ -308,6 +422,14 @@ export type ClientCreateInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -316,6 +438,12 @@ export type ClientCreateInput = {
   roles?: Prisma.RoleCreateNestedManyWithoutClientInput
   branches?: Prisma.BranchCreateNestedManyWithoutClientInput
   announcements?: Prisma.AnnouncementCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientUncheckedCreateInput = {
@@ -326,6 +454,14 @@ export type ClientUncheckedCreateInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -334,6 +470,12 @@ export type ClientUncheckedCreateInput = {
   roles?: Prisma.RoleUncheckedCreateNestedManyWithoutClientInput
   branches?: Prisma.BranchUncheckedCreateNestedManyWithoutClientInput
   announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerUncheckedCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceUncheckedCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskUncheckedCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentUncheckedCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteUncheckedCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogUncheckedCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientUpdateInput = {
@@ -344,6 +486,14 @@ export type ClientUpdateInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -352,6 +502,12 @@ export type ClientUpdateInput = {
   roles?: Prisma.RoleUpdateManyWithoutClientNestedInput
   branches?: Prisma.BranchUpdateManyWithoutClientNestedInput
   announcements?: Prisma.AnnouncementUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUpdateManyWithoutWorkspaceNestedInput
 }
 
 export type ClientUncheckedUpdateInput = {
@@ -362,6 +518,14 @@ export type ClientUncheckedUpdateInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -370,6 +534,12 @@ export type ClientUncheckedUpdateInput = {
   roles?: Prisma.RoleUncheckedUpdateManyWithoutClientNestedInput
   branches?: Prisma.BranchUncheckedUpdateManyWithoutClientNestedInput
   announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUncheckedUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUncheckedUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUncheckedUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUncheckedUpdateManyWithoutWorkspaceNestedInput
 }
 
 export type ClientCreateManyInput = {
@@ -380,6 +550,14 @@ export type ClientCreateManyInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -393,6 +571,14 @@ export type ClientUpdateManyMutationInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -406,6 +592,14 @@ export type ClientUncheckedUpdateManyInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -429,6 +623,14 @@ export type ClientCountOrderByAggregateInput = {
   phone?: Prisma.SortOrder
   address?: Prisma.SortOrder
   logoUrl?: Prisma.SortOrder
+  bank?: Prisma.SortOrder
+  accountNumber?: Prisma.SortOrder
+  accountName?: Prisma.SortOrder
+  branch?: Prisma.SortOrder
+  invoiceColor?: Prisma.SortOrder
+  invoicePrefix?: Prisma.SortOrder
+  taxDefault?: Prisma.SortOrder
+  paymentTerm?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
@@ -442,6 +644,14 @@ export type ClientMaxOrderByAggregateInput = {
   phone?: Prisma.SortOrder
   address?: Prisma.SortOrder
   logoUrl?: Prisma.SortOrder
+  bank?: Prisma.SortOrder
+  accountNumber?: Prisma.SortOrder
+  accountName?: Prisma.SortOrder
+  branch?: Prisma.SortOrder
+  invoiceColor?: Prisma.SortOrder
+  invoicePrefix?: Prisma.SortOrder
+  taxDefault?: Prisma.SortOrder
+  paymentTerm?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
@@ -455,6 +665,14 @@ export type ClientMinOrderByAggregateInput = {
   phone?: Prisma.SortOrder
   address?: Prisma.SortOrder
   logoUrl?: Prisma.SortOrder
+  bank?: Prisma.SortOrder
+  accountNumber?: Prisma.SortOrder
+  accountName?: Prisma.SortOrder
+  branch?: Prisma.SortOrder
+  invoiceColor?: Prisma.SortOrder
+  invoicePrefix?: Prisma.SortOrder
+  taxDefault?: Prisma.SortOrder
+  paymentTerm?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
@@ -538,6 +756,90 @@ export type ClientUpdateOneRequiredWithoutAnnouncementsNestedInput = {
   update?: Prisma.XOR<Prisma.XOR<Prisma.ClientUpdateToOneWithWhereWithoutAnnouncementsInput, Prisma.ClientUpdateWithoutAnnouncementsInput>, Prisma.ClientUncheckedUpdateWithoutAnnouncementsInput>
 }
 
+export type ClientCreateNestedOneWithoutCustomersInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutCustomersInput, Prisma.ClientUncheckedCreateWithoutCustomersInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutCustomersInput
+  connect?: Prisma.ClientWhereUniqueInput
+}
+
+export type ClientUpdateOneRequiredWithoutCustomersNestedInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutCustomersInput, Prisma.ClientUncheckedCreateWithoutCustomersInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutCustomersInput
+  upsert?: Prisma.ClientUpsertWithoutCustomersInput
+  connect?: Prisma.ClientWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.ClientUpdateToOneWithWhereWithoutCustomersInput, Prisma.ClientUpdateWithoutCustomersInput>, Prisma.ClientUncheckedUpdateWithoutCustomersInput>
+}
+
+export type ClientCreateNestedOneWithoutInvoicesInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutInvoicesInput, Prisma.ClientUncheckedCreateWithoutInvoicesInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutInvoicesInput
+  connect?: Prisma.ClientWhereUniqueInput
+}
+
+export type ClientUpdateOneRequiredWithoutInvoicesNestedInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutInvoicesInput, Prisma.ClientUncheckedCreateWithoutInvoicesInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutInvoicesInput
+  upsert?: Prisma.ClientUpsertWithoutInvoicesInput
+  connect?: Prisma.ClientWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.ClientUpdateToOneWithWhereWithoutInvoicesInput, Prisma.ClientUpdateWithoutInvoicesInput>, Prisma.ClientUncheckedUpdateWithoutInvoicesInput>
+}
+
+export type ClientCreateNestedOneWithoutTasksInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutTasksInput, Prisma.ClientUncheckedCreateWithoutTasksInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutTasksInput
+  connect?: Prisma.ClientWhereUniqueInput
+}
+
+export type ClientUpdateOneRequiredWithoutTasksNestedInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutTasksInput, Prisma.ClientUncheckedCreateWithoutTasksInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutTasksInput
+  upsert?: Prisma.ClientUpsertWithoutTasksInput
+  connect?: Prisma.ClientWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.ClientUpdateToOneWithWhereWithoutTasksInput, Prisma.ClientUpdateWithoutTasksInput>, Prisma.ClientUncheckedUpdateWithoutTasksInput>
+}
+
+export type ClientCreateNestedOneWithoutDocumentsInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutDocumentsInput, Prisma.ClientUncheckedCreateWithoutDocumentsInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutDocumentsInput
+  connect?: Prisma.ClientWhereUniqueInput
+}
+
+export type ClientUpdateOneRequiredWithoutDocumentsNestedInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutDocumentsInput, Prisma.ClientUncheckedCreateWithoutDocumentsInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutDocumentsInput
+  upsert?: Prisma.ClientUpsertWithoutDocumentsInput
+  connect?: Prisma.ClientWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.ClientUpdateToOneWithWhereWithoutDocumentsInput, Prisma.ClientUpdateWithoutDocumentsInput>, Prisma.ClientUncheckedUpdateWithoutDocumentsInput>
+}
+
+export type ClientCreateNestedOneWithoutInvitesInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutInvitesInput, Prisma.ClientUncheckedCreateWithoutInvitesInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutInvitesInput
+  connect?: Prisma.ClientWhereUniqueInput
+}
+
+export type ClientUpdateOneRequiredWithoutInvitesNestedInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutInvitesInput, Prisma.ClientUncheckedCreateWithoutInvitesInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutInvitesInput
+  upsert?: Prisma.ClientUpsertWithoutInvitesInput
+  connect?: Prisma.ClientWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.ClientUpdateToOneWithWhereWithoutInvitesInput, Prisma.ClientUpdateWithoutInvitesInput>, Prisma.ClientUncheckedUpdateWithoutInvitesInput>
+}
+
+export type ClientCreateNestedOneWithoutLogsInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutLogsInput, Prisma.ClientUncheckedCreateWithoutLogsInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutLogsInput
+  connect?: Prisma.ClientWhereUniqueInput
+}
+
+export type ClientUpdateOneRequiredWithoutLogsNestedInput = {
+  create?: Prisma.XOR<Prisma.ClientCreateWithoutLogsInput, Prisma.ClientUncheckedCreateWithoutLogsInput>
+  connectOrCreate?: Prisma.ClientCreateOrConnectWithoutLogsInput
+  upsert?: Prisma.ClientUpsertWithoutLogsInput
+  connect?: Prisma.ClientWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.ClientUpdateToOneWithWhereWithoutLogsInput, Prisma.ClientUpdateWithoutLogsInput>, Prisma.ClientUncheckedUpdateWithoutLogsInput>
+}
+
 export type ClientCreateWithoutUsersInput = {
   id?: string
   name: string
@@ -546,6 +848,14 @@ export type ClientCreateWithoutUsersInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -553,6 +863,12 @@ export type ClientCreateWithoutUsersInput = {
   roles?: Prisma.RoleCreateNestedManyWithoutClientInput
   branches?: Prisma.BranchCreateNestedManyWithoutClientInput
   announcements?: Prisma.AnnouncementCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientUncheckedCreateWithoutUsersInput = {
@@ -563,6 +879,14 @@ export type ClientUncheckedCreateWithoutUsersInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -570,6 +894,12 @@ export type ClientUncheckedCreateWithoutUsersInput = {
   roles?: Prisma.RoleUncheckedCreateNestedManyWithoutClientInput
   branches?: Prisma.BranchUncheckedCreateNestedManyWithoutClientInput
   announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerUncheckedCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceUncheckedCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskUncheckedCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentUncheckedCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteUncheckedCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogUncheckedCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientCreateOrConnectWithoutUsersInput = {
@@ -596,6 +926,14 @@ export type ClientUpdateWithoutUsersInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -603,6 +941,12 @@ export type ClientUpdateWithoutUsersInput = {
   roles?: Prisma.RoleUpdateManyWithoutClientNestedInput
   branches?: Prisma.BranchUpdateManyWithoutClientNestedInput
   announcements?: Prisma.AnnouncementUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUpdateManyWithoutWorkspaceNestedInput
 }
 
 export type ClientUncheckedUpdateWithoutUsersInput = {
@@ -613,6 +957,14 @@ export type ClientUncheckedUpdateWithoutUsersInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -620,6 +972,12 @@ export type ClientUncheckedUpdateWithoutUsersInput = {
   roles?: Prisma.RoleUncheckedUpdateManyWithoutClientNestedInput
   branches?: Prisma.BranchUncheckedUpdateManyWithoutClientNestedInput
   announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUncheckedUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUncheckedUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUncheckedUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUncheckedUpdateManyWithoutWorkspaceNestedInput
 }
 
 export type ClientCreateWithoutUserDataInput = {
@@ -630,6 +988,14 @@ export type ClientCreateWithoutUserDataInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -637,6 +1003,12 @@ export type ClientCreateWithoutUserDataInput = {
   roles?: Prisma.RoleCreateNestedManyWithoutClientInput
   branches?: Prisma.BranchCreateNestedManyWithoutClientInput
   announcements?: Prisma.AnnouncementCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientUncheckedCreateWithoutUserDataInput = {
@@ -647,6 +1019,14 @@ export type ClientUncheckedCreateWithoutUserDataInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -654,6 +1034,12 @@ export type ClientUncheckedCreateWithoutUserDataInput = {
   roles?: Prisma.RoleUncheckedCreateNestedManyWithoutClientInput
   branches?: Prisma.BranchUncheckedCreateNestedManyWithoutClientInput
   announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerUncheckedCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceUncheckedCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskUncheckedCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentUncheckedCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteUncheckedCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogUncheckedCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientCreateOrConnectWithoutUserDataInput = {
@@ -680,6 +1066,14 @@ export type ClientUpdateWithoutUserDataInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -687,6 +1081,12 @@ export type ClientUpdateWithoutUserDataInput = {
   roles?: Prisma.RoleUpdateManyWithoutClientNestedInput
   branches?: Prisma.BranchUpdateManyWithoutClientNestedInput
   announcements?: Prisma.AnnouncementUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUpdateManyWithoutWorkspaceNestedInput
 }
 
 export type ClientUncheckedUpdateWithoutUserDataInput = {
@@ -697,6 +1097,14 @@ export type ClientUncheckedUpdateWithoutUserDataInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -704,6 +1112,12 @@ export type ClientUncheckedUpdateWithoutUserDataInput = {
   roles?: Prisma.RoleUncheckedUpdateManyWithoutClientNestedInput
   branches?: Prisma.BranchUncheckedUpdateManyWithoutClientNestedInput
   announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUncheckedUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUncheckedUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUncheckedUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUncheckedUpdateManyWithoutWorkspaceNestedInput
 }
 
 export type ClientCreateWithoutRolesInput = {
@@ -714,6 +1128,14 @@ export type ClientCreateWithoutRolesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -721,6 +1143,12 @@ export type ClientCreateWithoutRolesInput = {
   userData?: Prisma.UserDataCreateNestedManyWithoutClientInput
   branches?: Prisma.BranchCreateNestedManyWithoutClientInput
   announcements?: Prisma.AnnouncementCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientUncheckedCreateWithoutRolesInput = {
@@ -731,6 +1159,14 @@ export type ClientUncheckedCreateWithoutRolesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -738,6 +1174,12 @@ export type ClientUncheckedCreateWithoutRolesInput = {
   userData?: Prisma.UserDataUncheckedCreateNestedManyWithoutClientInput
   branches?: Prisma.BranchUncheckedCreateNestedManyWithoutClientInput
   announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerUncheckedCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceUncheckedCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskUncheckedCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentUncheckedCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteUncheckedCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogUncheckedCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientCreateOrConnectWithoutRolesInput = {
@@ -764,6 +1206,14 @@ export type ClientUpdateWithoutRolesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -771,6 +1221,12 @@ export type ClientUpdateWithoutRolesInput = {
   userData?: Prisma.UserDataUpdateManyWithoutClientNestedInput
   branches?: Prisma.BranchUpdateManyWithoutClientNestedInput
   announcements?: Prisma.AnnouncementUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUpdateManyWithoutWorkspaceNestedInput
 }
 
 export type ClientUncheckedUpdateWithoutRolesInput = {
@@ -781,6 +1237,14 @@ export type ClientUncheckedUpdateWithoutRolesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -788,6 +1252,12 @@ export type ClientUncheckedUpdateWithoutRolesInput = {
   userData?: Prisma.UserDataUncheckedUpdateManyWithoutClientNestedInput
   branches?: Prisma.BranchUncheckedUpdateManyWithoutClientNestedInput
   announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUncheckedUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUncheckedUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUncheckedUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUncheckedUpdateManyWithoutWorkspaceNestedInput
 }
 
 export type ClientCreateWithoutBranchesInput = {
@@ -798,6 +1268,14 @@ export type ClientCreateWithoutBranchesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -805,6 +1283,12 @@ export type ClientCreateWithoutBranchesInput = {
   userData?: Prisma.UserDataCreateNestedManyWithoutClientInput
   roles?: Prisma.RoleCreateNestedManyWithoutClientInput
   announcements?: Prisma.AnnouncementCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientUncheckedCreateWithoutBranchesInput = {
@@ -815,6 +1299,14 @@ export type ClientUncheckedCreateWithoutBranchesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -822,6 +1314,12 @@ export type ClientUncheckedCreateWithoutBranchesInput = {
   userData?: Prisma.UserDataUncheckedCreateNestedManyWithoutClientInput
   roles?: Prisma.RoleUncheckedCreateNestedManyWithoutClientInput
   announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerUncheckedCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceUncheckedCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskUncheckedCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentUncheckedCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteUncheckedCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogUncheckedCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientCreateOrConnectWithoutBranchesInput = {
@@ -848,6 +1346,14 @@ export type ClientUpdateWithoutBranchesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -855,6 +1361,12 @@ export type ClientUpdateWithoutBranchesInput = {
   userData?: Prisma.UserDataUpdateManyWithoutClientNestedInput
   roles?: Prisma.RoleUpdateManyWithoutClientNestedInput
   announcements?: Prisma.AnnouncementUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUpdateManyWithoutWorkspaceNestedInput
 }
 
 export type ClientUncheckedUpdateWithoutBranchesInput = {
@@ -865,6 +1377,14 @@ export type ClientUncheckedUpdateWithoutBranchesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -872,6 +1392,12 @@ export type ClientUncheckedUpdateWithoutBranchesInput = {
   userData?: Prisma.UserDataUncheckedUpdateManyWithoutClientNestedInput
   roles?: Prisma.RoleUncheckedUpdateManyWithoutClientNestedInput
   announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUncheckedUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUncheckedUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUncheckedUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUncheckedUpdateManyWithoutWorkspaceNestedInput
 }
 
 export type ClientCreateWithoutAnnouncementsInput = {
@@ -882,6 +1408,14 @@ export type ClientCreateWithoutAnnouncementsInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -889,6 +1423,12 @@ export type ClientCreateWithoutAnnouncementsInput = {
   userData?: Prisma.UserDataCreateNestedManyWithoutClientInput
   roles?: Prisma.RoleCreateNestedManyWithoutClientInput
   branches?: Prisma.BranchCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientUncheckedCreateWithoutAnnouncementsInput = {
@@ -899,6 +1439,14 @@ export type ClientUncheckedCreateWithoutAnnouncementsInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -906,6 +1454,12 @@ export type ClientUncheckedCreateWithoutAnnouncementsInput = {
   userData?: Prisma.UserDataUncheckedCreateNestedManyWithoutClientInput
   roles?: Prisma.RoleUncheckedCreateNestedManyWithoutClientInput
   branches?: Prisma.BranchUncheckedCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerUncheckedCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceUncheckedCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskUncheckedCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentUncheckedCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteUncheckedCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogUncheckedCreateNestedManyWithoutWorkspaceInput
 }
 
 export type ClientCreateOrConnectWithoutAnnouncementsInput = {
@@ -932,6 +1486,14 @@ export type ClientUpdateWithoutAnnouncementsInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -939,6 +1501,12 @@ export type ClientUpdateWithoutAnnouncementsInput = {
   userData?: Prisma.UserDataUpdateManyWithoutClientNestedInput
   roles?: Prisma.RoleUpdateManyWithoutClientNestedInput
   branches?: Prisma.BranchUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUpdateManyWithoutWorkspaceNestedInput
 }
 
 export type ClientUncheckedUpdateWithoutAnnouncementsInput = {
@@ -949,6 +1517,14 @@ export type ClientUncheckedUpdateWithoutAnnouncementsInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -956,6 +1532,852 @@ export type ClientUncheckedUpdateWithoutAnnouncementsInput = {
   userData?: Prisma.UserDataUncheckedUpdateManyWithoutClientNestedInput
   roles?: Prisma.RoleUncheckedUpdateManyWithoutClientNestedInput
   branches?: Prisma.BranchUncheckedUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUncheckedUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUncheckedUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUncheckedUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUncheckedUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientCreateWithoutCustomersInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementCreateNestedManyWithoutClientInput
+  invoices?: Prisma.InvoiceCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientUncheckedCreateWithoutCustomersInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserUncheckedCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataUncheckedCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleUncheckedCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchUncheckedCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutClientInput
+  invoices?: Prisma.InvoiceUncheckedCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskUncheckedCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentUncheckedCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteUncheckedCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogUncheckedCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientCreateOrConnectWithoutCustomersInput = {
+  where: Prisma.ClientWhereUniqueInput
+  create: Prisma.XOR<Prisma.ClientCreateWithoutCustomersInput, Prisma.ClientUncheckedCreateWithoutCustomersInput>
+}
+
+export type ClientUpsertWithoutCustomersInput = {
+  update: Prisma.XOR<Prisma.ClientUpdateWithoutCustomersInput, Prisma.ClientUncheckedUpdateWithoutCustomersInput>
+  create: Prisma.XOR<Prisma.ClientCreateWithoutCustomersInput, Prisma.ClientUncheckedCreateWithoutCustomersInput>
+  where?: Prisma.ClientWhereInput
+}
+
+export type ClientUpdateToOneWithWhereWithoutCustomersInput = {
+  where?: Prisma.ClientWhereInput
+  data: Prisma.XOR<Prisma.ClientUpdateWithoutCustomersInput, Prisma.ClientUncheckedUpdateWithoutCustomersInput>
+}
+
+export type ClientUpdateWithoutCustomersInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUpdateManyWithoutClientNestedInput
+  invoices?: Prisma.InvoiceUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientUncheckedUpdateWithoutCustomersInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUncheckedUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUncheckedUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUncheckedUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUncheckedUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutClientNestedInput
+  invoices?: Prisma.InvoiceUncheckedUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUncheckedUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUncheckedUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUncheckedUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientCreateWithoutInvoicesInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientUncheckedCreateWithoutInvoicesInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserUncheckedCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataUncheckedCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleUncheckedCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchUncheckedCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerUncheckedCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskUncheckedCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentUncheckedCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteUncheckedCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogUncheckedCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientCreateOrConnectWithoutInvoicesInput = {
+  where: Prisma.ClientWhereUniqueInput
+  create: Prisma.XOR<Prisma.ClientCreateWithoutInvoicesInput, Prisma.ClientUncheckedCreateWithoutInvoicesInput>
+}
+
+export type ClientUpsertWithoutInvoicesInput = {
+  update: Prisma.XOR<Prisma.ClientUpdateWithoutInvoicesInput, Prisma.ClientUncheckedUpdateWithoutInvoicesInput>
+  create: Prisma.XOR<Prisma.ClientCreateWithoutInvoicesInput, Prisma.ClientUncheckedCreateWithoutInvoicesInput>
+  where?: Prisma.ClientWhereInput
+}
+
+export type ClientUpdateToOneWithWhereWithoutInvoicesInput = {
+  where?: Prisma.ClientWhereInput
+  data: Prisma.XOR<Prisma.ClientUpdateWithoutInvoicesInput, Prisma.ClientUncheckedUpdateWithoutInvoicesInput>
+}
+
+export type ClientUpdateWithoutInvoicesInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientUncheckedUpdateWithoutInvoicesInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUncheckedUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUncheckedUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUncheckedUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUncheckedUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUncheckedUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUncheckedUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUncheckedUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUncheckedUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientCreateWithoutTasksInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientUncheckedCreateWithoutTasksInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserUncheckedCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataUncheckedCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleUncheckedCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchUncheckedCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerUncheckedCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceUncheckedCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentUncheckedCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteUncheckedCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogUncheckedCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientCreateOrConnectWithoutTasksInput = {
+  where: Prisma.ClientWhereUniqueInput
+  create: Prisma.XOR<Prisma.ClientCreateWithoutTasksInput, Prisma.ClientUncheckedCreateWithoutTasksInput>
+}
+
+export type ClientUpsertWithoutTasksInput = {
+  update: Prisma.XOR<Prisma.ClientUpdateWithoutTasksInput, Prisma.ClientUncheckedUpdateWithoutTasksInput>
+  create: Prisma.XOR<Prisma.ClientCreateWithoutTasksInput, Prisma.ClientUncheckedCreateWithoutTasksInput>
+  where?: Prisma.ClientWhereInput
+}
+
+export type ClientUpdateToOneWithWhereWithoutTasksInput = {
+  where?: Prisma.ClientWhereInput
+  data: Prisma.XOR<Prisma.ClientUpdateWithoutTasksInput, Prisma.ClientUncheckedUpdateWithoutTasksInput>
+}
+
+export type ClientUpdateWithoutTasksInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientUncheckedUpdateWithoutTasksInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUncheckedUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUncheckedUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUncheckedUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUncheckedUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUncheckedUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUncheckedUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUncheckedUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientCreateWithoutDocumentsInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientUncheckedCreateWithoutDocumentsInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserUncheckedCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataUncheckedCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleUncheckedCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchUncheckedCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerUncheckedCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceUncheckedCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskUncheckedCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteUncheckedCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogUncheckedCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientCreateOrConnectWithoutDocumentsInput = {
+  where: Prisma.ClientWhereUniqueInput
+  create: Prisma.XOR<Prisma.ClientCreateWithoutDocumentsInput, Prisma.ClientUncheckedCreateWithoutDocumentsInput>
+}
+
+export type ClientUpsertWithoutDocumentsInput = {
+  update: Prisma.XOR<Prisma.ClientUpdateWithoutDocumentsInput, Prisma.ClientUncheckedUpdateWithoutDocumentsInput>
+  create: Prisma.XOR<Prisma.ClientCreateWithoutDocumentsInput, Prisma.ClientUncheckedCreateWithoutDocumentsInput>
+  where?: Prisma.ClientWhereInput
+}
+
+export type ClientUpdateToOneWithWhereWithoutDocumentsInput = {
+  where?: Prisma.ClientWhereInput
+  data: Prisma.XOR<Prisma.ClientUpdateWithoutDocumentsInput, Prisma.ClientUncheckedUpdateWithoutDocumentsInput>
+}
+
+export type ClientUpdateWithoutDocumentsInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientUncheckedUpdateWithoutDocumentsInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUncheckedUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUncheckedUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUncheckedUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUncheckedUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUncheckedUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUncheckedUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUncheckedUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientCreateWithoutInvitesInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientUncheckedCreateWithoutInvitesInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserUncheckedCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataUncheckedCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleUncheckedCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchUncheckedCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerUncheckedCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceUncheckedCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskUncheckedCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentUncheckedCreateNestedManyWithoutWorkspaceInput
+  logs?: Prisma.WorkspaceLogUncheckedCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientCreateOrConnectWithoutInvitesInput = {
+  where: Prisma.ClientWhereUniqueInput
+  create: Prisma.XOR<Prisma.ClientCreateWithoutInvitesInput, Prisma.ClientUncheckedCreateWithoutInvitesInput>
+}
+
+export type ClientUpsertWithoutInvitesInput = {
+  update: Prisma.XOR<Prisma.ClientUpdateWithoutInvitesInput, Prisma.ClientUncheckedUpdateWithoutInvitesInput>
+  create: Prisma.XOR<Prisma.ClientCreateWithoutInvitesInput, Prisma.ClientUncheckedCreateWithoutInvitesInput>
+  where?: Prisma.ClientWhereInput
+}
+
+export type ClientUpdateToOneWithWhereWithoutInvitesInput = {
+  where?: Prisma.ClientWhereInput
+  data: Prisma.XOR<Prisma.ClientUpdateWithoutInvitesInput, Prisma.ClientUncheckedUpdateWithoutInvitesInput>
+}
+
+export type ClientUpdateWithoutInvitesInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientUncheckedUpdateWithoutInvitesInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUncheckedUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUncheckedUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUncheckedUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUncheckedUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUncheckedUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUncheckedUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUncheckedUpdateManyWithoutWorkspaceNestedInput
+  logs?: Prisma.WorkspaceLogUncheckedUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientCreateWithoutLogsInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientUncheckedCreateWithoutLogsInput = {
+  id?: string
+  name: string
+  slug: string
+  email?: string | null
+  phone?: string | null
+  address?: string | null
+  logoUrl?: string | null
+  bank?: string | null
+  accountNumber?: string | null
+  accountName?: string | null
+  branch?: string | null
+  invoiceColor?: string
+  invoicePrefix?: string
+  taxDefault?: string
+  paymentTerm?: string
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  users?: Prisma.UserUncheckedCreateNestedManyWithoutClientInput
+  userData?: Prisma.UserDataUncheckedCreateNestedManyWithoutClientInput
+  roles?: Prisma.RoleUncheckedCreateNestedManyWithoutClientInput
+  branches?: Prisma.BranchUncheckedCreateNestedManyWithoutClientInput
+  announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutClientInput
+  customers?: Prisma.CustomerUncheckedCreateNestedManyWithoutWorkspaceInput
+  invoices?: Prisma.InvoiceUncheckedCreateNestedManyWithoutWorkspaceInput
+  tasks?: Prisma.TaskUncheckedCreateNestedManyWithoutWorkspaceInput
+  documents?: Prisma.DocumentUncheckedCreateNestedManyWithoutWorkspaceInput
+  invites?: Prisma.WorkspaceInviteUncheckedCreateNestedManyWithoutWorkspaceInput
+}
+
+export type ClientCreateOrConnectWithoutLogsInput = {
+  where: Prisma.ClientWhereUniqueInput
+  create: Prisma.XOR<Prisma.ClientCreateWithoutLogsInput, Prisma.ClientUncheckedCreateWithoutLogsInput>
+}
+
+export type ClientUpsertWithoutLogsInput = {
+  update: Prisma.XOR<Prisma.ClientUpdateWithoutLogsInput, Prisma.ClientUncheckedUpdateWithoutLogsInput>
+  create: Prisma.XOR<Prisma.ClientCreateWithoutLogsInput, Prisma.ClientUncheckedCreateWithoutLogsInput>
+  where?: Prisma.ClientWhereInput
+}
+
+export type ClientUpdateToOneWithWhereWithoutLogsInput = {
+  where?: Prisma.ClientWhereInput
+  data: Prisma.XOR<Prisma.ClientUpdateWithoutLogsInput, Prisma.ClientUncheckedUpdateWithoutLogsInput>
+}
+
+export type ClientUpdateWithoutLogsInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUpdateManyWithoutWorkspaceNestedInput
+}
+
+export type ClientUncheckedUpdateWithoutLogsInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  slug?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  branch?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceColor?: Prisma.StringFieldUpdateOperationsInput | string
+  invoicePrefix?: Prisma.StringFieldUpdateOperationsInput | string
+  taxDefault?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentTerm?: Prisma.StringFieldUpdateOperationsInput | string
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  users?: Prisma.UserUncheckedUpdateManyWithoutClientNestedInput
+  userData?: Prisma.UserDataUncheckedUpdateManyWithoutClientNestedInput
+  roles?: Prisma.RoleUncheckedUpdateManyWithoutClientNestedInput
+  branches?: Prisma.BranchUncheckedUpdateManyWithoutClientNestedInput
+  announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutClientNestedInput
+  customers?: Prisma.CustomerUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invoices?: Prisma.InvoiceUncheckedUpdateManyWithoutWorkspaceNestedInput
+  tasks?: Prisma.TaskUncheckedUpdateManyWithoutWorkspaceNestedInput
+  documents?: Prisma.DocumentUncheckedUpdateManyWithoutWorkspaceNestedInput
+  invites?: Prisma.WorkspaceInviteUncheckedUpdateManyWithoutWorkspaceNestedInput
 }
 
 
@@ -969,6 +2391,12 @@ export type ClientCountOutputType = {
   roles: number
   branches: number
   announcements: number
+  customers: number
+  invoices: number
+  tasks: number
+  documents: number
+  invites: number
+  logs: number
 }
 
 export type ClientCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
@@ -977,6 +2405,12 @@ export type ClientCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions
   roles?: boolean | ClientCountOutputTypeCountRolesArgs
   branches?: boolean | ClientCountOutputTypeCountBranchesArgs
   announcements?: boolean | ClientCountOutputTypeCountAnnouncementsArgs
+  customers?: boolean | ClientCountOutputTypeCountCustomersArgs
+  invoices?: boolean | ClientCountOutputTypeCountInvoicesArgs
+  tasks?: boolean | ClientCountOutputTypeCountTasksArgs
+  documents?: boolean | ClientCountOutputTypeCountDocumentsArgs
+  invites?: boolean | ClientCountOutputTypeCountInvitesArgs
+  logs?: boolean | ClientCountOutputTypeCountLogsArgs
 }
 
 /**
@@ -1024,6 +2458,48 @@ export type ClientCountOutputTypeCountAnnouncementsArgs<ExtArgs extends runtime.
   where?: Prisma.AnnouncementWhereInput
 }
 
+/**
+ * ClientCountOutputType without action
+ */
+export type ClientCountOutputTypeCountCustomersArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.CustomerWhereInput
+}
+
+/**
+ * ClientCountOutputType without action
+ */
+export type ClientCountOutputTypeCountInvoicesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.InvoiceWhereInput
+}
+
+/**
+ * ClientCountOutputType without action
+ */
+export type ClientCountOutputTypeCountTasksArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.TaskWhereInput
+}
+
+/**
+ * ClientCountOutputType without action
+ */
+export type ClientCountOutputTypeCountDocumentsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.DocumentWhereInput
+}
+
+/**
+ * ClientCountOutputType without action
+ */
+export type ClientCountOutputTypeCountInvitesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.WorkspaceInviteWhereInput
+}
+
+/**
+ * ClientCountOutputType without action
+ */
+export type ClientCountOutputTypeCountLogsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.WorkspaceLogWhereInput
+}
+
 
 export type ClientSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
@@ -1033,6 +2509,14 @@ export type ClientSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs =
   phone?: boolean
   address?: boolean
   logoUrl?: boolean
+  bank?: boolean
+  accountNumber?: boolean
+  accountName?: boolean
+  branch?: boolean
+  invoiceColor?: boolean
+  invoicePrefix?: boolean
+  taxDefault?: boolean
+  paymentTerm?: boolean
   isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
@@ -1041,6 +2525,12 @@ export type ClientSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs =
   roles?: boolean | Prisma.Client$rolesArgs<ExtArgs>
   branches?: boolean | Prisma.Client$branchesArgs<ExtArgs>
   announcements?: boolean | Prisma.Client$announcementsArgs<ExtArgs>
+  customers?: boolean | Prisma.Client$customersArgs<ExtArgs>
+  invoices?: boolean | Prisma.Client$invoicesArgs<ExtArgs>
+  tasks?: boolean | Prisma.Client$tasksArgs<ExtArgs>
+  documents?: boolean | Prisma.Client$documentsArgs<ExtArgs>
+  invites?: boolean | Prisma.Client$invitesArgs<ExtArgs>
+  logs?: boolean | Prisma.Client$logsArgs<ExtArgs>
   _count?: boolean | Prisma.ClientCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["client"]>
 
@@ -1052,6 +2542,14 @@ export type ClientSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extens
   phone?: boolean
   address?: boolean
   logoUrl?: boolean
+  bank?: boolean
+  accountNumber?: boolean
+  accountName?: boolean
+  branch?: boolean
+  invoiceColor?: boolean
+  invoicePrefix?: boolean
+  taxDefault?: boolean
+  paymentTerm?: boolean
   isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
@@ -1065,6 +2563,14 @@ export type ClientSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extens
   phone?: boolean
   address?: boolean
   logoUrl?: boolean
+  bank?: boolean
+  accountNumber?: boolean
+  accountName?: boolean
+  branch?: boolean
+  invoiceColor?: boolean
+  invoicePrefix?: boolean
+  taxDefault?: boolean
+  paymentTerm?: boolean
   isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
@@ -1078,18 +2584,32 @@ export type ClientSelectScalar = {
   phone?: boolean
   address?: boolean
   logoUrl?: boolean
+  bank?: boolean
+  accountNumber?: boolean
+  accountName?: boolean
+  branch?: boolean
+  invoiceColor?: boolean
+  invoicePrefix?: boolean
+  taxDefault?: boolean
+  paymentTerm?: boolean
   isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }
 
-export type ClientOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "slug" | "email" | "phone" | "address" | "logoUrl" | "isActive" | "createdAt" | "updatedAt", ExtArgs["result"]["client"]>
+export type ClientOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "slug" | "email" | "phone" | "address" | "logoUrl" | "bank" | "accountNumber" | "accountName" | "branch" | "invoiceColor" | "invoicePrefix" | "taxDefault" | "paymentTerm" | "isActive" | "createdAt" | "updatedAt", ExtArgs["result"]["client"]>
 export type ClientInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   users?: boolean | Prisma.Client$usersArgs<ExtArgs>
   userData?: boolean | Prisma.Client$userDataArgs<ExtArgs>
   roles?: boolean | Prisma.Client$rolesArgs<ExtArgs>
   branches?: boolean | Prisma.Client$branchesArgs<ExtArgs>
   announcements?: boolean | Prisma.Client$announcementsArgs<ExtArgs>
+  customers?: boolean | Prisma.Client$customersArgs<ExtArgs>
+  invoices?: boolean | Prisma.Client$invoicesArgs<ExtArgs>
+  tasks?: boolean | Prisma.Client$tasksArgs<ExtArgs>
+  documents?: boolean | Prisma.Client$documentsArgs<ExtArgs>
+  invites?: boolean | Prisma.Client$invitesArgs<ExtArgs>
+  logs?: boolean | Prisma.Client$logsArgs<ExtArgs>
   _count?: boolean | Prisma.ClientCountOutputTypeDefaultArgs<ExtArgs>
 }
 export type ClientIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {}
@@ -1103,6 +2623,12 @@ export type $ClientPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs
     roles: Prisma.$RolePayload<ExtArgs>[]
     branches: Prisma.$BranchPayload<ExtArgs>[]
     announcements: Prisma.$AnnouncementPayload<ExtArgs>[]
+    customers: Prisma.$CustomerPayload<ExtArgs>[]
+    invoices: Prisma.$InvoicePayload<ExtArgs>[]
+    tasks: Prisma.$TaskPayload<ExtArgs>[]
+    documents: Prisma.$DocumentPayload<ExtArgs>[]
+    invites: Prisma.$WorkspaceInvitePayload<ExtArgs>[]
+    logs: Prisma.$WorkspaceLogPayload<ExtArgs>[]
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
@@ -1112,6 +2638,14 @@ export type $ClientPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs
     phone: string | null
     address: string | null
     logoUrl: string | null
+    bank: string | null
+    accountNumber: string | null
+    accountName: string | null
+    branch: string | null
+    invoiceColor: string
+    invoicePrefix: string
+    taxDefault: string
+    paymentTerm: string
     isActive: boolean
     createdAt: Date
     updatedAt: Date
@@ -1514,6 +3048,12 @@ export interface Prisma__ClientClient<T, Null = never, ExtArgs extends runtime.T
   roles<T extends Prisma.Client$rolesArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Client$rolesArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$RolePayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   branches<T extends Prisma.Client$branchesArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Client$branchesArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$BranchPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   announcements<T extends Prisma.Client$announcementsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Client$announcementsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$AnnouncementPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  customers<T extends Prisma.Client$customersArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Client$customersArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$CustomerPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  invoices<T extends Prisma.Client$invoicesArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Client$invoicesArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$InvoicePayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  tasks<T extends Prisma.Client$tasksArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Client$tasksArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$TaskPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  documents<T extends Prisma.Client$documentsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Client$documentsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$DocumentPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  invites<T extends Prisma.Client$invitesArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Client$invitesArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$WorkspaceInvitePayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  logs<T extends Prisma.Client$logsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Client$logsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$WorkspaceLogPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -1550,6 +3090,14 @@ export interface ClientFieldRefs {
   readonly phone: Prisma.FieldRef<"Client", 'String'>
   readonly address: Prisma.FieldRef<"Client", 'String'>
   readonly logoUrl: Prisma.FieldRef<"Client", 'String'>
+  readonly bank: Prisma.FieldRef<"Client", 'String'>
+  readonly accountNumber: Prisma.FieldRef<"Client", 'String'>
+  readonly accountName: Prisma.FieldRef<"Client", 'String'>
+  readonly branch: Prisma.FieldRef<"Client", 'String'>
+  readonly invoiceColor: Prisma.FieldRef<"Client", 'String'>
+  readonly invoicePrefix: Prisma.FieldRef<"Client", 'String'>
+  readonly taxDefault: Prisma.FieldRef<"Client", 'String'>
+  readonly paymentTerm: Prisma.FieldRef<"Client", 'String'>
   readonly isActive: Prisma.FieldRef<"Client", 'Boolean'>
   readonly createdAt: Prisma.FieldRef<"Client", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"Client", 'DateTime'>
@@ -2063,6 +3611,150 @@ export type Client$announcementsArgs<ExtArgs extends runtime.Types.Extensions.In
   take?: number
   skip?: number
   distinct?: Prisma.AnnouncementScalarFieldEnum | Prisma.AnnouncementScalarFieldEnum[]
+}
+
+/**
+ * Client.customers
+ */
+export type Client$customersArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Customer
+   */
+  select?: Prisma.CustomerSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Customer
+   */
+  omit?: Prisma.CustomerOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CustomerInclude<ExtArgs> | null
+  where?: Prisma.CustomerWhereInput
+  orderBy?: Prisma.CustomerOrderByWithRelationInput | Prisma.CustomerOrderByWithRelationInput[]
+  cursor?: Prisma.CustomerWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.CustomerScalarFieldEnum | Prisma.CustomerScalarFieldEnum[]
+}
+
+/**
+ * Client.invoices
+ */
+export type Client$invoicesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Invoice
+   */
+  select?: Prisma.InvoiceSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Invoice
+   */
+  omit?: Prisma.InvoiceOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.InvoiceInclude<ExtArgs> | null
+  where?: Prisma.InvoiceWhereInput
+  orderBy?: Prisma.InvoiceOrderByWithRelationInput | Prisma.InvoiceOrderByWithRelationInput[]
+  cursor?: Prisma.InvoiceWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.InvoiceScalarFieldEnum | Prisma.InvoiceScalarFieldEnum[]
+}
+
+/**
+ * Client.tasks
+ */
+export type Client$tasksArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Task
+   */
+  select?: Prisma.TaskSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Task
+   */
+  omit?: Prisma.TaskOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.TaskInclude<ExtArgs> | null
+  where?: Prisma.TaskWhereInput
+  orderBy?: Prisma.TaskOrderByWithRelationInput | Prisma.TaskOrderByWithRelationInput[]
+  cursor?: Prisma.TaskWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.TaskScalarFieldEnum | Prisma.TaskScalarFieldEnum[]
+}
+
+/**
+ * Client.documents
+ */
+export type Client$documentsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Document
+   */
+  select?: Prisma.DocumentSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Document
+   */
+  omit?: Prisma.DocumentOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.DocumentInclude<ExtArgs> | null
+  where?: Prisma.DocumentWhereInput
+  orderBy?: Prisma.DocumentOrderByWithRelationInput | Prisma.DocumentOrderByWithRelationInput[]
+  cursor?: Prisma.DocumentWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.DocumentScalarFieldEnum | Prisma.DocumentScalarFieldEnum[]
+}
+
+/**
+ * Client.invites
+ */
+export type Client$invitesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the WorkspaceInvite
+   */
+  select?: Prisma.WorkspaceInviteSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the WorkspaceInvite
+   */
+  omit?: Prisma.WorkspaceInviteOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.WorkspaceInviteInclude<ExtArgs> | null
+  where?: Prisma.WorkspaceInviteWhereInput
+  orderBy?: Prisma.WorkspaceInviteOrderByWithRelationInput | Prisma.WorkspaceInviteOrderByWithRelationInput[]
+  cursor?: Prisma.WorkspaceInviteWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.WorkspaceInviteScalarFieldEnum | Prisma.WorkspaceInviteScalarFieldEnum[]
+}
+
+/**
+ * Client.logs
+ */
+export type Client$logsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the WorkspaceLog
+   */
+  select?: Prisma.WorkspaceLogSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the WorkspaceLog
+   */
+  omit?: Prisma.WorkspaceLogOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.WorkspaceLogInclude<ExtArgs> | null
+  where?: Prisma.WorkspaceLogWhereInput
+  orderBy?: Prisma.WorkspaceLogOrderByWithRelationInput | Prisma.WorkspaceLogOrderByWithRelationInput[]
+  cursor?: Prisma.WorkspaceLogWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.WorkspaceLogScalarFieldEnum | Prisma.WorkspaceLogScalarFieldEnum[]
 }
 
 /**

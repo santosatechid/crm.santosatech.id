@@ -9,7 +9,7 @@ export const ALL_PERMISSIONS = [
   "/dashboard/admin/master/users",
   "/dashboard/admin/master/roles",
   "/dashboard/admin/master/branches",
-  "/dashboard/admin/master/betterAuth",
+  "/dashboard/admin/master/better-auth",
   "/dashboard/admin/utility/whatsapp",
 ];
 

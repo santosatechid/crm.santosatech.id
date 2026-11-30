@@ -115,7 +115,7 @@ export default function Unauthorized() {
                 </CardDescription>
               </CardHeader>
               <CardContent className="space-y-3">
-                <Link href="/auth/signIn" className="block">
+                <Link href="/auth" className="block">
                   <Button size="lg" className="w-full justify-center gap-2">
                     <Home className="h-4 w-4" />
                     Ke Halaman Login

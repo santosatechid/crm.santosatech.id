@@ -1,64 +1,62 @@
-import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { type ReactNode } from "react";
+import { Lock } from "lucide-react";
 
-import { Label } from "@/components/ui/label";
+import { Brand } from "@/components/landing/ui/Brand";
+import { GlassPanel } from "@/components/ui/glass";
 import { cn } from "@/lib/shadcn/utils";
 
+/** Shared control styling for the dark auth card (input, select, textarea). */
+export const entryInputClass =
+  "h-[52px] w-full rounded-2xl border border-white/12 bg-white/[0.06] px-4 text-[15px] text-white outline-none transition placeholder:text-white/25 focus:border-[#0A84FF]/70 focus:bg-white/[0.09] focus:ring-2 focus:ring-[#0A84FF]/20 disabled:opacity-50";
+
 /**
- * The entry screens, in the house style. A split screen: the form column on
- * the left, one ink panel on the right, and the page assembling itself in a
- * single cascade — 100ms per step, top to bottom. See DESIGN.md §3.
- *
- * `delay` props take the literal class, e.g. `animate-delay-300`, because
- * Tailwind only generates the ones it can read in the source.
+ * The entry screens: dark canvas, one floating glass card, brand top bar and a
+ * quiet footer line. Every auth page routes through this frame.
  */
 export function EntryScreen({
-  aside,
+  topRight,
   children,
 }: {
-  aside?: ReactNode;
+  topRight?: ReactNode;
   children: ReactNode;
 }) {
   return (
-    <div className="bg-background flex min-h-[100dvh] flex-col md:flex-row">
-      <section className="flex flex-1 items-center justify-center px-6 py-10 sm:px-8 sm:py-14">
-        <div className="w-full max-w-md">
-          <Link
-            href="/"
-            className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/80 animate-element inline-flex items-center gap-1.5 rounded-lg text-sm font-medium underline-offset-4 hover:underline focus-visible:ring-[3px] focus-visible:outline-none"
-          >
-            <ArrowLeft className="size-4" />
-            Kembali ke beranda
-          </Link>
+    <div className="landing landing-canvas flex min-h-svh flex-col justify-between">
+      <header className="flex items-center justify-between gap-3 px-5 py-6 sm:px-14 sm:py-[38px]">
+        <Brand />
+        {topRight}
+      </header>
 
-          {children}
+      <main className="flex flex-col items-center px-4 py-6 sm:px-14">
+        <div className="relative flex w-full max-w-[520px] justify-center">
+          <div
+            aria-hidden
+            className="absolute top-0 left-1/2 size-[470px] -translate-x-1/2 rounded-[100px] bg-[radial-gradient(45%_45%_at_50%_50%,rgba(10,132,255,0.24),transparent_100%)] blur-[20px]"
+          />
+          <GlassPanel className="relative z-10 w-full max-w-[452px] rounded-[32px] bg-white/[0.06] p-7 backdrop-blur-[16px] sm:p-10 sm:pb-8">
+            {children}
+          </GlassPanel>
         </div>
-      </section>
+      </main>
 
-      {aside ? (
-        <section className="relative hidden p-4 md:block md:flex-1">
-          {aside}
-        </section>
-      ) : null}
+      <footer className="flex flex-col items-start justify-between gap-2 px-5 pb-8 text-[12px] text-[#EBEBF5]/35 sm:flex-row sm:items-center sm:px-14 sm:pb-[38px]">
+        <p>© 2026 Santosa · crm.santosatech.id</p>
+        <p className="flex items-center gap-1.5">
+          <Lock className="size-3" />
+          Koneksi terenkripsi · data terisolasi per workspace
+        </p>
+      </footer>
     </div>
   );
 }
 
-/** The stacked column the form lives in. */
+/** Card body stack: heading, fields, actions. */
 export function EntryForm({ children }: { children: ReactNode }) {
-  return <div className="mt-8 flex flex-col gap-6">{children}</div>;
+  return <div className="flex flex-col gap-6">{children}</div>;
 }
 
-/**
- * The banner the entry screens open with: who this system is, said once, with
- * the way to the page written for families. The actions behind the form are
- * for people who already have an account, so the banner points the ones who do
- * not at the school day told to the family. Kept to three short lines so the
- * form column still fits a laptop screen — it arrives first, ahead of the
- * heading's own delay.
- */
-
+/** Blue mark, title and one-sentence promise at the top of the card. */
 export function EntryHeading({
   title,
   description,
@@ -67,43 +65,55 @@ export function EntryHeading({
   description: string;
 }) {
   return (
-    <div>
-      <h1 className="animate-element animate-delay-100 text-3xl leading-tight font-semibold tracking-tight text-balance sm:text-4xl">
-        {title}
-      </h1>
-      <p className="animate-element animate-delay-200 text-muted-foreground mt-3 text-sm leading-relaxed text-pretty">
-        {description}
-      </p>
+    <div className="flex flex-col gap-[18px]">
+      <span className="grid size-[46px] shrink-0 place-items-center rounded-2xl bg-[#0A84FF] text-2xl font-bold shadow-[0_8px_22px_rgba(10,132,255,0.35)]">
+        S
+      </span>
+      <div className="flex flex-col gap-1.5">
+        <h1 className="text-[26px] leading-[32px] font-semibold tracking-[-0.9px] text-balance sm:text-[28px]">
+          {title}
+        </h1>
+        <p className="text-sm leading-[21px] text-pretty text-[#EBEBF5]/55">{description}</p>
+      </div>
     </div>
   );
 }
 
-/** One labelled field. */
+/** One labelled field with optional hint or inline error. */
 export function EntryField({
   label,
   htmlFor,
   hint,
+  error,
   delay,
   children,
 }: {
   label: string;
   htmlFor?: string;
   hint?: ReactNode;
+  error?: string;
   delay?: string;
   children: ReactNode;
 }) {
   return (
-    <div className={cn("space-y-1.5", delay)}>
+    <div className={cn("flex flex-col gap-2", delay)}>
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <Label htmlFor={htmlFor}>{label}</Label>
+        <label htmlFor={htmlFor} className="text-[13px] font-medium text-[#EBEBF5]/65">
+          {label}
+        </label>
         {hint}
       </div>
       {children}
+      {error ? (
+        <p role="alert" className="text-[11.5px] text-[#FF453A]">
+          {error}
+        </p>
+      ) : null}
     </div>
   );
 }
 
-/** A named run of fields — a labelled section in the column, no card chrome. */
+/** A named run of fields — a small uppercase section label, no extra chrome. */
 export function EntryGroup({
   label,
   delay,
@@ -114,14 +124,11 @@ export function EntryGroup({
   children: ReactNode;
 }) {
   return (
-    <section
-      aria-label={label}
-      className={cn("animate-element space-y-4", delay)}
-    >
-      <h2 className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">
+    <section aria-label={label} className={cn("flex flex-col gap-4", delay)}>
+      <h2 className="text-[11px] font-semibold tracking-[1.2px] text-[#EBEBF5]/40 uppercase">
         {label}
       </h2>
-      <div className="space-y-5">{children}</div>
+      <div className="flex flex-col gap-4">{children}</div>
     </section>
   );
 }
@@ -129,29 +136,23 @@ export function EntryGroup({
 /** The rule that says what comes next, with its label riding on the line. */
 export function EntryDivider({
   label,
-  delay = "animate-delay-700",
+  delay,
 }: {
   label: string;
   delay?: string;
 }) {
   return (
-    <div
-      className={cn(
-        "animate-element relative flex items-center justify-center",
-        delay,
-      )}
-    >
-      <span className="border-border w-full border-t" />
-      <span className="bg-background text-muted-foreground absolute rounded-full px-4 text-sm">
-        {label}
-      </span>
+    <div className={cn("flex items-center gap-3", delay)}>
+      <span className="h-px flex-1 bg-white/10" />
+      <span className="text-[12px] font-medium text-[#EBEBF5]/35">{label}</span>
+      <span className="h-px flex-1 bg-white/10" />
     </div>
   );
 }
 
-/** The last line of the screen: a question and the way to answer it. */
+/** The legal line at the bottom of the card. */
 export function EntryFooter({
-  delay = "animate-delay-900",
+  delay,
   children,
 }: {
   delay?: string;
@@ -160,7 +161,7 @@ export function EntryFooter({
   return (
     <p
       className={cn(
-        "animate-element text-muted-foreground text-center text-sm text-pretty",
+        "text-center text-[11px] leading-[17px] text-pretty text-[#EBEBF5]/35",
         delay,
       )}
     >
@@ -170,19 +171,28 @@ export function EntryFooter({
 }
 
 /** A link inside a sentence — the only place the accent appears as text. */
-export function EntryLink({
-  href,
-  children,
-}: {
-  href: string;
-  children: ReactNode;
-}) {
+export function EntryLink({ href, children }: { href: string; children: ReactNode }) {
   return (
     <Link
       href={href}
-      className="text-interactive focus-visible:ring-ring/80 rounded-lg font-medium underline-offset-4 hover:underline focus-visible:ring-[3px] focus-visible:outline-none"
+      className="rounded-lg font-semibold text-white underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-[#0A84FF]/60 focus-visible:outline-none"
     >
       {children}
     </Link>
+  );
+}
+
+/** Top-bar question + link, the one navigation the auth card does not repeat. */
+export function EntryTopLink({ prompt, href, label }: { prompt: string; href: string; label: string }) {
+  return (
+    <div className="flex items-center gap-1.5 text-[13px] sm:text-sm">
+      <span className="hidden text-[#EBEBF5]/35 sm:inline">{prompt}</span>
+      <Link
+        href={href}
+        className="rounded-lg font-semibold text-white underline-offset-4 hover:underline"
+      >
+        {label}
+      </Link>
+    </div>
   );
 }

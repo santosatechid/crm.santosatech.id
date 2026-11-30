@@ -10,6 +10,7 @@ import {
 import { useGetUserByIdBetterAuth } from "@/hooks/users/useUsersByIdBetterAuth";
 import { type RoleDataTypes, type RolesInputData } from "@/types";
 import Loading from "@/components/common/loading";
+import { PageHeader } from "@/components/crm/primitives";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -105,7 +106,7 @@ const availablePermissions = [
   { id: "/dashboard/admin/master/roles", label: "Roles Management" },
   { id: "/dashboard/admin/master/branches", label: "Branch Management" },
   {
-    id: "/dashboard/admin/master/betterAuth",
+    id: "/dashboard/admin/master/better-auth",
     label: "BetterAuth Management",
   },
   { id: "/dashboard/admin/utility/whatsapp", label: "WhatsApp Gateway" },
@@ -564,7 +565,11 @@ function RoleDataTable({ clientId }: { clientId?: string }) {
   return (
     <>
       <div className="">
-        <div className="text-3xl font-semibold tracking-tight">Roles Menu</div>
+        <PageHeader
+          eyebrow="Admin · Master"
+          title="Roles"
+          description="Peran dan izin anggota workspace."
+        />
         <div className="flex items-center justify-between py-4">
           <div className="flex items-center space-x-2">
             <Input

@@ -2,6 +2,7 @@
 import { useGetConnectionBotWa } from "@/hooks/whatsApp/useBotWa";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { PageHeader } from "@/components/crm/primitives";
 import { Wifi, WifiOff } from "lucide-react";
 
 export default function WaPage() {
@@ -9,9 +10,11 @@ export default function WaPage() {
 
   return (
     <div className="max-w-8xl">
-      <div className="mb-3 text-3xl font-semibold tracking-tight">
-        WhatsApp Bot Connection Status
-      </div>
+      <PageHeader
+        eyebrow="Admin · Utility"
+        title="WhatsApp Bot"
+        description="Status koneksi instance Evolution API untuk workspace ini."
+      />
       <Card>
         <CardHeader>
           <CardTitle className="flex items-center gap-2">

@@ -1,13 +1,11 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { Building2, LogOut, User as UserIcon } from "lucide-react";
+import { ChevronDown, ChevronsUpDown, LogOut, Settings, User as UserIcon } from "lucide-react";
+import { useState } from "react";
 
-import { useGetUserByIdBetterAuth } from "@/hooks/users/useUsersByIdBetterAuth";
-import { iconMap, menuGroups } from "@/config/menuGroupsSidebar";
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
+import { mainNav, otherNav } from "@/components/layout/navItems";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -16,199 +14,181 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdownMenu";
-import {
-  Sidebar,
-  SidebarContent,
-  SidebarFooter,
-  SidebarGroup,
-  SidebarGroupContent,
-  SidebarGroupLabel,
-  SidebarHeader,
-  SidebarMenu,
-  SidebarMenuButton,
-  SidebarMenuItem,
-} from "@/components/ui/sidebar";
+import { cn } from "@/lib/shadcn/utils";
 import { signOut, useSession } from "@/services/auth/authClients";
 
-const clientName = process.env.NEXT_PUBLIC_CLIENT_NAME || "SaaS Starter";
+function NavRow({
+  href,
+  label,
+  icon: Icon,
+  active,
+}: {
+  href: string;
+  label: string;
+  icon: typeof mainNav[number]["icon"];
+  active: boolean;
+}) {
+  return (
+    <Link
+      href={href}
+      className={cn(
+        "relative flex h-8 items-center gap-2.5 rounded-lg px-2.5 text-[12px] transition-colors",
+        active
+          ? "bg-white/[0.06] font-medium text-white"
+          : "text-white/50 hover:bg-white/[0.04] hover:text-white/80",
+      )}
+    >
+      <Icon className={cn("size-3.5", active ? "text-primary" : "text-white/40")} />
+      <span className="truncate">{label}</span>
+      {active ? <span className="absolute top-1.5 right-0 h-5 w-0.5 rounded-full bg-primary" /> : null}
+    </Link>
+  );
+}
 
-export function AppSidebar() {
-  const router = useRouter();
+export function AppSidebar({
+  workspaceName,
+  memberCount,
+}: {
+  workspaceName: string;
+  userName: string;
+  memberCount: number;
+}) {
   const pathname = usePathname();
-  const { data: session, isPending: isSessionPending } = useSession();
-  const { data: userData, isLoading: isUserDataLoading } =
-    useGetUserByIdBetterAuth(session?.user?.id ?? "");
+  const router = useRouter();
+  const { data: session } = useSession();
+  const [switcher, setSwitcher] = useState(false);
 
-  if (isSessionPending || isUserDataLoading) {
-    return (
-      <Sidebar className="border-border bg-sidebar text-foreground border-r">
-        <SidebarHeader className="border-border bg-sidebar m-3 rounded-3xl border px-5 py-4">
-          <span className="text-foreground text-[17px] font-extrabold">
-            {clientName}
-          </span>
-        </SidebarHeader>
-        <SidebarContent className="flex items-center justify-center">
-          <p className="text-muted-foreground text-sm">Memuat menu...</p>
-        </SidebarContent>
-      </Sidebar>
-    );
-  }
+  const name = session?.user?.name ?? "Andi Rahmat";
+  const initials = name
+    .split(" ")
+    .map((part) => part[0])
+    .join("")
+    .toUpperCase()
+    .slice(0, 2);
 
-  const userRole = userData?.role?.name || "user";
-  const permissions = userData?.role?.permissions || [];
-  const isAdmin = userRole.toLowerCase().includes("admin");
+  const isActive = (href: string) =>
+    href === "/dashboard" ? pathname === href : pathname === href || pathname.startsWith(`${href}/`);
 
-  const visibleItems = (url: string) =>
-    isAdmin || permissions.length === 0 || permissions.includes(url);
-
-  const getUserInitials = (name?: string) => {
-    if (!name) return "U";
-    return name
-      .split(" ")
-      .map((n) => n[0])
-      .join("")
-      .toUpperCase()
-      .slice(0, 2);
-  };
-
-  const handleSignOut = async () => {
-    await signOut();
-    router.push("/auth/signIn");
-  };
+  const planLimit = 20;
+  const usage = Math.min(Math.round((memberCount / planLimit) * 100), 100);
 
   return (
-    <Sidebar className="border-border bg-sidebar text-foreground border-r">
-      <SidebarHeader className="border-border bg-sidebar m-3 rounded-3xl border px-5 py-4">
-        <Link href="/" className="flex items-center justify-between">
-          <div className="flex items-center gap-2.5">
-            <span className="relative flex h-2.5 w-2.5">
-              <span className="bg-primary absolute inline-flex h-full w-full animate-ping rounded-full opacity-60" />
-              <span className="bg-primary relative inline-flex h-2.5 w-2.5 rounded-full" />
+    <aside className="sticky top-0 hidden h-svh w-[240px] shrink-0 flex-col border-r border-white/[0.07] bg-[#0a0a11] md:flex">
+      <div className="flex items-center gap-2 px-4 py-4">
+        <span className="flex size-[26px] items-center justify-center rounded-[9px] bg-primary text-[14px] font-bold text-white">
+          S
+        </span>
+        <span className="text-[17px] font-semibold tracking-[-0.3px] text-white">santosa</span>
+      </div>
+
+      <div className="px-3">
+        <button
+          type="button"
+          onClick={() => setSwitcher((v) => !v)}
+          aria-expanded={switcher}
+          className="flex w-full items-center gap-2 rounded-lg border border-white/[0.08] bg-white/[0.03] px-2 py-1.5 text-left hover:bg-white/[0.05]"
+        >
+          <span className="flex size-6 items-center justify-center rounded-md bg-white/[0.08] text-[10px] font-bold text-white/80">
+            N
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block truncate text-[11.5px] font-semibold text-white">
+              {workspaceName}
             </span>
-            <span className="text-foreground text-[17px] font-extrabold tracking-tight">
-              {clientName}
+            <span className="block truncate text-[9px] text-white/35">
+              Workspace
             </span>
+          </span>
+          <ChevronDown
+            className={cn("size-3 shrink-0 text-white/30 transition-transform", switcher && "rotate-180")}
+          />
+        </button>
+        {switcher ? (
+          <div className="mt-1 rounded-lg border border-white/[0.08] bg-[#14141c] p-1 text-[11px]">
+            <p className="px-2 py-1 text-white/40">Workspace aktif</p>
+            <p className="rounded px-2 py-1 font-medium text-white">{workspaceName}</p>
+            <Link
+              href="/dashboard/settings"
+              className="flex items-center gap-1.5 rounded px-2 py-1 text-white/55 hover:bg-white/[0.06] hover:text-white"
+            >
+              <ChevronsUpDown className="size-3" />
+              Kelola workspace
+            </Link>
           </div>
-        </Link>
-        <div className="text-muted-foreground mt-1 flex items-center gap-1.5 truncate text-[11px] font-medium">
-          <Building2 className="text-primary h-3 w-3 shrink-0" />
-          <span className="truncate">{clientName}</span>
+        ) : null}
+      </div>
+
+      <nav className="mt-4 flex flex-1 flex-col gap-0.5 overflow-y-auto px-3">
+        <p className="mb-1 px-2.5 text-[9px] font-medium tracking-[0.14em] text-white/25 uppercase">
+          Utama
+        </p>
+        {mainNav.map((item) => (
+          <NavRow key={item.href} {...item} active={isActive(item.href)} />
+        ))}
+
+        <p className="mt-4 mb-1 px-2.5 text-[9px] font-medium tracking-[0.14em] text-white/25 uppercase">
+          Lainnya
+        </p>
+        {otherNav.map((item) => (
+          <NavRow key={item.href} {...item} active={isActive(item.href)} />
+        ))}
+      </nav>
+
+      <div className="mx-3 mb-3 rounded-lg border border-white/[0.08] bg-white/[0.03] px-3 py-2.5">
+        <div className="flex items-center justify-between text-[10px]">
+          <span className="font-medium text-white/70">Workspace</span>
+          <span className="text-white/40">
+            {memberCount} / {planLimit} pengguna
+          </span>
         </div>
-      </SidebarHeader>
+        <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/[0.08]">
+          <div className="h-full rounded-full bg-primary" style={{ width: `${usage}%` }} />
+        </div>
+      </div>
 
-      <SidebarContent className="scrollbar-thin overflow-y-auto px-3 py-3">
-        {menuGroups.map((group) => {
-          const items = group.items.filter((item) => visibleItems(item.url));
-          if (items.length === 0) return null;
-
-          return (
-            <SidebarGroup key={group.title} className="mb-2">
-              <SidebarGroupLabel className="text-muted-foreground mb-1 px-3 text-xs font-medium">
-                {group.title}
-              </SidebarGroupLabel>
-              <SidebarGroupContent>
-                <SidebarMenu className="space-y-0.5">
-                  {items.map((item) => {
-                    const Icon = item.icon ? iconMap[item.icon] : null;
-                    const isActive = pathname === item.url;
-
-                    return (
-                      <SidebarMenuItem key={item.url}>
-                        <SidebarMenuButton
-                          asChild
-                          isActive={isActive}
-                          className={`group/item w-full rounded-xl px-3 py-2 text-xs font-medium transition-all ${
-                            isActive
-                              ? "bg-primary/8 text-primary font-bold"
-                              : "text-secondary-foreground hover:bg-secondary hover:text-foreground"
-                          }`}
-                        >
-                          <Link href={item.url} className="flex items-center gap-2.5">
-                            {Icon && (
-                              <Icon
-                                className={`h-4 w-4 transition-colors ${
-                                  isActive
-                                    ? "text-primary"
-                                    : "text-muted-foreground group-hover/item:text-foreground"
-                                }`}
-                              />
-                            )}
-                            <span>{item.title}</span>
-                          </Link>
-                        </SidebarMenuButton>
-                      </SidebarMenuItem>
-                    );
-                  })}
-                </SidebarMenu>
-              </SidebarGroupContent>
-            </SidebarGroup>
-          );
-        })}
-      </SidebarContent>
-
-      <SidebarFooter className="border-border bg-sidebar space-y-2 border-t p-3">
+      <div className="mx-3 mb-3 flex items-center gap-2 rounded-lg px-1.5 py-1.5">
+        <span className="flex size-8 items-center justify-center rounded-full border border-white/15 bg-white/[0.08] text-[10px] font-semibold text-white">
+          {initials}
+        </span>
+        <div className="min-w-0 flex-1">
+          <p className="truncate text-[11.5px] font-medium text-white">{name}</p>
+          <p className="truncate text-[9.5px] text-white/35">Owner</p>
+        </div>
         <DropdownMenu>
-          <DropdownMenuTrigger asChild>
-            <button className="group hover:border-border hover:bg-secondary flex w-full items-center gap-2.5 rounded-2xl border border-transparent p-2 text-left transition-all">
-              <Avatar className="border-border bg-brand-tint text-primary h-8 w-8 rounded-full border">
-                {userData?.avatarUrl && (
-                  <Image
-                    width={32}
-                    height={32}
-                    src={userData.avatarUrl}
-                    alt={userData.name || "User"}
-                    className="rounded-full object-cover"
-                  />
-                )}
-                <AvatarFallback className="bg-brand-tint text-primary text-[11px] font-bold">
-                  {getUserInitials(userData?.name)}
-                </AvatarFallback>
-              </Avatar>
-
-              <div className="flex min-w-0 flex-1 flex-col">
-                <span className="text-foreground truncate text-xs font-bold">
-                  {userData?.name || "Pengguna"}
-                </span>
-                <span className="text-muted-foreground truncate text-[10px] capitalize">
-                  {userRole}
-                </span>
-              </div>
-            </button>
-          </DropdownMenuTrigger>
-
-          <DropdownMenuContent
-            align="end"
-            side="right"
-            className="border-border w-56 rounded-3xl p-1.5 shadow-lg"
+          <DropdownMenuTrigger
+            aria-label="Menu akun"
+            className="flex size-6 items-center justify-center rounded text-white/40 hover:bg-white/[0.06] hover:text-white"
           >
-            <DropdownMenuLabel className="text-muted-foreground px-2 py-1.5 text-xs">
-              <div>Akun Terhubung</div>
-              <div className="text-foreground truncate font-bold">
-                {session?.user?.email || "user@example.com"}
-              </div>
-            </DropdownMenuLabel>
-            <DropdownMenuSeparator className="bg-border" />
-
-            <DropdownMenuItem
-              onClick={() => router.push("/dashboard/profile")}
-              className="text-secondary-foreground hover:bg-secondary hover:text-primary cursor-pointer rounded-lg px-2.5 py-2 text-xs font-medium"
-            >
-              <UserIcon className="text-primary mr-2 h-4 w-4" />
-              <span>Profil Pengguna</span>
+            <span className="text-[13px] leading-none">···</span>
+          </DropdownMenuTrigger>
+          <DropdownMenuContent align="end" className="w-44">
+            <DropdownMenuLabel>{session?.user?.email ?? "andi@santosa.id"}</DropdownMenuLabel>
+            <DropdownMenuSeparator />
+            <DropdownMenuItem asChild>
+              <Link href="/dashboard/profile">
+                <UserIcon className="size-3.5" />
+                Profil
+              </Link>
             </DropdownMenuItem>
-
-            <DropdownMenuSeparator className="bg-border" />
-
+            <DropdownMenuItem asChild>
+              <Link href="/dashboard/settings">
+                <Settings className="size-3.5" />
+                Pengaturan
+              </Link>
+            </DropdownMenuItem>
+            <DropdownMenuSeparator />
             <DropdownMenuItem
-              onClick={handleSignOut}
-              className="text-destructive hover:bg-destructive-chip cursor-pointer rounded-lg px-2.5 py-2 text-xs font-medium"
+              onClick={async () => {
+                await signOut();
+                router.push("/auth");
+              }}
             >
-              <LogOut className="text-destructive mr-2 h-4 w-4" />
-              <span>Keluar dari Akun</span>
+              <LogOut className="size-3.5" />
+              Keluar
             </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
-      </SidebarFooter>
-    </Sidebar>
+      </div>
+    </aside>
   );
 }

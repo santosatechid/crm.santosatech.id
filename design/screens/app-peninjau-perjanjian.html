@@ -1,0 +1,1435 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      tailwind = { config: { corePlugins: { preflight: false } } };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat%3Awght%40400..700&family=Inter%3Awght%40100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *, ::before, ::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+    </style>
+
+    <style>
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+      <div
+        data-pencil-name="App · Peninjau Perjanjian"
+        class="box-border w-[1440px] h-[900px] absolute left-[20380px] top-[7846px] flex flex-row gap-0 justify-start items-start bg-[#08080C] [background-image:radial-gradient(ellipse_50%_35%_at_100%_75%,_#00C7B02E_0%,_#00C7B000_100%),_radial-gradient(ellipse_50%_40%_at_2%_50%,_#C040FF30_0%,_#C040FF00_100%),_radial-gradient(ellipse_65%_35%_at_18%_-10%,_#2F5BFF4A_0%,_#2F5BFF00_100%)] [background-repeat:no-repeat,_no-repeat,_no-repeat] [background-size:100%_100%,_100%_100%,_100%_100%] overflow-hidden"
+      >
+        <div
+          data-pencil-name="Sidebar"
+          class="box-border w-[248px] shrink-0 h-full [backdrop-filter:blur(18px)] flex flex-col gap-[6px] p-[18px_14px] justify-start items-start bg-[#FFFFFF06] [border-width:0px_1px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+        >
+          <div
+            data-pencil-name="Brand"
+            class="box-border w-fit h-fit shrink-0 flex flex-row gap-[9px] p-[0px_2px] justify-start items-center"
+          >
+            <div
+              data-pencil-name="Mark"
+              class="box-border w-[30px] shrink-0 h-[30px] [box-shadow:0px_4px_12px_#0A84FF59] flex flex-row gap-0 justify-center items-center bg-[#0A84FF] rounded-[9px]"
+            >
+              <div
+                data-pencil-name="Glyph"
+                class="text-[14px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-bold text-left [white-space:nowrap]"
+              >
+                S
+              </div>
+            </div>
+            <div
+              data-pencil-name="Wordmark"
+              class="text-[16px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold tracking-[-0.3px] text-left [white-space:nowrap]"
+            >
+              santosa
+            </div>
+          </div>
+          <div
+            data-pencil-name="Workspace"
+            class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[9px_10px] justify-start items-center bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-101.81deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[12px]"
+          >
+            <div
+              data-pencil-name="Workspace Mark"
+              class="box-border w-[26px] shrink-0 h-[26px] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF1F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-135deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[8px]"
+            >
+              <div
+                data-pencil-name="Initial"
+                class="text-[12px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                N
+              </div>
+            </div>
+            <div
+              data-pencil-name="Workspace Text"
+              class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] justify-start items-start"
+            >
+              <div
+                data-pencil-name="Workspace Name"
+                class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                Santosa Studio
+              </div>
+              <div
+                data-pencil-name="Workspace Plan"
+                class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                Workspace · Paket Tim
+              </div>
+            </div>
+            <svg
+              data-pencil-name="Switch"
+              viewBox="0 0 14 14"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="chevron-down"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[14px] shrink-0 h-[14px] overflow-visible"
+            >
+              <path
+                d="M3.346 4.689q-.253 .086-.379 .308-.041 .086-.041 .253 0 .167 .048 .26 .051 .089 1.862 1.904 1.815 1.811 1.904 1.862 .093 .048 .26 .048 .168 0 .256-.048 .093-.051 1.904-1.862 1.815-1.815 1.863-1.904 .051-.093 .051-.26 0-.167-.041-.253-.099-.167-.28-.267-.058-.027-.099-.041-.041-.013-.154-.013-.113 0-.154 .013-.041 .014-.113 .041-.099 .059-1.664 1.627l-1.569 1.566-2.827-2.813q-.311-.294-.42-.38-.086-.054-.198-.054h-.028q-.14 0-.181 .013z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+          </div>
+          <div
+            data-pencil-name="Group Utama"
+            class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.9px] text-left [white-space:nowrap]"
+          >
+            UTAMA
+          </div>
+          <div
+            data-pencil-name="Nav Dashboard"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="layout-dashboard"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M2.465 1.461q-.274 .087-.518 .282-.245 .195-.366 .448l-.033 .054q-.07 .133-.087 .254-.033 .17-.033 .68v4.267q0 .51 .033 .68 .017 .121 .087 .254l.033 .054q.121 .269 .374 .464 .253 .196 .544 .266 .137 .05 2.1 .042 1.963-.009 2.116-.042 .357-.087 .648-.373 .149-.154 .232-.283 .087-.128 .141-.332l.05-.153v-5.421l-.05-.153q-.054-.204-.141-.332-.083-.129-.232-.283-.187-.186-.357-.269l-.021-.017q-.149-.07-.27-.087-.153-.033-.577-.033h-1.394-1.855q-.303 .016-.424 .033zM10.285 1.461q-.341 .07-.648 .373-.149 .154-.236 .283-.083 .128-.137 .332l-.05 .153v2.615l.05 .17q.103 .274 .299 .494 .195 .22 .431 .34l.021 .017q.166 .087 .27 .104 .17 .016 .593 .033l3.553-.017 .17-.049q.324-.104 .569-.349 .249-.249 .353-.552 .033-.104 .033-.307l.016-1.158v-1.054q0-.287-.033-.424-.016-.087-.104-.257l-.016-.017q-.121-.269-.365-.456-.245-.187-.536-.274-.12-.033-.407-.033h-1.718q-1.971 0-2.108 .033zM6.375 5.304v2.499h-3.553v-4.981h3.553zM14.178 3.893v1.054h-3.553v-2.125h3.553zM10.285 7.836q-.341 .07-.648 .373-.149 .154-.236 .283-.083 .128-.137 .332l-.05 .153v5.421l.05 .153q.054 .204 .137 .332 .087 .129 .236 .283 .291 .286 .648 .373 .153 .033 2.116 .042 1.964 .008 2.101-.042 .373-.087 .659-.373 .291-.291 .378-.665 .033-.136 .042-2.813 .008-2.678-.042-2.814-.087-.374-.369-.652-.278-.282-.652-.386-.12-.033-.407-.033h-1.718q-1.971 0-2.108 .033zM14.178 11.679v2.499h-3.553v-4.981h3.553zM2.586 10.642q-.378 .066-.685 .332-.303 .261-.423 .618-.034 .104-.034 .307l-.016 1.158v1.054q0 .287 .033 .424 .017 .087 .104 .257l.016 .017q.121 .269 .374 .464 .253 .196 .544 .266 .137 .05 2.1 .042 1.963-.009 2.116-.042 .357-.087 .648-.373 .149-.154 .232-.283 .087-.128 .141-.332l.05-.153v-2.615l-.05-.17q-.103-.274-.298-.494-.196-.22-.432-.34l-.021-.017q-.149-.071-.27-.104-.17-.016-.593-.033h-1.532q-1.888 0-2.004 .017zM6.375 13.107v1.071h-3.553v-2.125h3.553z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Dashboard
+            </div>
+          </div>
+          <div
+            data-pencil-name="Nav Klien"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="users"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M5.881 1.461q-.984 .137-1.735 .751-.747 .61-1.087 1.511-.22 .593-.22 1.241 0 .34 .05 .614 .054 .27 .17 .594 .187 .56 .568 1.029 .386 .465 .876 .772 .444 .274 .893 .394 .452 .116 .979 .116 .274 0 .44-.016 .17-.017 .427-.071 .731-.187 1.341-.676 .614-.494 .971-1.191 .237-.478 .324-1.071 .033-.17 .033-.494 0-.324-.033-.494-.12-.797-.564-1.461-.44-.664-1.138-1.087-.527-.324-1.191-.444-.187-.034-.552-.042-.365-.008-.552 .025zM11.152 1.531q-.17 .05-.307 .171-.137 .116-.187 .323-.05 .204 0 .391 .05 .186 .187 .307 .137 .116 .411 .22 .303 .099 .49 .211 .186 .108 .373 .316 .411 .406 .552 .934 .145 .527 .017 1.054-.125 .527-.507 .934-.381 .406-.946 .593-.236 .087-.348 .174-.108 .083-.196 .254-.066 .12-.066 .29 0 .166 .066 .286 .104 .237 .341 .357 .153 .071 .307 .063 .153-.013 .407-.096 .427-.137 .738-.332 .316-.195 .623-.519 .95-.95 1.038-2.245 .12-1.444-.851-2.582-.594-.713-1.548-1.037-.407-.137-.594-.067zM6.612 2.855q.493 .034 .95 .349 .461 .316 .706 .801 .249 .482 .224 1.071-.025 .585-.349 1.046-.187 .286-.461 .502-.269 .212-.56 .328-.236 .07-.349 .095-.107 .025-.398 .025-.291 0-.403-.025-.107-.025-.344-.095-.477-.17-.826-.569-.349-.398-.486-.892-.132-.56 .017-1.104 .154-.544 .552-.934 .403-.394 .963-.548 .104-.033 .299-.058 .195-.025 .261-.008zM3.756 9.961q-1.17 .17-2.005 1.004-.664 .664-.917 1.598-.087 .291-.104 .536-.016 .245-.016 .996v.934l.05 .137q.07 .116 .17 .22 .257 .236 .614 .178 .357-.058 .511-.382l.049-.12 .017-.967q.017-.751 .033-.938 .017-.187 .087-.424 .171-.46 .569-.826 .398-.365 .892-.502 .187-.05 .652-.066 .469-.017 2.017-.017 1.548 0 2.013 .017 .469 .016 .656 .066 .51 .137 .917 .523 .411 .382 .56 .872 .071 .203 .079 .394 .008 .187 .025 .901l.017 .967 .049 .12q.154 .324 .511 .382 .357 .058 .614-.178 .1-.104 .17-.22l.05-.137v-.934q0-.751-.016-.996-.017-.245-.104-.536-.1-.39-.287-.747-.323-.631-.896-1.096-.569-.469-1.245-.655l-.054-.017q-.203-.07-.357-.087-.187-.017-.681-.017l-1.955-.016q-2.498 0-2.685 .033zM13.294 10.032q-.291 .066-.444 .332-.15 .261-.067 .552 .071 .236 .258 .373 .083 .05 .34 .154 .303 .099 .49 .211 .186 .108 .394 .332 .407 .424 .544 .951 .033 .137 .041 .299 .008 .161 .025 .859l.017 .967 .049 .12q.154 .324 .511 .382 .357 .058 .614-.178 .1-.104 .17-.22l.05-.137 .017-.785q0-.78-.033-1.162-.034-.382-.154-.722-.17-.511-.519-.984-.348-.477-.788-.801-.378-.274-.847-.436-.465-.161-.668-.107z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Klien
+            </div>
+          </div>
+          <div
+            data-pencil-name="Nav Invoice"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="file-text"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M4.047 .73q-.714 .05-1.241 .544-.527 .494-.648 1.208-.033 .203-.033 6.018 0 5.815 .033 6.018 .121 .648 .569 1.125 .452 .473 1.1 .61 .132 .017 .813 .033h3.86 3.86q.681-.016 .813-.033 .648-.137 1.096-.61 .452-.477 .573-1.125 .033-.203 .033-4.615 0-4.412-.033-4.615-.104-.631-.494-1.121-.137-.17-1.515-1.548-1.087-1.071-1.345-1.299-.253-.233-.506-.353-.374-.187-.818-.237-.17-.033-3.025-.033-2.856 0-3.092 .033zM9.214 3.673v1.544l.05 .17q.103 .274 .299 .494 .195 .22 .431 .34 .17 .088 .274 .104 .154 .033 .494 .05h2.685v7.429q0 .527-.045 .631-.042 .1-.146 .212-.099 .108-.199 .162l-.12 .049h-8.874l-.12-.049q-.1-.054-.203-.162-.1-.112-.146-.212-.041-.104-.041-.851v-5.084-5.084q0-.747 .033-.83 .071-.154 .203-.283 .137-.128 .291-.161 .104-.017 2.602-.017h2.515zM11.899 3.69l1.258 1.257h-2.532v-1.257q0-1.258 0-1.274zM5.441 5.711q-.224 .07-.353 .257-.124 .187-.124 .407 0 .291 .22 .51 .104 .1 .187 .137 .087 .034 .307 .05 .153 0 .697 0 .544 0 .697 0 .22-.016 .303-.05 .087-.037 .191-.137 .22-.219 .22-.51 0-.291-.203-.494-.087-.083-.204-.153l-.103-.05h-.884q-.884 0-.951 .033zM5.491 8.517q-.17 .049-.324 .203-.203 .187-.211 .452-.009 .262 .153 .469 .162 .204 .432 .254 .12 .033 2.959 .033 2.839 0 2.959-.033 .287-.05 .449-.287 .161-.241 .112-.531-.017-.116-.063-.199-.041-.087-.137-.17-.091-.088-.191-.142l-.12-.049-2.959-.017q-2.976 0-3.059 .017zM5.557 11.339q-.357 .066-.518 .39-.158 .324-.009 .647 .054 .083 .146 .171 .095 .083 .195 .137l.12 .049h6.018l.12-.049q.1-.054 .191-.137 .096-.088 .137-.171 .046-.087 .063-.219 .049-.241-.063-.445-.108-.203-.344-.323l-.121-.05h-2.926q-2.905 0-3.009 0z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Invoice
+            </div>
+          </div>
+          <div
+            data-pencil-name="Nav Tugas"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="circle-check"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M8.127 .73q-1.412 .05-2.707 .615-1.29 .56-2.311 1.539-1.017 .976-1.631 2.25-.594 1.224-.731 2.619-.033 .236-.033 .747 0 .51 .033 .747 .137 1.395 .731 2.619 .801 1.702 2.303 2.839 1.507 1.137 3.341 1.461 .648 .12 1.378 .12 .917 0 1.739-.187 .826-.186 1.644-.577 1.531-.751 2.627-2.066 1.096-1.316 1.523-2.968 .357-1.357 .22-2.735-.137-1.378-.73-2.636-.714-1.461-1.968-2.531-1.249-1.071-2.81-1.548-1.224-.374-2.618-.308zM9.301 2.175q1.307 .17 2.42 .826 1.112 .655 1.896 1.71 1.005 1.34 1.225 3.092 .016 .203 .016 .697 0 .494-.016 .697-.17 1.411-.876 2.586-.705 1.17-1.863 1.971-.577 .407-1.275 .681-.697 .27-1.444 .374-.307 .049-.884 .049-.577 0-.884-.049-1.307-.187-2.378-.835-1.071-.647-1.855-1.685-1.005-1.34-1.225-3.092-.016-.203-.016-.697 0-.494 .016-.697 .17-1.362 .814-2.491 .647-1.128 1.739-1.929 .66-.494 1.465-.814 .809-.324 1.61-.394l.307-.033q.117-.017 .577 0 .461 .016 .631 .033zM10.455 6.392q-.083 .033-.154 .062-.066 .025-1.29 1.245l-1.208 1.208-.494-.49q-.324-.324-.44-.411-.154-.137-.241-.17-.083-.033-.236-.033-.154 0-.204 .016-.05 .017-.12 .05-.22 .12-.34 .324-.05 .104-.05 .307v.017q0 .17 .041 .257 .046 .083 .216 .27 .116 .137 .594 .614l.049 .05q.511 .51 .673 .664 .162 .149 .245 .187 .17 .083 .357 .066 .186-.017 .34-.12 .087-.067 1.565-1.544 1.054-1.055 1.274-1.291 .224-.241 .257-.328 .116-.336-.07-.635-.187-.299-.544-.315-.154-.017-.22 0z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Tugas
+            </div>
+          </div>
+          <div
+            data-pencil-name="Nav Dokumen"
+            class="[box-sizing:content-box] w-[219px] h-[36px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#FFFFFF17] [border-width:1px_1px_1px_1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-99.547deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] [margin:-0.5px_-0.5px_-0.5px_-0.5px] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="file-text"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M4.047 .73q-.714 .05-1.241 .544-.527 .494-.648 1.208-.033 .203-.033 6.018 0 5.815 .033 6.018 .121 .648 .569 1.125 .452 .473 1.1 .61 .132 .017 .813 .033h3.86 3.86q.681-.016 .813-.033 .648-.137 1.096-.61 .452-.477 .573-1.125 .033-.203 .033-4.615 0-4.412-.033-4.615-.104-.631-.494-1.121-.137-.17-1.515-1.548-1.087-1.071-1.345-1.299-.253-.233-.506-.353-.374-.187-.818-.237-.17-.033-3.025-.033-2.856 0-3.092 .033zM9.214 3.673v1.544l.05 .17q.103 .274 .299 .494 .195 .22 .431 .34 .17 .088 .274 .104 .154 .033 .494 .05h2.685v7.429q0 .527-.045 .631-.042 .1-.146 .212-.099 .108-.199 .162l-.12 .049h-8.874l-.12-.049q-.1-.054-.203-.162-.1-.112-.146-.212-.041-.104-.041-.851v-5.084-5.084q0-.747 .033-.83 .071-.154 .203-.283 .137-.128 .291-.161 .104-.017 2.602-.017h2.515zM11.899 3.69l1.258 1.257h-2.532v-1.257q0-1.258 0-1.274zM5.441 5.711q-.224 .07-.353 .257-.124 .187-.124 .407 0 .291 .22 .51 .104 .1 .187 .137 .087 .034 .307 .05 .153 0 .697 0 .544 0 .697 0 .22-.016 .303-.05 .087-.037 .191-.137 .22-.219 .22-.51 0-.291-.203-.494-.087-.083-.204-.153l-.103-.05h-.884q-.884 0-.951 .033zM5.491 8.517q-.17 .049-.324 .203-.203 .187-.211 .452-.009 .262 .153 .469 .162 .204 .432 .254 .12 .033 2.959 .033 2.839 0 2.959-.033 .287-.05 .449-.287 .161-.241 .112-.531-.017-.116-.063-.199-.041-.087-.137-.17-.091-.088-.191-.142l-.12-.049-2.959-.017q-2.976 0-3.059 .017zM5.557 11.339q-.357 .066-.518 .39-.158 .324-.009 .647 .054 .083 .146 .171 .095 .083 .195 .137l.12 .049h6.018l.12-.049q.1-.054 .191-.137 .096-.088 .137-.171 .046-.087 .063-.219 .049-.241-.063-.445-.108-.203-.344-.323l-.121-.05h-2.926q-2.905 0-3.009 0z"
+                fill="#ffffff"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left"
+            >
+              Dokumen
+            </div>
+            <div
+              data-pencil-name="Active Bar"
+              class="box-border w-[2px] shrink-0 h-[14px] bg-[#0A84FF] rounded-[2px]"
+            ></div>
+          </div>
+          <div
+            data-pencil-name="Nav Kalender"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="calendar"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M5.557 .73q-.149 .017-.294 .121-.146 .099-.233 .236-.05 .104-.066 .249-.017 .142-.017 .432v.357l-1.614 .017q-.17 .016-.291 .033-.61 .17-1.037 .614-.424 .44-.544 1.071-.033 .116-.033 .983v9.708l.066 .187q.191 .631 .681 1.046 .494 .415 1.141 .486 .187 .033 5.184 .033 4.997 0 5.184-.033 .373-.034 .714-.204 .394-.187 .68-.535 .291-.349 .428-.793l.066-.187v-9.708q0-.867-.033-.983-.12-.631-.548-1.071-.423-.444-1.033-.614-.121-.017-.291-.033l-1.614-.017v-.357q0-.39-.042-.552-.041-.162-.178-.299-.17-.17-.436-.195-.261-.025-.457 .112-.195 .133-.265 .357-.033 .067-.042 .162-.008 .091-.008 .365v.407h-4.25v-.423q0-.291-.008-.374-.009-.087-.042-.153-.104-.258-.307-.374-.203-.12-.461-.071zM4.947 3.976q.017 .307 .025 .386 .008 .075 .042 .179 .07 .116 .17 .219 .257 .237 .614 .179 .357-.058 .511-.382 .033-.104 .041-.17 .008-.071 .025-.39v-.444h4.25v.444q.017 .319 .025 .39 .008 .066 .041 .17 .154 .324 .511 .382 .357 .058 .614-.179 .1-.103 .17-.219 .034-.104 .042-.179 .008-.079 .025-.386v-.423h1.598l.103 .05q.1 .053 .191 .149 .096 .091 .146 .195 .054 .1 .07 .34 .017 .237 .017 1.034v1.054h-11.356l.017-2.092q.016-.203 .033-.253 .12-.324 .428-.444 .066-.017 .203-.033h1.444zM14.161 11.048q0 2.296-.008 2.798-.008 .502-.025 .552-.12 .307-.428 .427l-.116 .05h-10.168l-.116-.05q-.187-.07-.324-.241l-.033-.033q-.054-.066-.071-.186-.033-.171-.033-.731l-.017-5.831h11.356z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Kalender
+            </div>
+          </div>
+          <div
+            data-pencil-name="Group Lainnya"
+            class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.9px] text-left [white-space:nowrap]"
+          >
+            LAINNYA
+          </div>
+          <div
+            data-pencil-name="Nav Laporan"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="trending-up"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M11.169 4.267q-.17 .049-.316 .186-.145 .137-.195 .307-.066 .237 .033 .478 .104 .236 .308 .357 .12 .05 .373 .066 .257 .017 1.224 .017h1.275l-4.3 4.3-1.581-1.561q-1.565-1.565-1.677-1.615-.108-.053-.262-.062-.153-.008-.265 .038-.108 .041-.457 .373-.349 .328-2.1 2.079-2.395 2.399-2.449 2.482-.099 .237-.058 .461 .042 .22 .195 .357 .187 .187 .44 .212 .258 .025 .461-.112 .087-.067 2.141-2.125l2.059-2.071 2.856 2.838q.307 .287 .427 .357 .083 .05 .22 .05h.1q.12 0 .24-.066 .154-.104 .577-.527l4.437-4.42 .017 2.718 .049 .12q.054 .1 .137 .195 .088 .092 .171 .137 .087 .042 .203 .059 .291 .049 .527-.113 .241-.161 .307-.448 .017-.137 0-2.328v-2.212l-.05-.121q-.12-.236-.357-.357l-.103-.049-2.262-.017q-2.258 0-2.345 .017z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Laporan
+            </div>
+          </div>
+          <div
+            data-pencil-name="Nav Pengaturan"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="settings"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M8.263 .73q-.037 .017-.186 .034-.395 .07-.776 .29-.382 .22-.619 .527-.241 .291-.353 .565-.108 .27-.191 .693-.037 .22-.087 .348-.05 .129-.162 .241-.107 .108-.253 .187-.145 .075-.299 .108-.236 .033-.593-.104-.241-.099-.411-.133-.166-.037-.44-.037-.34-.017-.544 .037-.664 .133-1.141 .586-.473 .452-.66 1.074-.187 .619-.016 1.262 .203 .747 .884 1.291 .22 .191 .319 .369 .104 .179 .104 .432 0 .253-.104 .432-.099 .178-.319 .369-.494 .39-.714 .847-.258 .51-.258 1.062 0 .552 .258 1.063 .236 .46 .643 .784 .411 .324 .901 .44 .73 .187 1.531-.137 .307-.116 .577-.075 .274 .042 .502 .258 .228 .211 .282 .602 .067 .456 .254 .834 .274 .56 .817 .909 .544 .348 1.171 .382 .751 .033 1.386-.366 .639-.398 .925-1.095 .104-.274 .154-.623 .054-.349 .203-.535 .154-.187 .357-.291 .378-.17 .835 0 .273 .12 .477 .166 .203 .042 .456 .042 .395 0 .752-.121 .527-.17 .917-.56 .56-.544 .676-1.291 .121-.751-.22-1.448-.22-.457-.697-.83-.236-.187-.34-.374-.1-.191-.1-.444 0-.253 .1-.432 .104-.178 .324-.369 .373-.286 .581-.627 .357-.527 .39-1.145 .033-.623-.249-1.183-.278-.56-.797-.909-.519-.349-1.112-.386-.308-.033-.582 .012-.269 .042-.593 .179-.253 .099-.432 .099-.178 0-.386-.099-.203-.104-.357-.291-.149-.186-.203-.535-.05-.349-.154-.623-.22-.527-.672-.909-.448-.381-1.025-.502-.104-.033-.386-.05-.278-.016-.345 0zM8.874 2.229q.186 .083 .323 .22 .137 .137 .187 .307 .033 .083 .066 .319 .137 .818 .681 1.362 .444 .46 1.071 .631 .154 .049 .245 .058 .095 .008 .353 .008 .303 0 .481-.033 .179-.033 .469-.154 .253-.104 .448-.104 .2 0 .419 .121 .1 .05 .229 .17 .128 .12 .178 .22 .104 .203 .104 .436 0 .228-.104 .431-.05 .121-.12 .2-.067 .074-.22 .191-.934 .751-.934 1.888 0 1.137 .934 1.888 .187 .154 .278 .283 .095 .124 .133 .294 .083 .374-.071 .681-.05 .1-.178 .228-.129 .129-.229 .179-.236 .104-.427 .104-.187 0-.469-.113-.278-.112-.49-.153-.211-.042-.502-.025-.51 .017-.917 .203-.56 .274-.909 .743-.349 .465-.453 1.096-.033 .253-.066 .336-.05 .17-.187 .307-.137 .137-.307 .22-.099 .054-.162 .063-.058 .008-.228 .008-.17 0-.232-.008-.058-.009-.141-.063-.374-.17-.511-.506-.033-.087-.066-.291-.071-.444-.208-.73-.22-.494-.627-.834-.406-.341-.917-.478-.153-.049-.249-.058-.091-.008-.349-.008-.303 0-.481 .033-.178 .033-.469 .154-.253 .104-.452 .104-.195 0-.415-.104-.1-.05-.229-.179-.128-.128-.178-.228-.154-.307-.071-.681 .038-.17 .129-.294 .095-.129 .282-.283 .731-.581 .901-1.465 .033-.149 .033-.423 0-.274-.033-.423-.17-.868-.884-1.465-.17-.117-.241-.191-.066-.079-.116-.2-.137-.286-.087-.576 .054-.291 .257-.511 .203-.22 .511-.274 .153-.017 .286 .004 .137 .017 .34 .1 .274 .104 .494 .145 .22 .042 .506 .025 .291-.017 .494-.058 .208-.046 .461-.179 .374-.186 .664-.477 .511-.527 .648-1.328 .033-.253 .066-.357 .05-.133 .178-.278 .129-.145 .254-.203 .128-.063 .22-.088 .095-.024 .249-.016 .153 .008 .211 .016 .063 .009 .162 .063zM8.06 5.711q-1.091 .187-1.751 1.004-.225 .27-.353 .544-.125 .274-.228 .631-.034 .133-.042 .236-.008 .1-.008 .374 0 .34 .033 .527 .033 .187 .137 .461 .203 .577 .643 1.021 .444 .44 1.021 .643 .274 .104 .461 .137 .187 .033 .527 .033 .34 0 .527-.033 .187-.033 .461-.137 .577-.203 1.017-.643 .444-.444 .647-1.021 .104-.274 .137-.461 .033-.187 .033-.527 0-.34-.033-.527-.033-.187-.137-.461-.253-.676-.809-1.154-.552-.477-1.266-.63-.17-.034-.519-.042-.348-.008-.498 .025zM8.857 7.122q.34 .087 .635 .386 .299 .295 .386 .635 .033 .154 .033 .357 0 .203-.033 .34-.087 .357-.369 .648-.278 .286-.652 .39-.137 .033-.357 .033-.22 0-.357-.033-.373-.104-.656-.39-.278-.291-.365-.648-.033-.137-.033-.34 0-.203 .033-.357 .071-.274 .274-.527 .203-.253 .494-.39 .423-.22 .967-.104z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Pengaturan
+            </div>
+          </div>
+          <div
+            data-pencil-name="Spacer"
+            class="box-border w-full [flex:1_1_0] flex flex-col gap-0 justify-start items-start"
+          ></div>
+          <div
+            data-pencil-name="Plan Usage"
+            class="box-border w-full h-fit shrink-0 flex flex-col gap-[8px] p-[12px] justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-102.804deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px]"
+          >
+            <div
+              data-pencil-name="Plan Top"
+              class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-between items-center"
+            >
+              <div
+                data-pencil-name="Plan Label"
+                class="text-[11.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                Paket Tim
+              </div>
+              <div
+                data-pencil-name="Plan Count"
+                class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                8 / 20 pengguna
+              </div>
+            </div>
+            <div
+              data-pencil-name="Progress Track"
+              class="box-border w-full h-[4px] shrink-0 flex flex-row gap-0 justify-start items-start bg-[#FFFFFF14] rounded-[100px]"
+            >
+              <div
+                data-pencil-name="Progress Fill"
+                class="box-border w-[77px] shrink-0 h-[4px] bg-[#0A84FF] rounded-[100px]"
+              ></div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="Account"
+            class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[8px_2px_0px_2px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+          >
+            <div
+              data-pencil-name="Avatar"
+              class="box-border w-[30px] shrink-0 h-[30px] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF1F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-135deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px]"
+            >
+              <div
+                data-pencil-name="Initials"
+                class="text-[10.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                AR
+              </div>
+            </div>
+            <div
+              data-pencil-name="Account Text"
+              class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] justify-start items-start"
+            >
+              <div
+                data-pencil-name="Name"
+                class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                Andi Rahmat
+              </div>
+              <div
+                data-pencil-name="Role"
+                class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                Owner
+              </div>
+            </div>
+            <svg
+              data-pencil-name="More"
+              viewBox="0 0 15 15"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="ellipsis"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[15px] shrink-0 h-[15px] overflow-visible"
+            >
+              <path
+                d="M2.97 6.27q-.286 .014-.538 .194-.363 .241-.491 .64-.125 .396 .007 .795 .136 .396 .498 .652 .282 .194 .674 .194 .271 0 .473-.08 .201-.085 .402-.286 .205-.205 .286-.407 .084-.201 .084-.472 0-.271-.084-.472-.081-.202-.275-.4-.164-.164-.315-.238-.329-.164-.721-.12zM7.365 6.27q-.224 .014-.403 .106-.257 .121-.429 .337-.172 .216-.249 .472-.029 .121-.029 .315 0 .194 .029 .315 .092 .33 .33 .571 .241 .238 .571 .33 .121 .029 .315 .029 .194 0 .315-.029 .33-.092 .568-.33 .241-.241 .333-.571 .029-.121 .029-.315 0-.194-.029-.315-.077-.256-.249-.472-.172-.216-.429-.337-.282-.15-.673-.106zM11.73 6.27q-.421 .029-.751 .358-.179 .198-.264 .4-.08 .201-.08 .472 0 .271 .08 .48 .085 .208 .286 .406 .205 .194 .407 .279 .201 .08 .472 .08 .392 0 .674-.194 .362-.256 .494-.652 .136-.399 .007-.795-.124-.399-.494-.644-.366-.249-.831-.19z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          data-pencil-name="Main"
+          class="box-border [flex:1_1_0] h-full flex flex-col gap-0 justify-start items-start"
+        >
+          <div
+            data-pencil-name="Top Bar"
+            class="box-border w-full h-[62px] shrink-0 flex flex-row gap-0 p-[0px_28px] justify-between items-center [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+          >
+            <div
+              data-pencil-name="Top Left"
+              class="box-border w-fit shrink-0 h-fit flex flex-row gap-[10px] justify-start items-center"
+            >
+              <div
+                data-pencil-name="Current Page"
+                class="text-[13px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                Dokumen
+              </div>
+              <div
+                data-pencil-name="Divider"
+                class="box-border w-[1px] shrink-0 h-[14px] bg-[#FFFFFF17]"
+              ></div>
+              <div
+                data-pencil-name="Context"
+                class="text-[13px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                DOC-2026-0183
+              </div>
+            </div>
+            <div
+              data-pencil-name="Top Right"
+              class="box-border w-fit shrink-0 h-fit flex flex-row gap-[10px] justify-start items-center"
+            >
+              <div
+                data-pencil-name="Search"
+                class="box-border w-[262px] shrink-0 h-[34px] flex flex-row gap-[8px] p-[0px_12px] justify-start items-center bg-[#FFFFFF0F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-97.394deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px]"
+              >
+                <svg
+                  data-pencil-name="Search Icon"
+                  viewBox="0 0 14 14"
+                  preserveAspectRatio="xMidYMid meet"
+                  data-icon-name="search"
+                  data-icon-set="lucide"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[14px] shrink-0 h-[14px] overflow-visible"
+                >
+                  <path
+                    d="M6.005 1.176q-.041 .013-.235 .027-.575 .072-1.163 .291-.587 .215-1.093 .55-.393 .267-.749 .612-.355 .342-.622 .704-.646 .923-.868 2.03-.058 .28-.079 .462-.02 .181-.02 .574 0 .434 .027 .68 .027 .243 .127 .595 .194 .755 .601 1.435 .407 .677 .967 1.183 .407 .362 .817 .601 .414 .24 .92 .435 1.063 .393 2.218 .293 1.155-.099 2.15-.659 .126-.069 .335-.209 .208-.14 .294-.212l.055-.054 1.107 1.107q1.121 1.104 1.203 1.155 .086 .048 .239 .048 .154 0 .236-.034 .086-.038 .181-.133 .099-.099 .134-.181 .037-.086 .037-.24 0-.153-.051-.235-.048-.086-1.152-1.207l-1.107-1.107 .054-.069q.059-.055 .199-.253 .823-1.23 .892-2.707 .072-1.476-.639-2.765-.534-.967-1.422-1.644-.889-.68-1.955-.933-.294-.068-.54-.096-.243-.031-.605-.044-.434 0-.493 0zM6.747 2.352q.379 .013 .793 .14 .414 .126 .79 .321 .741 .393 1.288 1.08 .547 .684 .756 1.497 .071 .28 .092 .499 .02 .215 .02 .509 0 .701-.194 1.303-.394 1.162-1.34 1.91-.944 .749-2.16 .875-.199 .014-.493 .007-.294-.007-.488-.034-.534-.085-1.039-.308-.503-.225-.937-.56-.14-.127-.352-.342-.209-.219-.332-.373-.574-.769-.741-1.695-.086-.434-.065-.909 .02-.475 .119-.896 .294-1.148 1.19-1.958 .895-.814 2.057-1.025 .182-.028 .421-.041 .239-.014 .348-.014z"
+                    fill="#ebebf5"
+                    fill-opacity="0.3608"
+                  />
+                </svg>
+                <div
+                  data-pencil-name="Placeholder"
+                  class="text-[12px]/[normal] box-border [flex:1_1_0] text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                >
+                  Cari klien, invoice, tugas…
+                </div>
+                <div
+                  data-pencil-name="Kbd"
+                  class="box-border w-fit shrink-0 h-fit flex flex-row gap-0 p-[2px_5px] justify-start items-start bg-[#FFFFFF14] rounded-[5px]"
+                >
+                  <div
+                    data-pencil-name="Kbd Label"
+                    class="text-[9.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                  >
+                    ⌘K
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="Notifications"
+                class="box-border w-[34px] shrink-0 h-[34px] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF0F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-135deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px] relative"
+              >
+                <svg
+                  data-pencil-name="Bell"
+                  viewBox="0 0 15 15"
+                  preserveAspectRatio="xMidYMid meet"
+                  data-icon-name="bell"
+                  data-icon-set="lucide"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[15px] shrink-0 h-[15px] overflow-visible relative [z-index:0]"
+                >
+                  <path
+                    d="M7.244 .645q-.674 .029-1.311 .27-.638 .239-1.161 .674-.678 .542-1.106 1.315-.425 .773-.517 1.626-.014 .179-.036 .751-.022 .567-.062 .93-.037 .359-.14 .732-.106 .465-.3 .843-.15 .329-.315 .556-.165 .224-.542 .627-.238 .271-.329 .413-.088 .143-.136 .337-.044 .15-.029 .348 .014 .194 .058 .33 .183 .494 .649 .718l.044 .029q.106 .062 .3 .077 .252 .014 1.124 .029h8.13q.872-.015 1.124-.029 .194-.015 .301-.077l.044-.029q.465-.224 .648-.718 .044-.136 .058-.33 .015-.198-.029-.348-.048-.194-.139-.344-.088-.15-.326-.406-.377-.403-.542-.627-.165-.227-.315-.556-.179-.359-.286-.747-.102-.392-.15-.78-.044-.392-.073-.978-.015-.78-.092-1.125-.223-1.157-1.003-2.039-.78-.887-1.89-1.264-.794-.252-1.651-.208zM7.98 1.919q.494 .077 .945 .304 .45 .223 .794 .597 .495 .494 .722 1.139 .102 .271 .139 .527 .04 .253 .055 .795 .014 .63 .073 1.087 .062 .458 .169 .909 .179 .732 .501 1.303 .322 .572 .908 1.202l.209 .208h-9.99l.209-.208q.586-.63 .908-1.202 .322-.571 .502-1.303 .106-.451 .164-.909 .063-.457 .085-1.087 .022-.63 .073-.938 .055-.307 .227-.681 .172-.377 .494-.736 .323-.363 .681-.586 .649-.392 1.429-.45 .088-.015 .333 0 .249 .014 .37 .029zM6.226 12.524q-.242 .092-.356 .301-.109 .208-.051 .45 .015 .092 .128 .264 .114 .172 .235 .293 .538 .538 1.318 .538 .78 0 1.318-.538 .121-.121 .235-.293 .113-.172 .128-.264 .059-.209-.04-.41-.096-.205-.29-.311-.091-.044-.271-.044-.12 0-.164 .014-.044 .015-.121 .044-.106 .063-.194 .169-.121 .165-.191 .223-.066 .059-.157 .106-.088 .044-.253 .044-.165 0-.256-.044-.088-.047-.158-.106-.066-.058-.187-.223-.164-.213-.465-.227-.15 0-.208 .014z"
+                    fill="#ebebf5"
+                    fill-opacity="0.651"
+                  />
+                </svg>
+                <div
+                  data-pencil-name="Unread"
+                  class="box-border w-[6px] h-[6px] absolute left-[21px] top-[9px] bg-[#FF453A] [border:1.5px_solid_#08080C] rounded-[50%] [z-index:1]"
+                ></div>
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="Content"
+            class="box-border w-full [flex:1_1_0] flex flex-col gap-[16px] p-[22px_28px] justify-start items-start"
+          >
+            <div
+              data-pencil-name="Page Header"
+              class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-between items-end"
+            >
+              <div
+                data-pencil-name="Header Text"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-[5px] justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Eyebrow"
+                  class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.9px] text-left [white-space:nowrap]"
+                >
+                  DOKUMEN · LEGALITAS
+                </div>
+                <div
+                  data-pencil-name="Title Row"
+                  class="box-border w-fit h-fit shrink-0 flex flex-row gap-[9px] justify-start items-center"
+                >
+                  <div
+                    data-pencil-name="Title"
+                    class="text-[22px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold tracking-[-0.6px] text-left [white-space:nowrap]"
+                  >
+                    Perjanjian Kerja Sama 2027
+                  </div>
+                  <div
+                    data-pencil-name="Status"
+                    class="box-border w-fit shrink-0 h-fit flex flex-row gap-[5px] p-[3px_8px] justify-start items-center bg-[#FF9F0A1F] rounded-[100px]"
+                  >
+                    <div
+                      data-pencil-name="Dot"
+                      class="box-border w-[5px] shrink-0 h-[5px] bg-[#FF9F0A] rounded-[50%]"
+                    ></div>
+                    <div
+                      data-pencil-name="Label"
+                      class="text-[10.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                    >
+                      Menunggu tanda tangan
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Meta"
+                  class="text-[13px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                >
+                  Arsitama Group · DOC-2026-0183 · versi 1.2 · dibuat 22 Nov 2026 oleh Andi
+                </div>
+              </div>
+              <div
+                data-pencil-name="Header Actions"
+                class="box-border w-fit shrink-0 h-fit flex flex-row gap-[8px] justify-start items-center"
+              >
+                <div
+                  data-pencil-name="Action Salin link"
+                  class="box-border w-fit shrink-0 h-[34px] flex flex-row gap-[6px] p-[0px_14px] justify-center items-center bg-[#00000000] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-108.435deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px]"
+                >
+                  <svg
+                    data-pencil-name="Icon"
+                    viewBox="0 0 14 14"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="copy"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[14px] shrink-0 h-[14px] overflow-visible"
+                  >
+                    <path
+                      d="M2.157 .602q-.294 .027-.588 .167-.294 .14-.506 .366-.308 .321-.434 .782l-.041 .168v6.33l.041 .168q.225 .782 .913 1.134 .208 .11 .468 .168 .26 .054 .413 .027 .25-.055 .39-.243 .14-.191 .085-.444-.027-.167-.16-.308-.133-.14-.4-.167-.393-.041-.533-.349l-.041-.099v-6.104l.041-.099q.099-.195 .294-.294l.099-.041h6.104l.099 .041q.308 .14 .349 .519 .027 .267 .181 .421 .127 .126 .308 .153 .294 .055 .506-.153 .112-.113 .147-.246 .034-.134 .02-.329-.085-.646-.526-1.076-.441-.434-1.084-.492-.167-.028-3.066-.028-2.898 0-3.079 .028zM5.657 4.102q-.294 .027-.588 .167-.294 .14-.506 .379-.308 .322-.434 .797l-.041 .171v6.299l.041 .168q.072 .252 .181 .44 .113 .188 .294 .373 .185 .181 .373 .294 .188 .109 .441 .181l.167 .041h6.33l.168-.041q.253-.072 .44-.181 .188-.113 .37-.294 .184-.185 .294-.373 .112-.188 .184-.44l.041-.168v-6.33l-.041-.168q-.126-.461-.434-.782-.448-.475-1.135-.547-.167-.014-3.066-.014-2.898 0-3.079 .028zM11.901 5.305q.195 .099 .294 .294l.041 .099v6.104l-.027 .086q-.126 .263-.379 .335-.082 .027-3.08 .027-2.998 0-3.08-.027-.252-.072-.379-.335l-.027-.086v-6.104l.041-.099q.113-.25 .379-.322 .086-.027 3.107-.027l3.011 .014z"
+                      fill="#ebebf5"
+                      fill-opacity="0.3608"
+                    />
+                  </svg>
+                  <div
+                    data-pencil-name="Label"
+                    class="text-[12.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                  >
+                    Salin link
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Action Cabut link"
+                  class="box-border w-fit shrink-0 h-[34px] flex flex-row gap-[6px] p-[0px_14px] justify-center items-center bg-[#00000000] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-107.475deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px]"
+                >
+                  <svg
+                    data-pencil-name="Icon"
+                    viewBox="0 0 14 14"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="link-2-off"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[14px] shrink-0 h-[14px] overflow-visible"
+                  >
+                    <path
+                      d="M1.077 .602q-.294 .027-.428 .3-.129 .274 .011 .54 .027 .069 1.117 1.169 1.094 1.097 1.094 1.097l-.154 .072q-.574 .24-1.066 .708-.489 .468-.742 1.042-.321 .728-.321 1.47 0 .742 .314 1.456 .315 .714 .944 1.234 .632 .516 1.387 .697 .294 .072 .476 .086 .184 .013 .854 .013h.841l.099-.041q.195-.099 .27-.287 .079-.191 .027-.393-.048-.202-.215-.328-.082-.058-.147-.072-.062-.013-.256-.027l-.633-.014q-.81-.013-.95-.041-.759-.171-1.261-.741-.407-.465-.533-1.081-.041-.181-.041-.461 0-.28 .041-.461 .126-.616 .533-1.081 .547-.628 1.371-.755l.14-.027 1.736 1.75h-.53q-.407 0-.492 .007-.082 .006-.14 .034-.222 .113-.301 .338-.075 .222 .007 .434 .058 .096 .14 .181 .086 .082 .168 .12 .085 .034 .252 .034h2.058l2.871 2.871q2.871 2.868 2.94 2.912 .266 .123 .533 0 .266-.126 .307-.42 .042-.198-.041-.379-.044-.055-5.882-5.907-5.838-5.855-5.964-5.937-.181-.153-.434-.112zM8.61 3.514q-.127 .027-.239 .133-.11 .106-.168 .232-.068 .209 .014 .428 .085 .215 .294 .314l.113 .041 .813 .014q.824 .013 .95 .041 .701 .154 1.183 .639 .485 .482 .639 1.169 .027 .181 .027 .468 0 .287-.041 .468-.099 .476-.352 .855-.112 .154-.14 .246-.027 .089-.027 .215 .014 .352 .321 .506 .099 .041 .253 .041 .154 0 .253-.041 .154-.085 .335-.352 .489-.742 .574-1.678 .055-.773-.246-1.535-.301-.762-.875-1.295-.895-.797-2.058-.909-.167-.014-.854-.014-.684 0-.769 .014z"
+                      fill="#ebebf5"
+                      fill-opacity="0.3608"
+                    />
+                  </svg>
+                  <div
+                    data-pencil-name="Label"
+                    class="text-[12.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                  >
+                    Cabut link
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="New Link"
+                  class="box-border w-fit shrink-0 h-[34px] [box-shadow:0px_5px_14px_#0A84FF52] flex flex-row gap-[6px] p-[0px_14px] justify-center items-center bg-[#0A84FF] rounded-[100px]"
+                >
+                  <svg
+                    data-pencil-name="Icon"
+                    viewBox="0 0 14 14"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="link"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[14px] shrink-0 h-[14px] overflow-visible"
+                  >
+                    <path
+                      d="M9.365 .673q-.53 .069-.994 .294-.335 .168-.629 .39-.168 .126-.769 .728-.602 .602-.633 .673-.095 .181-.061 .366 .034 .181 .167 .314 .134 .13 .328 .161 .199 .027 .366-.072 .055-.027 .643-.608 .588-.581 .728-.68 .547-.376 1.176-.434 .687-.055 1.274 .253 .588 .307 .94 .909 .281 .478 .308 1.053 .027 .57-.212 1.09-.096 .181-.167 .294-.099 .14-.335 .393-.181 .181-.786 .783-1.005 1.022-1.132 1.107-.352 .28-.8 .4-.447 .116-.868 .061-.936-.112-1.538-.84-.126-.141-.205-.195-.075-.058-.174-.086-.222-.068-.434 .045-.209 .109-.281 .335-.041 .167-.006 .307 .034 .14 .16 .308 .646 .813 1.624 1.135 .981 .321 1.975 .068 .728-.195 1.344-.67 .126-.099 1.128-1.1 1.001-1.002 1.097-1.128 .588-.728 .741-1.679 .045-.181 .045-.523 0-.345-.045-.526-.194-1.176-1.004-1.962-.407-.407-.913-.656-.503-.253-1.077-.321-.212-.031-.506-.031-.294 0-.475 .044zM5.349 4.703q-.926 .127-1.682 .701-.126 .113-1.107 1.087-.977 .97-1.131 1.138-.506 .619-.701 1.374-.055 .249-.079 .427-.02 .175-.02 .455 0 .28 .014 .448 .017 .167 .085 .42 .181 .728 .677 1.33 .499 .601 1.172 .936 .728 .352 1.525 .352 .84 0 1.568-.366 .335-.167 .564-.348 .233-.181 .78-.742 .434-.434 .54-.54 .106-.106 .133-.174 .068-.226-.01-.434-.075-.212-.284-.308-.099-.058-.239-.058h-.014q-.14 0-.212 .031-.068 .027-.208 .153-.099 .096-.448 .448l-.027 .028q-.602 .587-.728 .687-.352 .249-.773 .369-.417 .119-.824 .078-.587-.058-1.059-.352-.468-.294-.756-.782-.287-.493-.314-1.07-.027-.581 .212-1.101 .096-.181 .167-.294 .1-.14 .335-.393 .182-.181 .769-.783 1.009-1.008 1.135-1.107 .533-.403 1.234-.475 .561-.041 1.09 .184 .534 .223 .91 .684 .112 .127 .188 .185 .078 .054 .177 .082 .154 .041 .308 0 .154-.041 .273-.161 .12-.12 .147-.294 .028-.178-.041-.331-.03-.083-.164-.243-.13-.161-.27-.301-.406-.393-.926-.636-.516-.246-1.09-.318-.14-.013-.448-.013-.308 0-.448 .027z"
+                      fill="#ffffff"
+                    />
+                  </svg>
+                  <div
+                    data-pencil-name="Label"
+                    class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                  >
+                    Buat link baru
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-name="Columns"
+              class="box-border w-full [flex:1_1_0] flex flex-row gap-[16px] justify-start items-start"
+            >
+              <div
+                data-pencil-name="Left Column"
+                class="box-border [flex:1_1_0] h-full flex flex-col gap-[16px] justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Document Preview"
+                  class="box-border w-full [flex:1_1_0] flex flex-col gap-[18px] p-[20px_22px] justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-132.873deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px] overflow-hidden"
+                >
+                  <div
+                    data-pencil-name="Doc Top"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-between items-start"
+                  >
+                    <div
+                      data-pencil-name="Doc Brand"
+                      class="box-border w-fit shrink-0 h-fit flex flex-row gap-[9px] justify-start items-center"
+                    >
+                      <div
+                        data-pencil-name="Mark"
+                        class="box-border w-[28px] shrink-0 h-[28px] flex flex-row gap-0 justify-center items-center bg-[#0A84FF] rounded-[8px]"
+                      >
+                        <div
+                          data-pencil-name="Glyph"
+                          class="text-[13px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-bold text-left [white-space:nowrap]"
+                        >
+                          S
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Brand Name"
+                        class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Santosa Studio
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Doc Label Block"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-[2px] justify-start items-end"
+                    >
+                      <div
+                        data-pencil-name="Doc Kind"
+                        class="text-[9px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[1px] text-left [white-space:nowrap]"
+                      >
+                        PERJANJIAN KERJA SAMA
+                      </div>
+                      <div
+                        data-pencil-name="Doc No"
+                        class="text-[14px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        DOC-2026-0183
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Doc Meta"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[18px] p-[10px_0px] justify-start items-start [border-width:1px_0px_1px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Meta KLIEN"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[3px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Key"
+                        class="text-[8.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.7px] text-left [white-space:nowrap]"
+                      >
+                        PARA PIHAK
+                      </div>
+                      <div
+                        data-pencil-name="Value"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Santosa ↔ Arsitama
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Meta DISIAPKAN"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[3px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Key"
+                        class="text-[8.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.7px] text-left [white-space:nowrap]"
+                      >
+                        DISIAPKAN
+                      </div>
+                      <div
+                        data-pencil-name="Value"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Andi Rahmat
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Meta TANGGAL"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[3px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Key"
+                        class="text-[8.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.7px] text-left [white-space:nowrap]"
+                      >
+                        TANGGAL
+                      </div>
+                      <div
+                        data-pencil-name="Value"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        22 Nov 2026
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Meta BERLAKU S/D"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[3px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Key"
+                        class="text-[8.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.7px] text-left [white-space:nowrap]"
+                      >
+                        BERLAKU S/D
+                      </div>
+                      <div
+                        data-pencil-name="Value"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        31 Des 2027
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Clause 0"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Clause Title"
+                      class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      1 · Para pihak
+                    </div>
+                    <div
+                      data-pencil-name="Clause Body"
+                      class="text-[10.5px]/[18px] box-border w-full text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      Perjanjian ini dibuat antara Santosa Studio (Penyedia) dan Arsitama Group
+                      (Klien), masing-masing diwakili oleh penanda tangan yang sah.
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Clause 1"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Clause Title"
+                      class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      2 · Ruang lingkup pekerjaan
+                    </div>
+                    <div
+                      data-pencil-name="Clause Body"
+                      class="text-[10.5px]/[18px] box-border w-full text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      Identitas merek utama, panduan merek 48 halaman, dan 10 aset sosial media
+                      untuk periode 2027, sesuai lampiran A.
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Clause 2"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Clause Title"
+                      class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      3 · Biaya &amp; pembayaran
+                    </div>
+                    <div
+                      data-pencil-name="Clause Body"
+                      class="text-[10.5px]/[18px] box-border w-full text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      Nilai kontrak Rp 148.200.000, dibayar 50% saat penandatanganan dan 50% saat
+                      serah terima. Jatuh tempo 14 hari sejak invoice diterbitkan.
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Clause 3"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Clause Title"
+                      class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      4 · Jangka waktu
+                    </div>
+                    <div
+                      data-pencil-name="Clause Body"
+                      class="text-[10.5px]/[18px] box-border w-full text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      Berlaku 1 Januari – 31 Desember 2027 dan dapat diperpanjang melalui addendum
+                      tertulis yang ditandatangani kedua pihak.
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Clause 4"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Clause Title"
+                      class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      5 · Kerahasiaan &amp; kepemilikan
+                    </div>
+                    <div
+                      data-pencil-name="Clause Body"
+                      class="text-[10.5px]/[18px] box-border w-full text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      Kedua pihak menjaga kerahasiaan data dan dokumen. Hak atas karya beralih
+                      kepada Klien setelah pelunasan penuh diterima.
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Clause 5"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Clause Title"
+                      class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      6 · Pengakhiran &amp; hukum
+                    </div>
+                    <div
+                      data-pencil-name="Clause Body"
+                      class="text-[10.5px]/[18px] box-border w-full text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      Perjanjian dapat diakhiri dengan pemberitahuan 30 hari. Perjanjian ini tunduk
+                      pada hukum Republik Indonesia.
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Clause 7 · Force majeure"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Clause Title"
+                      class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      7 · Force majeure
+                    </div>
+                    <div
+                      data-pencil-name="Clause Body"
+                      class="text-[10.5px]/[18px] box-border w-full text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      Kedua pihak dibebaskan dari kewajiban apabila terjadi keadaan di luar kendali,
+                      dengan pemberitahuan tertulis maksimal 7 hari.
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Clause 8 · Lampiran"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Clause Title"
+                      class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      8 · Lampiran
+                    </div>
+                    <div
+                      data-pencil-name="Clause Body"
+                      class="text-[10.5px]/[18px] box-border w-full text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      Lampiran A (lingkup kerja) dan Lampiran B (jadwal pembayaran) merupakan bagian
+                      tidak terpisahkan dari perjanjian ini.
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Sign Block"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[24px] p-[14px_0px_0px_0px] justify-start items-start [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Sign Pemberi"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[4px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Role"
+                        class="text-[9px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.6px] text-left [white-space:nowrap]"
+                      >
+                        Pemberi
+                      </div>
+                      <div
+                        data-pencil-name="Line"
+                        class="box-border w-[140px] h-[1px] shrink-0 flex flex-row gap-0 justify-start items-start bg-[#FFFFFF33]"
+                      ></div>
+                      <div
+                        data-pencil-name="Who"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Andi Rahmat · Owner
+                      </div>
+                      <div
+                        data-pencil-name="Date"
+                        class="text-[9.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        22 Nov 2026
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Sign Penerima"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[4px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Role"
+                        class="text-[9px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.6px] text-left [white-space:nowrap]"
+                      >
+                        Penerima
+                      </div>
+                      <div
+                        data-pencil-name="Line"
+                        class="box-border w-[140px] h-[1px] shrink-0 flex flex-row gap-0 justify-start items-start bg-[#FFFFFF33]"
+                      ></div>
+                      <div
+                        data-pencil-name="Who"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Hendra Gunawan · Direktur
+                      </div>
+                      <div
+                        data-pencil-name="Date"
+                        class="text-[9.5px]/[normal] box-border text-[#FF9F0A] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        menunggu tanda tangan
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Doc Page Footer"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[10px_0px_0px_0px] justify-between items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Page Nav"
+                      class="box-border w-fit shrink-0 h-fit flex flex-row gap-[8px] justify-start items-center"
+                    >
+                      <div
+                        data-pencil-name="Nav chevron-left"
+                        class="box-border w-[22px] shrink-0 h-[22px] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF0F] rounded-[6px]"
+                      >
+                        <svg
+                          data-pencil-name="Icon"
+                          viewBox="0 0 12 12"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="chevron-left"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          class="box-border w-[12px] shrink-0 h-[12px] overflow-visible"
+                        >
+                          <path
+                            d="M7.368 2.52q-.073 .023-.167 .096-.12 .109-.457 .443l-1.104 1.092q-1.559 1.562-1.597 1.635-.035 .07-.035 .214 0 .144 .041 .223 .044 .076 1.597 1.632 1.555 1.552 1.631 1.596 .079 .041 .211 .041 .132 0 .202-.029 .074-.032 .156-.114 .085-.085 .114-.156 .032-.073 .032-.205 0-.132-.038-.202-.035-.073-1.389-1.43l-1.356-1.356 1.356-1.356q1.354-1.357 1.389-1.427 .038-.073 .038-.205 0-.132-.032-.202-.029-.074-.1-.159-.143-.131-.337-.143-.12 0-.155 .012z"
+                            fill="#ebebf5"
+                            fill-opacity="0.3608"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        data-pencil-name="Nav chevron-right"
+                        class="box-border w-[22px] shrink-0 h-[22px] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF0F] rounded-[6px]"
+                      >
+                        <svg
+                          data-pencil-name="Icon"
+                          viewBox="0 0 12 12"
+                          preserveAspectRatio="xMidYMid meet"
+                          data-icon-name="chevron-right"
+                          data-icon-set="lucide"
+                          xmlns="http://www.w3.org/2000/svg"
+                          class="box-border w-[12px] shrink-0 h-[12px] overflow-visible"
+                        >
+                          <path
+                            d="M4.368 2.52q-.217 .073-.325 .263-.035 .073-.035 .217 0 .144 .035 .217 .038 .07 1.392 1.427l1.356 1.356-1.356 1.356q-1.354 1.357-1.392 1.43-.035 .07-.035 .202 0 .132 .029 .205 .032 .071 .114 .156 .085 .082 .156 .114 .073 .029 .205 .029 .132 0 .208-.041 .079-.044 1.632-1.596 1.555-1.556 1.596-1.632 .044-.079 .044-.223 0-.144-.038-.214-.035-.073-1.594-1.635l-1.236-1.224q-.287-.287-.395-.358-.085-.061-.17-.061h-.036q-.12 0-.155 .012z"
+                            fill="#ebebf5"
+                            fill-opacity="0.3608"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        data-pencil-name="Page"
+                        class="text-[9.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        Halaman 1 dari 4 · versi 1.2
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Zoom"
+                      class="text-[9.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                    >
+                      100% · PDF 3,1 MB
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="Right Column"
+                class="box-border w-[352px] shrink-0 h-full flex flex-col gap-[16px] justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Signature Request"
+                  class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-121.298deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px] overflow-hidden"
+                >
+                  <div
+                    data-pencil-name="Card Head"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[10px_14px] justify-between items-center"
+                  >
+                    <div
+                      data-pencil-name="Title"
+                      class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      Perjanjian Kerja Sama 2027
+                    </div>
+                    <div
+                      data-pencil-name="Chip"
+                      class="box-border w-fit shrink-0 h-fit flex flex-row gap-[5px] p-[2px_7px] justify-start items-center bg-[#30D1581F] rounded-[100px]"
+                    >
+                      <div
+                        data-pencil-name="Dot"
+                        class="box-border w-[5px] shrink-0 h-[5px] bg-[#30D158] rounded-[50%]"
+                      ></div>
+                      <div
+                        data-pencil-name="Label"
+                        class="text-[9.5px]/[normal] box-border text-[#30D158] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Link aktif
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Request Body"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-[9px] p-[10px_14px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Req Penanda tangan"
+                      class="box-border w-full h-fit shrink-0 flex flex-row gap-[10px] justify-between items-start"
+                    >
+                      <div
+                        data-pencil-name="Key"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        Penanda tangan
+                      </div>
+                      <div
+                        data-pencil-name="Value"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Hendra Gunawan
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Req Email"
+                      class="box-border w-full h-fit shrink-0 flex flex-row gap-[10px] justify-between items-start"
+                    >
+                      <div
+                        data-pencil-name="Key"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        Email
+                      </div>
+                      <div
+                        data-pencil-name="Value"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        hendra@arsitama.co
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Req Berlaku"
+                      class="box-border w-full h-fit shrink-0 flex flex-row gap-[10px] justify-between items-start"
+                    >
+                      <div
+                        data-pencil-name="Key"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        Berlaku
+                      </div>
+                      <div
+                        data-pencil-name="Value"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        14 hari · s/d 6 Des 2026
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Req Dibuka"
+                      class="box-border w-full h-fit shrink-0 flex flex-row gap-[10px] justify-between items-start"
+                    >
+                      <div
+                        data-pencil-name="Key"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        Dibuka
+                      </div>
+                      <div
+                        data-pencil-name="Value"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        3 kali · terakhir 1 jam lalu
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Link Box"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-[8px] p-[0px_14px_12px_14px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Link Row"
+                      class="box-border w-full h-[32px] shrink-0 flex flex-row gap-0 p-[0px_10px] justify-between items-center bg-[#FFFFFF0F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-95.641deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[9px]"
+                    >
+                      <div
+                        data-pencil-name="Link Text"
+                        class="text-[11px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        /sign/••••••••••7f3a
+                      </div>
+                      <svg
+                        data-pencil-name="Copy"
+                        viewBox="0 0 12 12"
+                        preserveAspectRatio="xMidYMid meet"
+                        data-icon-name="copy"
+                        data-icon-set="lucide"
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="box-border w-[12px] shrink-0 h-[12px] overflow-visible"
+                      >
+                        <path
+                          d="M1.849 .516q-.252 .023-.504 .143-.252 .12-.434 .314-.264 .275-.372 .671l-.035 .143v5.426l.035 .143q.193 .671 .782 .973 .179 .094 .402 .144 .222 .047 .354 .023 .214-.047 .334-.208 .12-.164 .073-.381-.023-.143-.137-.263-.115-.121-.343-.144-.337-.035-.457-.299l-.035-.085v-5.232l.035-.085q.085-.167 .252-.252l.085-.035h5.232l.085 .035q.264 .12 .299 .445 .023 .229 .155 .361 .109 .108 .264 .131 .252 .047 .434-.131 .096-.097 .126-.211 .029-.115 .017-.282-.073-.553-.451-.923-.378-.372-.929-.421-.143-.024-2.628-.024-2.484 0-2.639 .024zM4.849 3.516q-.252 .023-.504 .143-.252 .12-.434 .325-.264 .276-.372 .683l-.035 .146v5.4l.035 .143q.062 .217 .155 .378 .097 .162 .252 .32 .159 .155 .32 .252 .161 .093 .378 .155l.143 .035h5.426l.143-.035q.217-.062 .378-.155 .162-.097 .317-.252 .158-.158 .252-.32 .096-.161 .158-.378l.035-.143v-5.426l-.035-.143q-.108-.396-.372-.671-.384-.408-.973-.469-.143-.012-2.628-.012-2.484 0-2.639 .024zM10.201 4.547q.167 .085 .252 .252l.035 .085v5.232l-.023 .073q-.109 .226-.325 .288-.071 .023-2.64 .023-2.569 0-2.64-.023-.216-.062-.325-.288l-.023-.073v-5.232l.035-.085q.097-.214 .325-.276 .073-.023 2.663-.023l2.581 .012z"
+                          fill="#0a84ff"
+                        />
+                      </svg>
+                    </div>
+                    <div
+                      data-pencil-name="Link Note"
+                      class="text-[9.5px]/[14px] box-border w-full text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      Token 256-bit disimpan sebagai hash — link asli hanya tampil sekali saat
+                      dibuat.
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Audit Trail"
+                  class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-119.481deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px] overflow-hidden"
+                >
+                  <div
+                    data-pencil-name="Card Head"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[10px_14px] justify-between items-center [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Title"
+                      class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      Perjanjian Kerja Sama 2027
+                    </div>
+                    <div
+                      data-pencil-name="Note"
+                      class="text-[9.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                    >
+                      tidak dapat diubah
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Audit Dokumen dibuat"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[7px_14px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Dot"
+                      class="box-border w-[6px] shrink-0 h-[6px] bg-[#EBEBF55C] rounded-[50%]"
+                    ></div>
+                    <div
+                      data-pencil-name="Audit Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Audit Title"
+                        class="text-[10.5px]/[14px] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Perjanjian diunggah
+                      </div>
+                      <div
+                        data-pencil-name="Audit Meta"
+                        class="text-[9px]/[12px] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        24 Nov · 09.12 · Sari
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Audit Link dibuat"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[7px_14px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Dot"
+                      class="box-border w-[6px] shrink-0 h-[6px] bg-[#0A84FF] rounded-[50%]"
+                    ></div>
+                    <div
+                      data-pencil-name="Audit Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Audit Title"
+                        class="text-[10.5px]/[14px] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Link dibuat
+                      </div>
+                      <div
+                        data-pencil-name="Audit Meta"
+                        class="text-[9px]/[12px] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        24 Nov · 09.15 · Sari
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Audit Link dibuka klien"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[7px_14px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Dot"
+                      class="box-border w-[6px] shrink-0 h-[6px] bg-[#BF5AF2] rounded-[50%]"
+                    ></div>
+                    <div
+                      data-pencil-name="Audit Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Audit Title"
+                        class="text-[10.5px]/[14px] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Link dibuka klien
+                      </div>
+                      <div
+                        data-pencil-name="Audit Meta"
+                        class="text-[9px]/[12px] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        24 Nov · 14.20 · IP 103.28.14.7
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Audit Dibuka ulang"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[7px_14px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Dot"
+                      class="box-border w-[6px] shrink-0 h-[6px] bg-[#BF5AF2] rounded-[50%]"
+                    ></div>
+                    <div
+                      data-pencil-name="Audit Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Audit Title"
+                        class="text-[10.5px]/[14px] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Dibuka ulang
+                      </div>
+                      <div
+                        data-pencil-name="Audit Meta"
+                        class="text-[9px]/[12px] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        28 Nov · 09.02 · IP 103.28.14.7
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="After Signing"
+                  class="box-border w-full [flex:1_1_0] flex flex-col gap-[9px] p-[12px_14px] justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-127.284deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px] overflow-hidden"
+                >
+                  <div
+                    data-pencil-name="Title"
+                    class="text-[12px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                  >
+                    Perjanjian Kerja Sama 2027
+                  </div>
+                  <div
+                    data-pencil-name="After"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[7px] justify-start items-start"
+                  >
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 11 11"
+                      preserveAspectRatio="xMidYMid meet"
+                      data-icon-name="check"
+                      data-icon-set="lucide"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[11px] shrink-0 h-[11px] overflow-visible"
+                    >
+                      <path
+                        d="M9.021 2.32q-.057 .011-.102 .046-.043 .032-2.417 2.409l-2.377 2.363-1.012-1.012q-1.013-1.01-1.085-1.042-.07-.035-.175-.035-.105 0-.183 .029-.075 .027-.147 .089-.07 .059-.105 .134-.022 .057-.027 .089-.005 .032-.005 .11v.032q-.011 .089 .032 .156 .056 .086 .287 .317 .153 .166 .76 .771l1.177 1.165q.22 .21 .306 .266 .056 .043 .145 .032l.075 .011q.056 0 .11-.021 .067-.057 .253-.226 .188-.172 .628-.599l1.794-1.794q1.638-1.649 2.122-2.132 .483-.486 .507-.54 .032-.067 .032-.188 0-.078-.005-.11-.005-.032-.027-.089-.035-.064-.107-.129-.07-.067-.143-.094-.07-.029-.164-.029-.093 0-.147 .021z"
+                        fill="#0a84ff"
+                      />
+                    </svg>
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[10px]/[15px] box-border [flex:1_1_0] text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      PDF final diberi tanda tangan, nama, waktu, dan hash dokumen.
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="After"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[7px] justify-start items-start"
+                  >
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 11 11"
+                      preserveAspectRatio="xMidYMid meet"
+                      data-icon-name="check"
+                      data-icon-set="lucide"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[11px] shrink-0 h-[11px] overflow-visible"
+                    >
+                      <path
+                        d="M9.021 2.32q-.057 .011-.102 .046-.043 .032-2.417 2.409l-2.377 2.363-1.012-1.012q-1.013-1.01-1.085-1.042-.07-.035-.175-.035-.105 0-.183 .029-.075 .027-.147 .089-.07 .059-.105 .134-.022 .057-.027 .089-.005 .032-.005 .11v.032q-.011 .089 .032 .156 .056 .086 .287 .317 .153 .166 .76 .771l1.177 1.165q.22 .21 .306 .266 .056 .043 .145 .032l.075 .011q.056 0 .11-.021 .067-.057 .253-.226 .188-.172 .628-.599l1.794-1.794q1.638-1.649 2.122-2.132 .483-.486 .507-.54 .032-.067 .032-.188 0-.078-.005-.11-.005-.032-.027-.089-.035-.064-.107-.129-.07-.067-.143-.094-.07-.029-.164-.029-.093 0-.147 .021z"
+                        fill="#0a84ff"
+                      />
+                    </svg>
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[10px]/[15px] box-border [flex:1_1_0] text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      Status berubah menjadi Ditandatangani; link otomatis mati.
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="After"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[7px] justify-start items-start"
+                  >
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 11 11"
+                      preserveAspectRatio="xMidYMid meet"
+                      data-icon-name="check"
+                      data-icon-set="lucide"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[11px] shrink-0 h-[11px] overflow-visible"
+                    >
+                      <path
+                        d="M9.021 2.32q-.057 .011-.102 .046-.043 .032-2.417 2.409l-2.377 2.363-1.012-1.012q-1.013-1.01-1.085-1.042-.07-.035-.175-.035-.105 0-.183 .029-.075 .027-.147 .089-.07 .059-.105 .134-.022 .057-.027 .089-.005 .032-.005 .11v.032q-.011 .089 .032 .156 .056 .086 .287 .317 .153 .166 .76 .771l1.177 1.165q.22 .21 .306 .266 .056 .043 .145 .032l.075 .011q.056 0 .11-.021 .067-.057 .253-.226 .188-.172 .628-.599l1.794-1.794q1.638-1.649 2.122-2.132 .483-.486 .507-.54 .032-.067 .032-.188 0-.078-.005-.11-.005-.032-.027-.089-.035-.064-.107-.129-.07-.067-.143-.094-.07-.029-.164-.029-.093 0-.147 .021z"
+                        fill="#0a84ff"
+                      />
+                    </svg>
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[10px]/[15px] box-border [flex:1_1_0] text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      Email notifikasi ke pembuat link dan penanda tangan.
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="After"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[7px] justify-start items-start"
+                  >
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 11 11"
+                      preserveAspectRatio="xMidYMid meet"
+                      data-icon-name="check"
+                      data-icon-set="lucide"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[11px] shrink-0 h-[11px] overflow-visible"
+                    >
+                      <path
+                        d="M9.021 2.32q-.057 .011-.102 .046-.043 .032-2.417 2.409l-2.377 2.363-1.012-1.012q-1.013-1.01-1.085-1.042-.07-.035-.175-.035-.105 0-.183 .029-.075 .027-.147 .089-.07 .059-.105 .134-.022 .057-.027 .089-.005 .032-.005 .11v.032q-.011 .089 .032 .156 .056 .086 .287 .317 .153 .166 .76 .771l1.177 1.165q.22 .21 .306 .266 .056 .043 .145 .032l.075 .011q.056 0 .11-.021 .067-.057 .253-.226 .188-.172 .628-.599l1.794-1.794q1.638-1.649 2.122-2.132 .483-.486 .507-.54 .032-.067 .032-.188 0-.078-.005-.11-.005-.032-.027-.089-.035-.064-.107-.129-.07-.067-.143-.094-.07-.029-.164-.029-.093 0-.147 .021z"
+                        fill="#0a84ff"
+                      />
+                    </svg>
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[10px]/[15px] box-border [flex:1_1_0] text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                    >
+                      PDF final dapat diunduh tim dan klien kapan saja.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  </body>
+</html>

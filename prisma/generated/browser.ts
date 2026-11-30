@@ -77,3 +77,54 @@ export type Membership = Prisma.MembershipModel
  * 
  */
 export type Client = Prisma.ClientModel
+/**
+ * Model Customer
+ * A customer company the workspace bills. Distinct from `Client`, which is
+ * the tenant workspace itself.
+ */
+export type Customer = Prisma.CustomerModel
+/**
+ * Model Contact
+ * 
+ */
+export type Contact = Prisma.ContactModel
+/**
+ * Model Invoice
+ * 
+ */
+export type Invoice = Prisma.InvoiceModel
+/**
+ * Model Payment
+ * 
+ */
+export type Payment = Prisma.PaymentModel
+/**
+ * Model Task
+ * 
+ */
+export type Task = Prisma.TaskModel
+/**
+ * Model TaskComment
+ * 
+ */
+export type TaskComment = Prisma.TaskCommentModel
+/**
+ * Model Document
+ * 
+ */
+export type Document = Prisma.DocumentModel
+/**
+ * Model WorkspaceInvite
+ * 
+ */
+export type WorkspaceInvite = Prisma.WorkspaceInviteModel
+/**
+ * Model WorkspaceLog
+ * 
+ */
+export type WorkspaceLog = Prisma.WorkspaceLogModel
+/**
+ * Model Activity
+ * 
+ */
+export type Activity = Prisma.ActivityModel

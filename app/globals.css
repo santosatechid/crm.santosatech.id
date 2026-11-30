@@ -499,3 +499,227 @@
     scroll-behavior: auto !important;
   }
 }
+
+/*
+ * The CRM workspace theme — the dark-glass track from the Pencil reference.
+ * Scoped to `.crm` so the landing and auth screens keep the light Stripe track.
+ * Blue is the one accent here; statuses keep the same families as the app.
+ */
+.crm {
+  --background: #08080c;
+  --foreground: #f5f5f7;
+  --card: rgba(255, 255, 255, 0.035);
+  --card-foreground: #f5f5f7;
+  --popover: #14141c;
+  --popover-foreground: #f5f5f7;
+  --primary: #0a84ff;
+  --primary-foreground: #ffffff;
+  --primary-hover: #2b95ff;
+  --primary-active: #0071e3;
+  --secondary: rgba(255, 255, 255, 0.06);
+  --secondary-foreground: #f5f5f7;
+  --muted: rgba(255, 255, 255, 0.05);
+  --muted-foreground: #9a9aa6;
+  --accent: rgba(255, 255, 255, 0.07);
+  --accent-foreground: #ffffff;
+  --border: rgba(255, 255, 255, 0.09);
+  --input: rgba(255, 255, 255, 0.1);
+  --ring: #3b9dff;
+
+  --success: #30d158;
+  --success-solid: #30d158;
+  --success-surface: rgba(48, 209, 88, 0.12);
+  --success-chip: rgba(48, 209, 88, 0.16);
+  --success-border: rgba(48, 209, 88, 0.3);
+  --success-strong: #6ee7a0;
+
+  --warning: #ffd60a;
+  --warning-solid: #ffd60a;
+  --warning-surface: rgba(255, 214, 10, 0.1);
+  --warning-chip: rgba(255, 214, 10, 0.14);
+  --warning-border: rgba(255, 214, 10, 0.28);
+  --warning-strong: #ffe566;
+
+  --destructive: #ff453a;
+  --destructive-solid: #ff453a;
+  --destructive-surface: rgba(255, 69, 58, 0.1);
+  --destructive-chip: rgba(255, 69, 58, 0.14);
+  --destructive-border: rgba(255, 69, 58, 0.3);
+  --destructive-strong: #ff8a80;
+
+  --info: #64a8ff;
+  --info-solid: #0a84ff;
+  --info-surface: rgba(10, 132, 255, 0.12);
+  --info-chip: rgba(10, 132, 255, 0.16);
+  --info-border: rgba(10, 132, 255, 0.32);
+  --info-strong: #9cc4ff;
+
+  --tertiary: #a1a1aa;
+  --tertiary-solid: #52525b;
+  --tertiary-surface: rgba(255, 255, 255, 0.05);
+  --tertiary-chip: rgba(255, 255, 255, 0.08);
+  --tertiary-border: rgba(255, 255, 255, 0.14);
+  --tertiary-strong: #d4d4d8;
+
+  --sidebar: #0a0a11;
+  --sidebar-foreground: #f2f2f7;
+  --sidebar-primary: #0a84ff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgba(255, 255, 255, 0.06);
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-active: #ffffff;
+  --sidebar-active-foreground: #0a84ff;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-ring: #3b9dff;
+
+  color-scheme: dark;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/* Frosted workspace surface: the CRM's one glass recipe, mirroring .lg-glass
+   on the landing but tuned for the dark canvas. */
+.crm-glass {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.35),
+    0 10px 28px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+body:has(.crm) [data-slot="dialog-content"] {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  background: rgba(20, 20, 28, 0.72);
+}
+
+/* Sonner toasts render in a body-level portal too; frosted like dialogs. */
+body:has(.crm) li[data-sonner-toast] {
+  background: rgba(20, 20, 28, 0.62);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 8px 24px rgba(0, 0, 0, 0.4);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  backdrop-filter: blur(16px) saturate(1.4);
+}
+
+body:has(.crm) li[data-sonner-toast] [data-icon] {
+  color: var(--normal-text);
+}
+
+body:has(.crm) li[data-sonner-toast][data-type="success"] [data-icon] {
+  color: var(--success-strong);
+}
+
+body:has(.crm) li[data-sonner-toast][data-type="error"] [data-icon] {
+  color: var(--destructive-strong);
+}
+
+body:has(.crm) li[data-sonner-toast][data-type="warning"] [data-icon] {
+  color: var(--warning-strong);
+}
+
+body:has(.crm) li[data-sonner-toast][data-type="info"] [data-icon] {
+  color: var(--info-strong);
+}
+
+/* Radix portals render to <body>, outside the .crm subtree, so they fall back
+   to the light tokens. Re-apply the dark surface vars to portaled overlays
+   while a CRM page is open. */
+body:has(.crm) [data-slot="dropdown-menu-content"],
+body:has(.crm) [data-slot="select-content"],
+body:has(.crm) [data-slot="popover-content"],
+body:has(.crm) [data-slot="dialog-content"],
+body:has(.crm) [data-slot="sheet-content"],
+body:has(.crm) [data-slot="tooltip-content"],
+body:has(.crm) [data-sonner-toaster] {
+  --popover: #14141c;
+  --popover-foreground: #f5f5f7;
+  --border: rgba(255, 255, 255, 0.09);
+  --success-strong: #6ee7a0;
+  --destructive-strong: #ff8a80;
+  --warning-strong: #ffe566;
+  --info-strong: #9cc4ff;
+  --card: #14141c;
+  --card-foreground: #f5f5f7;
+  --muted: rgba(255, 255, 255, 0.05);
+  --muted-foreground: #9a9aa6;
+  --accent: rgba(255, 255, 255, 0.07);
+  --accent-foreground: #ffffff;
+  color-scheme: dark;
+}
+
+/* Three washes, fixed to the viewport, so the glass panels have something to
+   sit on without repainting while the workspace scrolls. */
+.crm-canvas::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 42% at 82% 0%, rgba(10, 132, 255, 0.1), transparent 70%),
+    radial-gradient(46% 40% at 0% 45%, rgba(88, 60, 214, 0.11), transparent 72%),
+    radial-gradient(42% 34% at 78% 100%, rgba(20, 130, 90, 0.1), transparent 72%);
+}
+
+/*
+ * The public landing track — dark, with the same gradient wash the CRM canvas
+ * uses. Scoped to `.landing` so auth and app screens are untouched.
+ */
+.landing {
+  background-color: #08080c;
+  color: #ffffff;
+  color-scheme: dark;
+}
+
+.landing-canvas {
+  background-image:
+    radial-gradient(55% 35% at 100% 62%, rgba(0, 199, 176, 0.27), transparent 100%),
+    radial-gradient(55% 40% at 2% 42%, rgba(192, 64, 255, 0.29), transparent 100%),
+    radial-gradient(80% 40% at 50% -5%, rgba(47, 91, 255, 0.38), transparent 100%);
+  background-repeat: no-repeat;
+}
+
+/* Frosted panel: one border/shadow recipe instead of the per-node gradients
+   the design export carries, which border-image cannot round. */
+.lg-glass {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 1px 2px rgba(0, 0, 0, 0.45),
+    0 12px 32px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(13px);
+  -webkit-backdrop-filter: blur(13px);
+}
+
+.lg-glass-soft {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.lg-hairline {
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+@keyframes lg-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.lg-marquee {
+  animation: lg-marquee 70s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lg-marquee {
+    animation: none;
+  }
+}

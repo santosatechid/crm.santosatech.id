@@ -24,7 +24,7 @@ export async function proxy(request: NextRequest) {
 
     // Redirect to sign-in for dashboard routes
     // console.log("No session cookie found, redirecting to sign-in");
-    return NextResponse.redirect(new URL("/auth/signIn", request.url));
+    return NextResponse.redirect(new URL("/auth", request.url));
   }
 
   return NextResponse.next();

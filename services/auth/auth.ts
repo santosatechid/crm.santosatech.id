@@ -3,7 +3,7 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { betterAuth } from "better-auth";
 import { prismaAdapter } from "better-auth/adapters/prisma";
 import { nextCookies } from "better-auth/next-js";
-import { admin, openAPI } from "better-auth/plugins";
+import { admin, emailOTP, openAPI } from "better-auth/plugins";
 
 const adapter = new PrismaPg({
   connectionString: process.env.DATABASE_URL!,
@@ -21,6 +21,12 @@ export const auth = betterAuth({
   emailAndPassword: {
     enabled: true,
   },
+  user: {
+    additionalFields: {
+      // Nomor WhatsApp untuk OTP. Disimpan ternormalisasi (`628…`).
+      phone: { type: "string", required: false },
+    },
+  },
   session: {
     cookieCache: {
       enabled: true,
@@ -36,6 +42,17 @@ export const auth = betterAuth({
   },
   plugins: [
     openAPI(),
+    // Pengiriman OTP dilakukan oleh `POST /api/auth/otp` supaya kanal
+    // (Resend / Evolution WhatsApp) bisa dipilih. Hook ini wajib ada di tipe
+    // plugin, jadi sengaja menolak: pemanggilan langsung
+    // `/email-otp/send-verification-otp` tidak bisa melewati aturan kanal.
+    emailOTP({
+      expiresIn: 600,
+      otpLength: 6,
+      sendVerificationOTP() {
+        throw new Error("Kode OTP hanya dikirim lewat POST /api/auth/otp.");
+      },
+    }),
     admin({
       // Optional: configure admin settings
       defaultRole: "user",

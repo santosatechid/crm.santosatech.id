@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      tailwind = { config: { corePlugins: { preflight: false } } };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat%3Awght%40400..700&family=Inter%3Awght%40100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *, ::before, ::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+    </style>
+
+    <style>
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+      <div
+        data-pencil-name="Auth · OTP Daftar"
+        class="box-border w-[1440px] h-[900px] absolute left-[6320px] top-[6786px] flex flex-col gap-0 justify-between items-start bg-[#08080C] [background-image:radial-gradient(ellipse_55%_35%_at_100%_62%,_#00C7B045_0%,_#00C7B000_100%),_radial-gradient(ellipse_55%_40%_at_2%_42%,_#C040FF4A_0%,_#C040FF00_100%),_radial-gradient(ellipse_80%_40%_at_50%_-5%,_#2F5BFF61_0%,_#2F5BFF00_100%)] [background-repeat:no-repeat,_no-repeat,_no-repeat] [background-size:100%_100%,_100%_100%,_100%_100%] overflow-hidden"
+      >
+        <div
+          data-pencil-name="Top Bar"
+          class="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[38px_56px] justify-between items-center"
+        >
+          <div
+            data-pencil-name="Brand"
+            class="box-border w-fit shrink-0 h-fit flex flex-row gap-[9px] justify-start items-center"
+          >
+            <div
+              data-pencil-name="Logo Mark"
+              class="box-border w-[26px] shrink-0 h-[26px] flex flex-row gap-0 justify-center items-center bg-[#0A84FF] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-135deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[9px]"
+            >
+              <div
+                data-pencil-name="Glyph"
+                class="text-[15px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-bold text-left [white-space:nowrap]"
+              >
+                S
+              </div>
+            </div>
+            <div
+              data-pencil-name="Wordmark"
+              class="text-[17px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold tracking-[-0.3px] text-left [white-space:nowrap]"
+            >
+              santosa
+            </div>
+          </div>
+          <div
+            data-pencil-name="Signup"
+            class="box-border w-fit shrink-0 h-fit flex flex-row gap-[7px] justify-start items-center"
+          >
+            <div
+              data-pencil-name="Text"
+              class="text-[14px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+            >
+              Email salah?
+            </div>
+            <div
+              data-pencil-name="Link"
+              class="text-[14px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+            >
+              Ubah
+            </div>
+          </div>
+        </div>
+        <div
+          data-pencil-name="Center"
+          class="box-border w-full h-fit shrink-0 flex flex-col gap-0 p-[0px_56px] justify-start items-center"
+        >
+          <div
+            data-pencil-name="Glow Wrap"
+            class="box-border w-[520px] h-fit shrink-0 flex flex-col gap-0 justify-center items-center relative"
+          >
+            <div
+              data-pencil-name="Halo"
+              class="box-border w-[470px] h-[470px] [filter:blur(20px)] absolute left-0 top-0 flex flex-col gap-0 justify-start items-start [background-image:radial-gradient(ellipse_45%_45%_at_50%_50%,_#0A84FF3D_0%,_#0A84FF00_100%)] bg-no-repeat bg-[length:100%_100%] rounded-[100px] [z-index:0]"
+            ></div>
+            <div
+              data-pencil-name="Auth Card"
+              class="box-border w-[452px] h-fit shrink-0 [box-shadow:0px_1px_2px_#00000073,_0px_12px_32px_#00000073] [backdrop-filter:blur(16px)] flex flex-col gap-[24px] p-[40px_40px_32px_40px] justify-start items-start bg-[#FFFFFF10] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-136.899deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[32px] relative [z-index:1]"
+            >
+              <div
+                data-pencil-name="Head"
+                class="box-border w-full h-fit shrink-0 flex flex-col gap-[18px] justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Logo Mark"
+                  class="box-border w-[46px] h-[46px] shrink-0 [box-shadow:0px_8px_22px_#0A84FF59] flex flex-row gap-0 justify-center items-center bg-[#0A84FF] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-135deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[16px]"
+                >
+                  <div
+                    data-pencil-name="Glyph"
+                    class="text-[24px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-bold text-left [white-space:nowrap]"
+                  >
+                    S
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Text"
+                  class="box-border w-full h-fit shrink-0 flex flex-col gap-[6px] justify-start items-start"
+                >
+                  <div
+                    data-pencil-name="Title"
+                    class="text-[28px]/[32px] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold tracking-[-0.9px] text-left [white-space:nowrap]"
+                  >
+                    Verifikasi email kantor
+                  </div>
+                  <div
+                    data-pencil-name="Sub"
+                    class="text-[14px]/[21px] box-border w-full text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                  >
+                    Kode 6 digit dikirim ke rina@nusantara.studio untuk menyelesaikan pendaftaran.
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="OTP Row"
+                class="box-border w-full h-fit shrink-0 flex flex-row gap-[12px] justify-center items-center"
+              >
+                <div
+                  data-pencil-name="Digit 0"
+                  class="box-border w-[52px] shrink-0 h-[58px] [backdrop-filter:blur(8px)] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF0F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-138.122deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[14px]"
+                >
+                  <div
+                    data-pencil-name="Value"
+                    class="text-[22px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                  >
+                    4
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Digit 1"
+                  class="box-border w-[52px] shrink-0 h-[58px] [backdrop-filter:blur(8px)] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF0F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-138.122deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[14px]"
+                >
+                  <div
+                    data-pencil-name="Value"
+                    class="text-[22px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                  >
+                    8
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Digit 2"
+                  class="box-border w-[52px] shrink-0 h-[58px] [backdrop-filter:blur(8px)] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF0F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-138.122deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[14px]"
+                >
+                  <div
+                    data-pencil-name="Value"
+                    class="text-[22px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                  >
+                    2
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Digit 3"
+                  class="box-border w-[52px] shrink-0 h-[58px] [backdrop-filter:blur(8px)] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF0F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-138.122deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[14px]"
+                >
+                  <div
+                    data-pencil-name="Value"
+                    class="text-[22px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                  >
+                    9
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Digit 4"
+                  class="box-border w-[52px] shrink-0 h-[58px] [backdrop-filter:blur(8px)] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF1A] [border:2px_solid_#0A84FF] rounded-[14px]"
+                >
+                  <div
+                    data-pencil-name="Caret"
+                    class="box-border w-[2px] shrink-0 h-[24px] bg-[#0A84FF] rounded-[1px]"
+                  ></div>
+                </div>
+                <div
+                  data-pencil-name="Digit 5"
+                  class="box-border w-[52px] shrink-0 h-[58px] [backdrop-filter:blur(8px)] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF0F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-138.122deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[14px]"
+                >
+                  <div
+                    data-pencil-name="Dot Placeholder"
+                    class="box-border w-[6px] shrink-0 h-[2px] bg-[#FFFFFF33] rounded-[1px]"
+                  ></div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="Resend Row"
+                class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-between items-center"
+              >
+                <div
+                  data-pencil-name="Timer"
+                  class="box-border w-fit shrink-0 h-fit flex flex-row gap-[6px] justify-start items-center"
+                >
+                  <svg
+                    data-pencil-name="Icon"
+                    viewBox="0 0 13 13"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="timer"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[13px] shrink-0 h-[13px] overflow-visible"
+                  >
+                    <path
+                      d="M5.316 .559q-.168 .025-.298 .168-.13 .143-.143 .327 0 .13 .057 .26 .06 .13 .178 .206l.013 .013q.063 .054 .139 .067 .08 .012 .327 .025h1.822q.247-.013 .324-.025 .079-.013 .142-.067l.013-.013q.197-.13 .229-.343 .031-.215-.092-.403-.124-.19-.356-.215-.105-.026-1.184-.026-1.079 0-1.171 .026zM6.033 2.729q-.91 .093-1.736 .508-.825 .416-1.437 1.105-1 1.13-1.21 2.679-.025 .193-.019 .603 .007 .409 .032 .593 .092 .663 .324 1.228 .235 .565 .625 1.086 .143 .181 .409 .454 .267 .273 .438 .415 .404 .311 .87 .546 .546 .261 1.06 .384 .514 .124 1.111 .124 .597 0 1.111-.124 .514-.123 1.06-.384 .378-.193 .67-.406 .292-.216 .619-.543 .79-.78 1.155-1.818 .235-.676 .254-1.435 .019-.762-.162-1.453-.248-.87-.768-1.578-.521-.708-1.273-1.215-.155-.105-.47-.261-.311-.155-.492-.222-.507-.181-1.053-.26-.156-.026-.559-.032-.403-.006-.559 .006zM6.928 3.821q.911 .092 1.695 .632 .787 .539 1.232 1.358 .403 .768 .428 1.651 .026 .936-.365 1.742-.143 .324-.311 .559-.168 .235-.416 .482-.247 .245-.469 .41-.219 .161-.518 .317-.99 .495-2.088 .384-1.098-.111-1.98-.813-.21-.168-.458-.434-.247-.267-.403-.527-.584-.924-.565-2.047 .02-1.127 .632-2.047 .559-.848 1.482-1.302 .962-.482 2.104-.365zM8.033 5.434q-.089 .012-.156 .047-.063 .032-.961 .914-.625 .638-.762 .781-.136 .143-.162 .21-.063 .193 .013 .396 .079 .2 .26 .292 .092 .038 .235 .038h.025q.105 0 .181-.038 .08-.041 .276-.222 .143-.13 .623-.612l.104-.102q.626-.625 .762-.774 .136-.15 .162-.216 .063-.194-.003-.368-.064-.178-.226-.28-.162-.104-.371-.066z"
+                      fill="#ebebf5"
+                      fill-opacity="0.3608"
+                    />
+                  </svg>
+                  <div
+                    data-pencil-name="Label"
+                    class="text-[13px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                  >
+                    Kirim ulang kode dalam 00:42
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Resend Now"
+                  class="box-border w-fit shrink-0 h-fit flex flex-row gap-0 p-[6px_10px] justify-start items-center bg-[#FFFFFF12] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-107.43deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px]"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="text-[12px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                  >
+                    Kirim ulang
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="Verify Button"
+                class="box-border w-full h-[52px] shrink-0 [box-shadow:0px_10px_28px_#0A84FF66] flex flex-row gap-[8px] justify-center items-center bg-[#0A84FF] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-97.958deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px]"
+              >
+                <div
+                  data-pencil-name="Label"
+                  class="text-[16px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                >
+                  Verifikasi &amp; buat workspace
+                </div>
+                <svg
+                  data-pencil-name="Arrow"
+                  viewBox="0 0 16 16"
+                  preserveAspectRatio="xMidYMid meet"
+                  data-icon-name="arrow-right"
+                  data-icon-set="lucide"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[16px] shrink-0 h-[16px] overflow-visible"
+                >
+                  <path
+                    d="M7.887 2.687q-.207 .032-.367 .192-.129 .129-.168 .32-.039 .192 .023 .367 .031 .098 .297 .371 .266 .27 1.559 1.567 1.808 1.808 1.808 1.824 0 .016-3.949 .016h-3.938l-.097 .047q-.254 .129-.344 .386-.086 .254 .008 .496 .066 .11 .16 .207 .098 .094 .191 .137 .098 .039 .61 .039h3.441q3.918 0 3.918 .016 0 .016-1.808 1.824-1.293 1.297-1.559 1.57-.266 .27-.297 .368-.062 .175-.023 .367 .039 .191 .168 .32 .207 .207 .48 .207h.047q.129 0 .226-.062 .161-.114 .59-.532l1.922-1.918q2.414-2.402 2.461-2.496 .082-.144 .082-.32 0-.176-.082-.32-.047-.094-2.457-2.493-2.406-2.402-2.488-2.441-.078-.043-.27-.074-.047 0-.144 .015z"
+                    fill="#ffffff"
+                  />
+                </svg>
+              </div>
+              <div
+                data-pencil-name="Legal"
+                class="text-[11px]/[17px] box-border w-full text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-center"
+              >
+                Setelah terverifikasi, workspace dan 14 hari uji coba gratis Anda langsung aktif.
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          data-pencil-name="Footer"
+          class="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[0px_56px_38px_56px] justify-between items-center"
+        >
+          <div
+            data-pencil-name="Copyright"
+            class="text-[12px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+          >
+            © 2026 Santosa · crm.santosatech.id
+          </div>
+          <div
+            data-pencil-name="Secure"
+            class="box-border w-fit shrink-0 h-fit flex flex-row gap-[6px] justify-start items-center"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 12 12"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="lock"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[12px] shrink-0 h-[12px] overflow-visible"
+            >
+              <path
+                d="M5.807 .516q-.624 .023-1.19 .325-.562 .299-.964 .791-.401 .492-.556 1.104v.012q-.062 .252-.074 .416-.011 .161-.023 .879v.949h-.229q-.348 0-.547 .038-.197 .035-.387 .129-.278 .144-.483 .384-.203 .24-.299 .554l-.047 .132v4.043l.047 .131q.134 .446 .48 .739 .349 .293 .806 .342 .12 .024 3.659 .024 3.539 0 3.659-.024 .264-.023 .504-.143 .278-.132 .481-.378 .205-.246 .301-.56l.047-.131v-4.043l-.047-.132q-.096-.314-.301-.554-.203-.24-.481-.384-.19-.094-.39-.129-.196-.038-.544-.038h-.229v-.972q-.012-.695-.023-.856-.012-.164-.074-.404v-.024q-.155-.612-.571-1.116-.413-.504-.987-.803-.709-.348-1.538-.301zM6.407 1.547q.648 .132 1.093 .636 .311 .348 .431 .794 .05 .167 .055 .354 .006 .185 .006 .832v.829h-3.984v-.911q0-.709 .012-.864 .011-.158 .085-.349 .19-.551 .641-.917 .451-.366 1.026-.439 .12-.012 .31 0 .193 .011 .325 .035zM9.709 6.047q.07 .038 .135 .105 .067 .065 .096 .132 .033 .065 .05 .167 .018 .1 .006 1.878v1.403q0 .311-.023 .419-.012 .074-.062 .121l-.012 .023q-.096 .108-.228 .17l-.082 .035h-7.178l-.082-.035q-.132-.05-.228-.17l-.012-.023q-.05-.059-.062-.121-.023-.108-.023-.419v-1.415q-.012-1.79 .012-1.886 .011-.156 .114-.27 .102-.114 .246-.149 .059-.012 3.647-.012l3.601 .012z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[12px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+            >
+              Koneksi terenkripsi · data terisolasi per workspace
+            </div>
+          </div>
+        </div>
+      </div>
+  </body>
+</html>

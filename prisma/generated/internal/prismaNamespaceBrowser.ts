@@ -62,7 +62,17 @@ export const ModelName = {
   Announcement: 'Announcement',
   Plan: 'Plan',
   Membership: 'Membership',
-  Client: 'Client'
+  Client: 'Client',
+  Customer: 'Customer',
+  Contact: 'Contact',
+  Invoice: 'Invoice',
+  Payment: 'Payment',
+  Task: 'Task',
+  TaskComment: 'TaskComment',
+  Document: 'Document',
+  WorkspaceInvite: 'WorkspaceInvite',
+  WorkspaceLog: 'WorkspaceLog',
+  Activity: 'Activity'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -85,6 +95,7 @@ export const UserScalarFieldEnum = {
   id: 'id',
   name: 'name',
   email: 'email',
+  phone: 'phone',
   emailVerified: 'emailVerified',
   image: 'image',
   createdAt: 'createdAt',
@@ -287,12 +298,175 @@ export const ClientScalarFieldEnum = {
   phone: 'phone',
   address: 'address',
   logoUrl: 'logoUrl',
+  bank: 'bank',
+  accountNumber: 'accountNumber',
+  accountName: 'accountName',
+  branch: 'branch',
+  invoiceColor: 'invoiceColor',
+  invoicePrefix: 'invoicePrefix',
+  taxDefault: 'taxDefault',
+  paymentTerm: 'paymentTerm',
   isActive: 'isActive',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
 } as const
 
 export type ClientScalarFieldEnum = (typeof ClientScalarFieldEnum)[keyof typeof ClientScalarFieldEnum]
+
+
+export const CustomerScalarFieldEnum = {
+  id: 'id',
+  workspaceId: 'workspaceId',
+  name: 'name',
+  initials: 'initials',
+  industry: 'industry',
+  email: 'email',
+  phone: 'phone',
+  address: 'address',
+  status: 'status',
+  since: 'since',
+  tags: 'tags',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type CustomerScalarFieldEnum = (typeof CustomerScalarFieldEnum)[keyof typeof CustomerScalarFieldEnum]
+
+
+export const ContactScalarFieldEnum = {
+  id: 'id',
+  customerId: 'customerId',
+  name: 'name',
+  role: 'role',
+  email: 'email',
+  phone: 'phone',
+  isPrimary: 'isPrimary',
+  createdAt: 'createdAt'
+} as const
+
+export type ContactScalarFieldEnum = (typeof ContactScalarFieldEnum)[keyof typeof ContactScalarFieldEnum]
+
+
+export const InvoiceScalarFieldEnum = {
+  id: 'id',
+  workspaceId: 'workspaceId',
+  customerId: 'customerId',
+  number: 'number',
+  issueDate: 'issueDate',
+  dueDate: 'dueDate',
+  status: 'status',
+  note: 'note',
+  items: 'items',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type InvoiceScalarFieldEnum = (typeof InvoiceScalarFieldEnum)[keyof typeof InvoiceScalarFieldEnum]
+
+
+export const PaymentScalarFieldEnum = {
+  id: 'id',
+  invoiceId: 'invoiceId',
+  date: 'date',
+  amount: 'amount',
+  method: 'method',
+  note: 'note'
+} as const
+
+export type PaymentScalarFieldEnum = (typeof PaymentScalarFieldEnum)[keyof typeof PaymentScalarFieldEnum]
+
+
+export const TaskScalarFieldEnum = {
+  id: 'id',
+  workspaceId: 'workspaceId',
+  customerId: 'customerId',
+  title: 'title',
+  assignee: 'assignee',
+  assigneeInitials: 'assigneeInitials',
+  due: 'due',
+  dueDate: 'dueDate',
+  priority: 'priority',
+  status: 'status',
+  position: 'position',
+  tags: 'tags',
+  description: 'description',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type TaskScalarFieldEnum = (typeof TaskScalarFieldEnum)[keyof typeof TaskScalarFieldEnum]
+
+
+export const TaskCommentScalarFieldEnum = {
+  id: 'id',
+  taskId: 'taskId',
+  author: 'author',
+  initials: 'initials',
+  body: 'body',
+  createdAt: 'createdAt'
+} as const
+
+export type TaskCommentScalarFieldEnum = (typeof TaskCommentScalarFieldEnum)[keyof typeof TaskCommentScalarFieldEnum]
+
+
+export const DocumentScalarFieldEnum = {
+  id: 'id',
+  workspaceId: 'workspaceId',
+  customerId: 'customerId',
+  number: 'number',
+  title: 'title',
+  kind: 'kind',
+  status: 'status',
+  linkToken: 'linkToken',
+  signerName: 'signerName',
+  signedAt: 'signedAt',
+  signatureHash: 'signatureHash',
+  openedCount: 'openedCount',
+  openedAt: 'openedAt',
+  updatedAt: 'updatedAt',
+  createdAt: 'createdAt'
+} as const
+
+export type DocumentScalarFieldEnum = (typeof DocumentScalarFieldEnum)[keyof typeof DocumentScalarFieldEnum]
+
+
+export const WorkspaceInviteScalarFieldEnum = {
+  id: 'id',
+  workspaceId: 'workspaceId',
+  email: 'email',
+  role: 'role',
+  token: 'token',
+  status: 'status',
+  createdAt: 'createdAt',
+  acceptedAt: 'acceptedAt'
+} as const
+
+export type WorkspaceInviteScalarFieldEnum = (typeof WorkspaceInviteScalarFieldEnum)[keyof typeof WorkspaceInviteScalarFieldEnum]
+
+
+export const WorkspaceLogScalarFieldEnum = {
+  id: 'id',
+  workspaceId: 'workspaceId',
+  actor: 'actor',
+  action: 'action',
+  target: 'target',
+  status: 'status',
+  createdAt: 'createdAt'
+} as const
+
+export type WorkspaceLogScalarFieldEnum = (typeof WorkspaceLogScalarFieldEnum)[keyof typeof WorkspaceLogScalarFieldEnum]
+
+
+export const ActivityScalarFieldEnum = {
+  id: 'id',
+  customerId: 'customerId',
+  kind: 'kind',
+  at: 'at',
+  author: 'author',
+  text: 'text'
+} as const
+
+export type ActivityScalarFieldEnum = (typeof ActivityScalarFieldEnum)[keyof typeof ActivityScalarFieldEnum]
 
 
 export const SortOrder = {
@@ -309,6 +483,13 @@ export const NullableJsonNullValueInput = {
 } as const
 
 export type NullableJsonNullValueInput = (typeof NullableJsonNullValueInput)[keyof typeof NullableJsonNullValueInput]
+
+
+export const JsonNullValueInput = {
+  JsonNull: JsonNull
+} as const
+
+export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput]
 
 
 export const QueryMode = {

@@ -12,6 +12,7 @@ import {
   UserFormDialog,
 } from "@/components/users/userDialogs";
 import Loading from "@/components/common/loading";
+import { PageHeader } from "@/components/crm/primitives";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -71,17 +72,16 @@ export default function UsersPage() {
 
   return (
     <div className="max-w-8xl space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Users</h1>
-          <p className="text-muted-foreground text-sm">
-            Data profil yang terhubung ke akun BetterAuth.
-          </p>
-        </div>
-        <Button onClick={() => setCreateOpen(true)}>
-          <Plus className="mr-2 h-4 w-4" /> Tambah User
-        </Button>
-      </div>
+      <PageHeader
+        eyebrow="Admin · Master"
+        title="Users"
+        description="Data profil yang terhubung ke akun BetterAuth."
+        actions={
+          <Button onClick={() => setCreateOpen(true)}>
+            <Plus className="mr-2 h-4 w-4" /> Tambah User
+          </Button>
+        }
+      />
 
       {error && (
         <p className="border-destructive/40 bg-destructive/5 text-destructive rounded-lg border p-3 text-sm">

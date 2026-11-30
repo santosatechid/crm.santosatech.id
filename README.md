@@ -9,7 +9,7 @@ Starter SaaS multi-tenant: autentikasi, onboarding client, role & branch, manaje
 | Runtime & package manager | Bun                                                      |
 | Framework                 | Next.js 16 (App Router, Turbopack, React 19, TypeScript) |
 | Database                  | PostgreSQL + Prisma 7 (`@prisma/adapter-pg`)             |
-| Auth                      | Better Auth (email/password, Google, admin plugin)       |
+| Auth                      | Better Auth (OTP email/WhatsApp, Google, admin plugin)   |
 | Data client               | TanStack Query v5                                        |
 | Tabel                     | TanStack Table v8                                        |
 | UI                        | Tailwind CSS 4, shadcn/ui (Radix), lucide-react, Sonner  |
@@ -20,7 +20,7 @@ Starter SaaS multi-tenant: autentikasi, onboarding client, role & branch, manaje
 
 ## Fitur
 
-- Auth email/password + Google, session cookie cache 30 menit, admin plugin.
+- Auth satu pintu di `/auth`: email → kode 6 digit lewat email (Resend) atau WhatsApp (Evolution API) → `/auth/finish` memilih undangan, onboarding, atau dasbor. Google OAuth juga masuk lewat jalur yang sama. Tanpa password; session cookie cache 30 menit; admin plugin.
 - Multi-tenant: setiap `Client` memiliki `User`, `UserData`, `Role`, `Branch`, dan `Announcement`.
 - Onboarding otomatis membuat client + role Admin + branch `MAIN` + `userData` dalam satu transaksi.
 - Dashboard: statistik user/role/branch, user terbaru, status WhatsApp.
@@ -283,7 +283,6 @@ Non-2xx selalu melempar `Error` dengan pesan dari `message`/`error` response. Di
 ```ts
 import {
   signIn,
-  signUp,
   signOut,
   useSession,
 } from "@/services/auth/authClients";
@@ -294,6 +293,7 @@ import {
 | Method                         | Path                                    | Akses                              |
 | ------------------------------ | --------------------------------------- | ---------------------------------- |
 | `GET`                          | `/api/health`                           | Publik                             |
+| `POST`                         | `/api/auth/otp`                         | Publik (pilih kanal email/WhatsApp) |
 | `*`                            | `/api/auth/[...all]`                    | Publik (Better Auth)               |
 | `GET`, `POST`                  | `/api/clients`                          | Session; belum butuh `clientId`    |
 | `GET`, `POST`, `PUT`, `DELETE` | `/api/users`                            | Tenant (`resolveClient`)           |

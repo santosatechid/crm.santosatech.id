@@ -1,0 +1,1880 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      tailwind = { config: { corePlugins: { preflight: false } } };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat%3Awght%40400..700&family=Inter%3Awght%40100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *, ::before, ::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+    </style>
+
+    <style>
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+      <div
+        data-pencil-name="App · Dashboard"
+        class="box-border w-[1440px] h-[900px] absolute left-[7900px] top-[6786px] flex flex-row gap-0 justify-start items-start bg-[#08080C] [background-image:radial-gradient(ellipse_50%_35%_at_100%_75%,_#00C7B02E_0%,_#00C7B000_100%),_radial-gradient(ellipse_50%_40%_at_2%_50%,_#C040FF30_0%,_#C040FF00_100%),_radial-gradient(ellipse_65%_35%_at_18%_-10%,_#2F5BFF4A_0%,_#2F5BFF00_100%)] [background-repeat:no-repeat,_no-repeat,_no-repeat] [background-size:100%_100%,_100%_100%,_100%_100%] overflow-hidden"
+      >
+        <div
+          data-pencil-name="Sidebar"
+          class="box-border w-[248px] shrink-0 h-full [backdrop-filter:blur(18px)] flex flex-col gap-[6px] p-[18px_14px] justify-start items-start bg-[#FFFFFF06] [border-width:0px_1px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+        >
+          <div
+            data-pencil-name="Brand"
+            class="box-border w-fit h-fit shrink-0 flex flex-row gap-[9px] p-[0px_2px] justify-start items-center"
+          >
+            <div
+              data-pencil-name="Mark"
+              class="box-border w-[30px] shrink-0 h-[30px] [box-shadow:0px_4px_12px_#0A84FF59] flex flex-row gap-0 justify-center items-center bg-[#0A84FF] rounded-[9px]"
+            >
+              <div
+                data-pencil-name="Glyph"
+                class="text-[14px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-bold text-left [white-space:nowrap]"
+              >
+                S
+              </div>
+            </div>
+            <div
+              data-pencil-name="Wordmark"
+              class="text-[16px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold tracking-[-0.3px] text-left [white-space:nowrap]"
+            >
+              santosa
+            </div>
+          </div>
+          <div
+            data-pencil-name="Workspace"
+            class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[9px_10px] justify-start items-center bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-101.81deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[12px]"
+          >
+            <div
+              data-pencil-name="Workspace Mark"
+              class="box-border w-[26px] shrink-0 h-[26px] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF1F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-135deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[8px]"
+            >
+              <div
+                data-pencil-name="Initial"
+                class="text-[12px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                N
+              </div>
+            </div>
+            <div
+              data-pencil-name="Workspace Text"
+              class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] justify-start items-start"
+            >
+              <div
+                data-pencil-name="Workspace Name"
+                class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                Santosa Studio
+              </div>
+              <div
+                data-pencil-name="Workspace Plan"
+                class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                Workspace · Paket Tim
+              </div>
+            </div>
+            <svg
+              data-pencil-name="Switch"
+              viewBox="0 0 14 14"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="chevron-down"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[14px] shrink-0 h-[14px] overflow-visible"
+            >
+              <path
+                d="M3.346 4.689q-.253 .086-.379 .308-.041 .086-.041 .253 0 .167 .048 .26 .051 .089 1.862 1.904 1.815 1.811 1.904 1.862 .093 .048 .26 .048 .168 0 .256-.048 .093-.051 1.904-1.862 1.815-1.815 1.863-1.904 .051-.093 .051-.26 0-.167-.041-.253-.099-.167-.28-.267-.058-.027-.099-.041-.041-.013-.154-.013-.113 0-.154 .013-.041 .014-.113 .041-.099 .059-1.664 1.627l-1.569 1.566-2.827-2.813q-.311-.294-.42-.38-.086-.054-.198-.054h-.028q-.14 0-.181 .013z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+          </div>
+          <div
+            data-pencil-name="Group Utama"
+            class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.9px] text-left [white-space:nowrap]"
+          >
+            UTAMA
+          </div>
+          <div
+            data-pencil-name="Nav Dashboard"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#FFFFFF17] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-99.547deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="layout-dashboard"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M2.465 1.461q-.274 .087-.518 .282-.245 .195-.366 .448l-.033 .054q-.07 .133-.087 .254-.033 .17-.033 .68v4.267q0 .51 .033 .68 .017 .121 .087 .254l.033 .054q.121 .269 .374 .464 .253 .196 .544 .266 .137 .05 2.1 .042 1.963-.009 2.116-.042 .357-.087 .648-.373 .149-.154 .232-.283 .087-.128 .141-.332l.05-.153v-5.421l-.05-.153q-.054-.204-.141-.332-.083-.129-.232-.283-.187-.186-.357-.269l-.021-.017q-.149-.07-.27-.087-.153-.033-.577-.033h-1.394-1.855q-.303 .016-.424 .033zM10.285 1.461q-.341 .07-.648 .373-.149 .154-.236 .283-.083 .128-.137 .332l-.05 .153v2.615l.05 .17q.103 .274 .299 .494 .195 .22 .431 .34l.021 .017q.166 .087 .27 .104 .17 .016 .593 .033l3.553-.017 .17-.049q.324-.104 .569-.349 .249-.249 .353-.552 .033-.104 .033-.307l.016-1.158v-1.054q0-.287-.033-.424-.016-.087-.104-.257l-.016-.017q-.121-.269-.365-.456-.245-.187-.536-.274-.12-.033-.407-.033h-1.718q-1.971 0-2.108 .033zM6.375 5.304v2.499h-3.553v-4.981h3.553zM14.178 3.893v1.054h-3.553v-2.125h3.553zM10.285 7.836q-.341 .07-.648 .373-.149 .154-.236 .283-.083 .128-.137 .332l-.05 .153v5.421l.05 .153q.054 .204 .137 .332 .087 .129 .236 .283 .291 .286 .648 .373 .153 .033 2.116 .042 1.964 .008 2.101-.042 .373-.087 .659-.373 .291-.291 .378-.665 .033-.136 .042-2.813 .008-2.678-.042-2.814-.087-.374-.369-.652-.278-.282-.652-.386-.12-.033-.407-.033h-1.718q-1.971 0-2.108 .033zM14.178 11.679v2.499h-3.553v-4.981h3.553zM2.586 10.642q-.378 .066-.685 .332-.303 .261-.423 .618-.034 .104-.034 .307l-.016 1.158v1.054q0 .287 .033 .424 .017 .087 .104 .257l.016 .017q.121 .269 .374 .464 .253 .196 .544 .266 .137 .05 2.1 .042 1.963-.009 2.116-.042 .357-.087 .648-.373 .149-.154 .232-.283 .087-.128 .141-.332l.05-.153v-2.615l-.05-.17q-.103-.274-.298-.494-.196-.22-.432-.34l-.021-.017q-.149-.071-.27-.104-.17-.016-.593-.033h-1.532q-1.888 0-2.004 .017zM6.375 13.107v1.071h-3.553v-2.125h3.553z"
+                fill="#ffffff"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left"
+            >
+              Dashboard
+            </div>
+            <div
+              data-pencil-name="Active Bar"
+              class="box-border w-[2px] shrink-0 h-[14px] bg-[#0A84FF] rounded-[2px]"
+            ></div>
+          </div>
+          <div
+            data-pencil-name="Nav Klien"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="users"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M5.881 1.461q-.984 .137-1.735 .751-.747 .61-1.087 1.511-.22 .593-.22 1.241 0 .34 .05 .614 .054 .27 .17 .594 .187 .56 .568 1.029 .386 .465 .876 .772 .444 .274 .893 .394 .452 .116 .979 .116 .274 0 .44-.016 .17-.017 .427-.071 .731-.187 1.341-.676 .614-.494 .971-1.191 .237-.478 .324-1.071 .033-.17 .033-.494 0-.324-.033-.494-.12-.797-.564-1.461-.44-.664-1.138-1.087-.527-.324-1.191-.444-.187-.034-.552-.042-.365-.008-.552 .025zM11.152 1.531q-.17 .05-.307 .171-.137 .116-.187 .323-.05 .204 0 .391 .05 .186 .187 .307 .137 .116 .411 .22 .303 .099 .49 .211 .186 .108 .373 .316 .411 .406 .552 .934 .145 .527 .017 1.054-.125 .527-.507 .934-.381 .406-.946 .593-.236 .087-.348 .174-.108 .083-.196 .254-.066 .12-.066 .29 0 .166 .066 .286 .104 .237 .341 .357 .153 .071 .307 .063 .153-.013 .407-.096 .427-.137 .738-.332 .316-.195 .623-.519 .95-.95 1.038-2.245 .12-1.444-.851-2.582-.594-.713-1.548-1.037-.407-.137-.594-.067zM6.612 2.855q.493 .034 .95 .349 .461 .316 .706 .801 .249 .482 .224 1.071-.025 .585-.349 1.046-.187 .286-.461 .502-.269 .212-.56 .328-.236 .07-.349 .095-.107 .025-.398 .025-.291 0-.403-.025-.107-.025-.344-.095-.477-.17-.826-.569-.349-.398-.486-.892-.132-.56 .017-1.104 .154-.544 .552-.934 .403-.394 .963-.548 .104-.033 .299-.058 .195-.025 .261-.008zM3.756 9.961q-1.17 .17-2.005 1.004-.664 .664-.917 1.598-.087 .291-.104 .536-.016 .245-.016 .996v.934l.05 .137q.07 .116 .17 .22 .257 .236 .614 .178 .357-.058 .511-.382l.049-.12 .017-.967q.017-.751 .033-.938 .017-.187 .087-.424 .171-.46 .569-.826 .398-.365 .892-.502 .187-.05 .652-.066 .469-.017 2.017-.017 1.548 0 2.013 .017 .469 .016 .656 .066 .51 .137 .917 .523 .411 .382 .56 .872 .071 .203 .079 .394 .008 .187 .025 .901l.017 .967 .049 .12q.154 .324 .511 .382 .357 .058 .614-.178 .1-.104 .17-.22l.05-.137v-.934q0-.751-.016-.996-.017-.245-.104-.536-.1-.39-.287-.747-.323-.631-.896-1.096-.569-.469-1.245-.655l-.054-.017q-.203-.07-.357-.087-.187-.017-.681-.017l-1.955-.016q-2.498 0-2.685 .033zM13.294 10.032q-.291 .066-.444 .332-.15 .261-.067 .552 .071 .236 .258 .373 .083 .05 .34 .154 .303 .099 .49 .211 .186 .108 .394 .332 .407 .424 .544 .951 .033 .137 .041 .299 .008 .161 .025 .859l.017 .967 .049 .12q.154 .324 .511 .382 .357 .058 .614-.178 .1-.104 .17-.22l.05-.137 .017-.785q0-.78-.033-1.162-.034-.382-.154-.722-.17-.511-.519-.984-.348-.477-.788-.801-.378-.274-.847-.436-.465-.161-.668-.107z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Klien
+            </div>
+          </div>
+          <div
+            data-pencil-name="Nav Invoice"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="file-text"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M4.047 .73q-.714 .05-1.241 .544-.527 .494-.648 1.208-.033 .203-.033 6.018 0 5.815 .033 6.018 .121 .648 .569 1.125 .452 .473 1.1 .61 .132 .017 .813 .033h3.86 3.86q.681-.016 .813-.033 .648-.137 1.096-.61 .452-.477 .573-1.125 .033-.203 .033-4.615 0-4.412-.033-4.615-.104-.631-.494-1.121-.137-.17-1.515-1.548-1.087-1.071-1.345-1.299-.253-.233-.506-.353-.374-.187-.818-.237-.17-.033-3.025-.033-2.856 0-3.092 .033zM9.214 3.673v1.544l.05 .17q.103 .274 .299 .494 .195 .22 .431 .34 .17 .088 .274 .104 .154 .033 .494 .05h2.685v7.429q0 .527-.045 .631-.042 .1-.146 .212-.099 .108-.199 .162l-.12 .049h-8.874l-.12-.049q-.1-.054-.203-.162-.1-.112-.146-.212-.041-.104-.041-.851v-5.084-5.084q0-.747 .033-.83 .071-.154 .203-.283 .137-.128 .291-.161 .104-.017 2.602-.017h2.515zM11.899 3.69l1.258 1.257h-2.532v-1.257q0-1.258 0-1.274zM5.441 5.711q-.224 .07-.353 .257-.124 .187-.124 .407 0 .291 .22 .51 .104 .1 .187 .137 .087 .034 .307 .05 .153 0 .697 0 .544 0 .697 0 .22-.016 .303-.05 .087-.037 .191-.137 .22-.219 .22-.51 0-.291-.203-.494-.087-.083-.204-.153l-.103-.05h-.884q-.884 0-.951 .033zM5.491 8.517q-.17 .049-.324 .203-.203 .187-.211 .452-.009 .262 .153 .469 .162 .204 .432 .254 .12 .033 2.959 .033 2.839 0 2.959-.033 .287-.05 .449-.287 .161-.241 .112-.531-.017-.116-.063-.199-.041-.087-.137-.17-.091-.088-.191-.142l-.12-.049-2.959-.017q-2.976 0-3.059 .017zM5.557 11.339q-.357 .066-.518 .39-.158 .324-.009 .647 .054 .083 .146 .171 .095 .083 .195 .137l.12 .049h6.018l.12-.049q.1-.054 .191-.137 .096-.088 .137-.171 .046-.087 .063-.219 .049-.241-.063-.445-.108-.203-.344-.323l-.121-.05h-2.926q-2.905 0-3.009 0z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Invoice
+            </div>
+          </div>
+          <div
+            data-pencil-name="Nav Tugas"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="circle-check"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M8.127 .73q-1.412 .05-2.707 .615-1.29 .56-2.311 1.539-1.017 .976-1.631 2.25-.594 1.224-.731 2.619-.033 .236-.033 .747 0 .51 .033 .747 .137 1.395 .731 2.619 .801 1.702 2.303 2.839 1.507 1.137 3.341 1.461 .648 .12 1.378 .12 .917 0 1.739-.187 .826-.186 1.644-.577 1.531-.751 2.627-2.066 1.096-1.316 1.523-2.968 .357-1.357 .22-2.735-.137-1.378-.73-2.636-.714-1.461-1.968-2.531-1.249-1.071-2.81-1.548-1.224-.374-2.618-.308zM9.301 2.175q1.307 .17 2.42 .826 1.112 .655 1.896 1.71 1.005 1.34 1.225 3.092 .016 .203 .016 .697 0 .494-.016 .697-.17 1.411-.876 2.586-.705 1.17-1.863 1.971-.577 .407-1.275 .681-.697 .27-1.444 .374-.307 .049-.884 .049-.577 0-.884-.049-1.307-.187-2.378-.835-1.071-.647-1.855-1.685-1.005-1.34-1.225-3.092-.016-.203-.016-.697 0-.494 .016-.697 .17-1.362 .814-2.491 .647-1.128 1.739-1.929 .66-.494 1.465-.814 .809-.324 1.61-.394l.307-.033q.117-.017 .577 0 .461 .016 .631 .033zM10.455 6.392q-.083 .033-.154 .062-.066 .025-1.29 1.245l-1.208 1.208-.494-.49q-.324-.324-.44-.411-.154-.137-.241-.17-.083-.033-.236-.033-.154 0-.204 .016-.05 .017-.12 .05-.22 .12-.34 .324-.05 .104-.05 .307v.017q0 .17 .041 .257 .046 .083 .216 .27 .116 .137 .594 .614l.049 .05q.511 .51 .673 .664 .162 .149 .245 .187 .17 .083 .357 .066 .186-.017 .34-.12 .087-.067 1.565-1.544 1.054-1.055 1.274-1.291 .224-.241 .257-.328 .116-.336-.07-.635-.187-.299-.544-.315-.154-.017-.22 0z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Tugas
+            </div>
+          </div>
+          <div
+            data-pencil-name="Nav Dokumen"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="file-text"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M4.047 .73q-.714 .05-1.241 .544-.527 .494-.648 1.208-.033 .203-.033 6.018 0 5.815 .033 6.018 .121 .648 .569 1.125 .452 .473 1.1 .61 .132 .017 .813 .033h3.86 3.86q.681-.016 .813-.033 .648-.137 1.096-.61 .452-.477 .573-1.125 .033-.203 .033-4.615 0-4.412-.033-4.615-.104-.631-.494-1.121-.137-.17-1.515-1.548-1.087-1.071-1.345-1.299-.253-.233-.506-.353-.374-.187-.818-.237-.17-.033-3.025-.033-2.856 0-3.092 .033zM9.214 3.673v1.544l.05 .17q.103 .274 .299 .494 .195 .22 .431 .34 .17 .088 .274 .104 .154 .033 .494 .05h2.685v7.429q0 .527-.045 .631-.042 .1-.146 .212-.099 .108-.199 .162l-.12 .049h-8.874l-.12-.049q-.1-.054-.203-.162-.1-.112-.146-.212-.041-.104-.041-.851v-5.084-5.084q0-.747 .033-.83 .071-.154 .203-.283 .137-.128 .291-.161 .104-.017 2.602-.017h2.515zM11.899 3.69l1.258 1.257h-2.532v-1.257q0-1.258 0-1.274zM5.441 5.711q-.224 .07-.353 .257-.124 .187-.124 .407 0 .291 .22 .51 .104 .1 .187 .137 .087 .034 .307 .05 .153 0 .697 0 .544 0 .697 0 .22-.016 .303-.05 .087-.037 .191-.137 .22-.219 .22-.51 0-.291-.203-.494-.087-.083-.204-.153l-.103-.05h-.884q-.884 0-.951 .033zM5.491 8.517q-.17 .049-.324 .203-.203 .187-.211 .452-.009 .262 .153 .469 .162 .204 .432 .254 .12 .033 2.959 .033 2.839 0 2.959-.033 .287-.05 .449-.287 .161-.241 .112-.531-.017-.116-.063-.199-.041-.087-.137-.17-.091-.088-.191-.142l-.12-.049-2.959-.017q-2.976 0-3.059 .017zM5.557 11.339q-.357 .066-.518 .39-.158 .324-.009 .647 .054 .083 .146 .171 .095 .083 .195 .137l.12 .049h6.018l.12-.049q.1-.054 .191-.137 .096-.088 .137-.171 .046-.087 .063-.219 .049-.241-.063-.445-.108-.203-.344-.323l-.121-.05h-2.926q-2.905 0-3.009 0z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Dokumen
+            </div>
+          </div>
+          <div
+            data-pencil-name="Nav Kalender"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="calendar"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M5.557 .73q-.149 .017-.294 .121-.146 .099-.233 .236-.05 .104-.066 .249-.017 .142-.017 .432v.357l-1.614 .017q-.17 .016-.291 .033-.61 .17-1.037 .614-.424 .44-.544 1.071-.033 .116-.033 .983v9.708l.066 .187q.191 .631 .681 1.046 .494 .415 1.141 .486 .187 .033 5.184 .033 4.997 0 5.184-.033 .373-.034 .714-.204 .394-.187 .68-.535 .291-.349 .428-.793l.066-.187v-9.708q0-.867-.033-.983-.12-.631-.548-1.071-.423-.444-1.033-.614-.121-.017-.291-.033l-1.614-.017v-.357q0-.39-.042-.552-.041-.162-.178-.299-.17-.17-.436-.195-.261-.025-.457 .112-.195 .133-.265 .357-.033 .067-.042 .162-.008 .091-.008 .365v.407h-4.25v-.423q0-.291-.008-.374-.009-.087-.042-.153-.104-.258-.307-.374-.203-.12-.461-.071zM4.947 3.976q.017 .307 .025 .386 .008 .075 .042 .179 .07 .116 .17 .219 .257 .237 .614 .179 .357-.058 .511-.382 .033-.104 .041-.17 .008-.071 .025-.39v-.444h4.25v.444q.017 .319 .025 .39 .008 .066 .041 .17 .154 .324 .511 .382 .357 .058 .614-.179 .1-.103 .17-.219 .034-.104 .042-.179 .008-.079 .025-.386v-.423h1.598l.103 .05q.1 .053 .191 .149 .096 .091 .146 .195 .054 .1 .07 .34 .017 .237 .017 1.034v1.054h-11.356l.017-2.092q.016-.203 .033-.253 .12-.324 .428-.444 .066-.017 .203-.033h1.444zM14.161 11.048q0 2.296-.008 2.798-.008 .502-.025 .552-.12 .307-.428 .427l-.116 .05h-10.168l-.116-.05q-.187-.07-.324-.241l-.033-.033q-.054-.066-.071-.186-.033-.171-.033-.731l-.017-5.831h11.356z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Kalender
+            </div>
+          </div>
+          <div
+            data-pencil-name="Group Lainnya"
+            class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.9px] text-left [white-space:nowrap]"
+          >
+            LAINNYA
+          </div>
+          <div
+            data-pencil-name="Nav Laporan"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="trending-up"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M11.169 4.267q-.17 .049-.316 .186-.145 .137-.195 .307-.066 .237 .033 .478 .104 .236 .308 .357 .12 .05 .373 .066 .257 .017 1.224 .017h1.275l-4.3 4.3-1.581-1.561q-1.565-1.565-1.677-1.615-.108-.053-.262-.062-.153-.008-.265 .038-.108 .041-.457 .373-.349 .328-2.1 2.079-2.395 2.399-2.449 2.482-.099 .237-.058 .461 .042 .22 .195 .357 .187 .187 .44 .212 .258 .025 .461-.112 .087-.067 2.141-2.125l2.059-2.071 2.856 2.838q.307 .287 .427 .357 .083 .05 .22 .05h.1q.12 0 .24-.066 .154-.104 .577-.527l4.437-4.42 .017 2.718 .049 .12q.054 .1 .137 .195 .088 .092 .171 .137 .087 .042 .203 .059 .291 .049 .527-.113 .241-.161 .307-.448 .017-.137 0-2.328v-2.212l-.05-.121q-.12-.236-.357-.357l-.103-.049-2.262-.017q-2.258 0-2.345 .017z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Laporan
+            </div>
+          </div>
+          <div
+            data-pencil-name="Nav Pengaturan"
+            class="box-border w-full h-[37px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#00000000] rounded-[10px]"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 17 17"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="settings"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[17px] shrink-0 h-[17px] overflow-visible"
+            >
+              <path
+                d="M8.263 .73q-.037 .017-.186 .034-.395 .07-.776 .29-.382 .22-.619 .527-.241 .291-.353 .565-.108 .27-.191 .693-.037 .22-.087 .348-.05 .129-.162 .241-.107 .108-.253 .187-.145 .075-.299 .108-.236 .033-.593-.104-.241-.099-.411-.133-.166-.037-.44-.037-.34-.017-.544 .037-.664 .133-1.141 .586-.473 .452-.66 1.074-.187 .619-.016 1.262 .203 .747 .884 1.291 .22 .191 .319 .369 .104 .179 .104 .432 0 .253-.104 .432-.099 .178-.319 .369-.494 .39-.714 .847-.258 .51-.258 1.062 0 .552 .258 1.063 .236 .46 .643 .784 .411 .324 .901 .44 .73 .187 1.531-.137 .307-.116 .577-.075 .274 .042 .502 .258 .228 .211 .282 .602 .067 .456 .254 .834 .274 .56 .817 .909 .544 .348 1.171 .382 .751 .033 1.386-.366 .639-.398 .925-1.095 .104-.274 .154-.623 .054-.349 .203-.535 .154-.187 .357-.291 .378-.17 .835 0 .273 .12 .477 .166 .203 .042 .456 .042 .395 0 .752-.121 .527-.17 .917-.56 .56-.544 .676-1.291 .121-.751-.22-1.448-.22-.457-.697-.83-.236-.187-.34-.374-.1-.191-.1-.444 0-.253 .1-.432 .104-.178 .324-.369 .373-.286 .581-.627 .357-.527 .39-1.145 .033-.623-.249-1.183-.278-.56-.797-.909-.519-.349-1.112-.386-.308-.033-.582 .012-.269 .042-.593 .179-.253 .099-.432 .099-.178 0-.386-.099-.203-.104-.357-.291-.149-.186-.203-.535-.05-.349-.154-.623-.22-.527-.672-.909-.448-.381-1.025-.502-.104-.033-.386-.05-.278-.016-.345 0zM8.874 2.229q.186 .083 .323 .22 .137 .137 .187 .307 .033 .083 .066 .319 .137 .818 .681 1.362 .444 .46 1.071 .631 .154 .049 .245 .058 .095 .008 .353 .008 .303 0 .481-.033 .179-.033 .469-.154 .253-.104 .448-.104 .2 0 .419 .121 .1 .05 .229 .17 .128 .12 .178 .22 .104 .203 .104 .436 0 .228-.104 .431-.05 .121-.12 .2-.067 .074-.22 .191-.934 .751-.934 1.888 0 1.137 .934 1.888 .187 .154 .278 .283 .095 .124 .133 .294 .083 .374-.071 .681-.05 .1-.178 .228-.129 .129-.229 .179-.236 .104-.427 .104-.187 0-.469-.113-.278-.112-.49-.153-.211-.042-.502-.025-.51 .017-.917 .203-.56 .274-.909 .743-.349 .465-.453 1.096-.033 .253-.066 .336-.05 .17-.187 .307-.137 .137-.307 .22-.099 .054-.162 .063-.058 .008-.228 .008-.17 0-.232-.008-.058-.009-.141-.063-.374-.17-.511-.506-.033-.087-.066-.291-.071-.444-.208-.73-.22-.494-.627-.834-.406-.341-.917-.478-.153-.049-.249-.058-.091-.008-.349-.008-.303 0-.481 .033-.178 .033-.469 .154-.253 .104-.452 .104-.195 0-.415-.104-.1-.05-.229-.179-.128-.128-.178-.228-.154-.307-.071-.681 .038-.17 .129-.294 .095-.129 .282-.283 .731-.581 .901-1.465 .033-.149 .033-.423 0-.274-.033-.423-.17-.868-.884-1.465-.17-.117-.241-.191-.066-.079-.116-.2-.137-.286-.087-.576 .054-.291 .257-.511 .203-.22 .511-.274 .153-.017 .286 .004 .137 .017 .34 .1 .274 .104 .494 .145 .22 .042 .506 .025 .291-.017 .494-.058 .208-.046 .461-.179 .374-.186 .664-.477 .511-.527 .648-1.328 .033-.253 .066-.357 .05-.133 .178-.278 .129-.145 .254-.203 .128-.063 .22-.088 .095-.024 .249-.016 .153 .008 .211 .016 .063 .009 .162 .063zM8.06 5.711q-1.091 .187-1.751 1.004-.225 .27-.353 .544-.125 .274-.228 .631-.034 .133-.042 .236-.008 .1-.008 .374 0 .34 .033 .527 .033 .187 .137 .461 .203 .577 .643 1.021 .444 .44 1.021 .643 .274 .104 .461 .137 .187 .033 .527 .033 .34 0 .527-.033 .187-.033 .461-.137 .577-.203 1.017-.643 .444-.444 .647-1.021 .104-.274 .137-.461 .033-.187 .033-.527 0-.34-.033-.527-.033-.187-.137-.461-.253-.676-.809-1.154-.552-.477-1.266-.63-.17-.034-.519-.042-.348-.008-.498 .025zM8.857 7.122q.34 .087 .635 .386 .299 .295 .386 .635 .033 .154 .033 .357 0 .203-.033 .34-.087 .357-.369 .648-.278 .286-.652 .39-.137 .033-.357 .033-.22 0-.357-.033-.373-.104-.656-.39-.278-.291-.365-.648-.033-.137-.033-.34 0-.203 .033-.357 .071-.274 .274-.527 .203-.253 .494-.39 .423-.22 .967-.104z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+            <div
+              data-pencil-name="Label"
+              class="text-[13px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+            >
+              Pengaturan
+            </div>
+          </div>
+          <div
+            data-pencil-name="Spacer"
+            class="box-border w-full [flex:1_1_0] flex flex-col gap-0 justify-start items-start"
+          ></div>
+          <div
+            data-pencil-name="Plan Usage"
+            class="box-border w-full h-fit shrink-0 flex flex-col gap-[8px] p-[12px] justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-102.804deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px]"
+          >
+            <div
+              data-pencil-name="Plan Top"
+              class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-between items-center"
+            >
+              <div
+                data-pencil-name="Plan Label"
+                class="text-[11.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                Paket Tim
+              </div>
+              <div
+                data-pencil-name="Plan Count"
+                class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                8 / 20 pengguna
+              </div>
+            </div>
+            <div
+              data-pencil-name="Progress Track"
+              class="box-border w-full h-[4px] shrink-0 flex flex-row gap-0 justify-start items-start bg-[#FFFFFF14] rounded-[100px]"
+            >
+              <div
+                data-pencil-name="Progress Fill"
+                class="box-border w-[77px] shrink-0 h-[4px] bg-[#0A84FF] rounded-[100px]"
+              ></div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="Account"
+            class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[8px_2px_0px_2px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+          >
+            <div
+              data-pencil-name="Avatar"
+              class="box-border w-[30px] shrink-0 h-[30px] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF1F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-135deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px]"
+            >
+              <div
+                data-pencil-name="Initials"
+                class="text-[10.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                AR
+              </div>
+            </div>
+            <div
+              data-pencil-name="Account Text"
+              class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] justify-start items-start"
+            >
+              <div
+                data-pencil-name="Name"
+                class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                Andi Rahmat
+              </div>
+              <div
+                data-pencil-name="Role"
+                class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                Owner
+              </div>
+            </div>
+            <svg
+              data-pencil-name="More"
+              viewBox="0 0 15 15"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="ellipsis"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[15px] shrink-0 h-[15px] overflow-visible"
+            >
+              <path
+                d="M2.97 6.27q-.286 .014-.538 .194-.363 .241-.491 .64-.125 .396 .007 .795 .136 .396 .498 .652 .282 .194 .674 .194 .271 0 .473-.08 .201-.085 .402-.286 .205-.205 .286-.407 .084-.201 .084-.472 0-.271-.084-.472-.081-.202-.275-.4-.164-.164-.315-.238-.329-.164-.721-.12zM7.365 6.27q-.224 .014-.403 .106-.257 .121-.429 .337-.172 .216-.249 .472-.029 .121-.029 .315 0 .194 .029 .315 .092 .33 .33 .571 .241 .238 .571 .33 .121 .029 .315 .029 .194 0 .315-.029 .33-.092 .568-.33 .241-.241 .333-.571 .029-.121 .029-.315 0-.194-.029-.315-.077-.256-.249-.472-.172-.216-.429-.337-.282-.15-.673-.106zM11.73 6.27q-.421 .029-.751 .358-.179 .198-.264 .4-.08 .201-.08 .472 0 .271 .08 .48 .085 .208 .286 .406 .205 .194 .407 .279 .201 .08 .472 .08 .392 0 .674-.194 .362-.256 .494-.652 .136-.399 .007-.795-.124-.399-.494-.644-.366-.249-.831-.19z"
+                fill="#ebebf5"
+                fill-opacity="0.3608"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          data-pencil-name="Main"
+          class="box-border [flex:1_1_0] h-full flex flex-col gap-0 justify-start items-start"
+        >
+          <div
+            data-pencil-name="Top Bar"
+            class="box-border w-full h-[62px] shrink-0 flex flex-row gap-0 p-[0px_28px] justify-between items-center [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+          >
+            <div
+              data-pencil-name="Top Left"
+              class="box-border w-fit shrink-0 h-fit flex flex-row gap-[10px] justify-start items-center"
+            >
+              <div
+                data-pencil-name="Current Page"
+                class="text-[13px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                Dashboard
+              </div>
+              <div
+                data-pencil-name="Divider"
+                class="box-border w-[1px] shrink-0 h-[14px] bg-[#FFFFFF17]"
+              ></div>
+              <div
+                data-pencil-name="Context"
+                class="text-[13px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                Santosa Studio
+              </div>
+            </div>
+            <div
+              data-pencil-name="Top Right"
+              class="box-border w-fit shrink-0 h-fit flex flex-row gap-[10px] justify-start items-center"
+            >
+              <div
+                data-pencil-name="Search"
+                class="box-border w-[262px] shrink-0 h-[34px] flex flex-row gap-[8px] p-[0px_12px] justify-start items-center bg-[#FFFFFF0F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-97.394deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px]"
+              >
+                <svg
+                  data-pencil-name="Search Icon"
+                  viewBox="0 0 14 14"
+                  preserveAspectRatio="xMidYMid meet"
+                  data-icon-name="search"
+                  data-icon-set="lucide"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[14px] shrink-0 h-[14px] overflow-visible"
+                >
+                  <path
+                    d="M6.005 1.176q-.041 .013-.235 .027-.575 .072-1.163 .291-.587 .215-1.093 .55-.393 .267-.749 .612-.355 .342-.622 .704-.646 .923-.868 2.03-.058 .28-.079 .462-.02 .181-.02 .574 0 .434 .027 .68 .027 .243 .127 .595 .194 .755 .601 1.435 .407 .677 .967 1.183 .407 .362 .817 .601 .414 .24 .92 .435 1.063 .393 2.218 .293 1.155-.099 2.15-.659 .126-.069 .335-.209 .208-.14 .294-.212l.055-.054 1.107 1.107q1.121 1.104 1.203 1.155 .086 .048 .239 .048 .154 0 .236-.034 .086-.038 .181-.133 .099-.099 .134-.181 .037-.086 .037-.24 0-.153-.051-.235-.048-.086-1.152-1.207l-1.107-1.107 .054-.069q.059-.055 .199-.253 .823-1.23 .892-2.707 .072-1.476-.639-2.765-.534-.967-1.422-1.644-.889-.68-1.955-.933-.294-.068-.54-.096-.243-.031-.605-.044-.434 0-.493 0zM6.747 2.352q.379 .013 .793 .14 .414 .126 .79 .321 .741 .393 1.288 1.08 .547 .684 .756 1.497 .071 .28 .092 .499 .02 .215 .02 .509 0 .701-.194 1.303-.394 1.162-1.34 1.91-.944 .749-2.16 .875-.199 .014-.493 .007-.294-.007-.488-.034-.534-.085-1.039-.308-.503-.225-.937-.56-.14-.127-.352-.342-.209-.219-.332-.373-.574-.769-.741-1.695-.086-.434-.065-.909 .02-.475 .119-.896 .294-1.148 1.19-1.958 .895-.814 2.057-1.025 .182-.028 .421-.041 .239-.014 .348-.014z"
+                    fill="#ebebf5"
+                    fill-opacity="0.3608"
+                  />
+                </svg>
+                <div
+                  data-pencil-name="Placeholder"
+                  class="text-[12px]/[normal] box-border [flex:1_1_0] text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left"
+                >
+                  Cari klien, invoice, tugas…
+                </div>
+                <div
+                  data-pencil-name="Kbd"
+                  class="box-border w-fit shrink-0 h-fit flex flex-row gap-0 p-[2px_5px] justify-start items-start bg-[#FFFFFF14] rounded-[5px]"
+                >
+                  <div
+                    data-pencil-name="Kbd Label"
+                    class="text-[9.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                  >
+                    ⌘K
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="Notifications"
+                class="box-border w-[34px] shrink-0 h-[34px] flex flex-row gap-0 justify-center items-center bg-[#FFFFFF0F] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-135deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px] relative"
+              >
+                <svg
+                  data-pencil-name="Bell"
+                  viewBox="0 0 15 15"
+                  preserveAspectRatio="xMidYMid meet"
+                  data-icon-name="bell"
+                  data-icon-set="lucide"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[15px] shrink-0 h-[15px] overflow-visible relative [z-index:0]"
+                >
+                  <path
+                    d="M7.244 .645q-.674 .029-1.311 .27-.638 .239-1.161 .674-.678 .542-1.106 1.315-.425 .773-.517 1.626-.014 .179-.036 .751-.022 .567-.062 .93-.037 .359-.14 .732-.106 .465-.3 .843-.15 .329-.315 .556-.165 .224-.542 .627-.238 .271-.329 .413-.088 .143-.136 .337-.044 .15-.029 .348 .014 .194 .058 .33 .183 .494 .649 .718l.044 .029q.106 .062 .3 .077 .252 .014 1.124 .029h8.13q.872-.015 1.124-.029 .194-.015 .301-.077l.044-.029q.465-.224 .648-.718 .044-.136 .058-.33 .015-.198-.029-.348-.048-.194-.139-.344-.088-.15-.326-.406-.377-.403-.542-.627-.165-.227-.315-.556-.179-.359-.286-.747-.102-.392-.15-.78-.044-.392-.073-.978-.015-.78-.092-1.125-.223-1.157-1.003-2.039-.78-.887-1.89-1.264-.794-.252-1.651-.208zM7.98 1.919q.494 .077 .945 .304 .45 .223 .794 .597 .495 .494 .722 1.139 .102 .271 .139 .527 .04 .253 .055 .795 .014 .63 .073 1.087 .062 .458 .169 .909 .179 .732 .501 1.303 .322 .572 .908 1.202l.209 .208h-9.99l.209-.208q.586-.63 .908-1.202 .322-.571 .502-1.303 .106-.451 .164-.909 .063-.457 .085-1.087 .022-.63 .073-.938 .055-.307 .227-.681 .172-.377 .494-.736 .323-.363 .681-.586 .649-.392 1.429-.45 .088-.015 .333 0 .249 .014 .37 .029zM6.226 12.524q-.242 .092-.356 .301-.109 .208-.051 .45 .015 .092 .128 .264 .114 .172 .235 .293 .538 .538 1.318 .538 .78 0 1.318-.538 .121-.121 .235-.293 .113-.172 .128-.264 .059-.209-.04-.41-.096-.205-.29-.311-.091-.044-.271-.044-.12 0-.164 .014-.044 .015-.121 .044-.106 .063-.194 .169-.121 .165-.191 .223-.066 .059-.157 .106-.088 .044-.253 .044-.165 0-.256-.044-.088-.047-.158-.106-.066-.058-.187-.223-.164-.213-.465-.227-.15 0-.208 .014z"
+                    fill="#ebebf5"
+                    fill-opacity="0.651"
+                  />
+                </svg>
+                <div
+                  data-pencil-name="Unread"
+                  class="box-border w-[6px] h-[6px] absolute left-[21px] top-[9px] bg-[#FF453A] [border:1.5px_solid_#08080C] rounded-[50%] [z-index:1]"
+                ></div>
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="Content"
+            class="box-border w-full [flex:1_1_0] flex flex-col gap-[16px] p-[22px_28px] justify-start items-start"
+          >
+            <div
+              data-pencil-name="Page Header"
+              class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-between items-end"
+            >
+              <div
+                data-pencil-name="Header Text"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-[5px] justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Date"
+                  class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.9px] text-left [white-space:nowrap]"
+                >
+                  JUMAT · 28 NOVEMBER 2026
+                </div>
+                <div
+                  data-pencil-name="Greeting"
+                  class="text-[25px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold tracking-[-0.6px] text-left [white-space:nowrap]"
+                >
+                  Selamat pagi, Andi
+                </div>
+                <div
+                  data-pencil-name="Summary"
+                  class="text-[13px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                >
+                  3 invoice jatuh tempo minggu ini — Rp 12,4 jt perlu ditindaklanjuti.
+                </div>
+              </div>
+              <div
+                data-pencil-name="Header Actions"
+                class="box-border w-fit shrink-0 h-fit flex flex-row gap-[8px] justify-start items-center"
+              >
+                <div
+                  data-pencil-name="Period"
+                  class="box-border w-fit shrink-0 h-fit flex flex-row gap-[2px] p-[3px] justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-98.054deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px]"
+                >
+                  <div
+                    data-pencil-name="Period Bulan ini"
+                    class="box-border w-fit shrink-0 h-fit flex flex-row gap-0 p-[5px_10px] justify-center items-center bg-[#FFFFFF1C] rounded-[100px]"
+                  >
+                    <div
+                      data-pencil-name="Label"
+                      class="text-[11.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      Bulan ini
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Period Bulan lalu"
+                    class="box-border w-fit shrink-0 h-fit flex flex-row gap-0 p-[5px_10px] justify-center items-center bg-[#00000000] rounded-[100px]"
+                  >
+                    <div
+                      data-pencil-name="Label"
+                      class="text-[11.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                    >
+                      Bulan lalu
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Period Kuartal"
+                    class="box-border w-fit shrink-0 h-fit flex flex-row gap-0 p-[5px_10px] justify-center items-center bg-[#00000000] rounded-[100px]"
+                  >
+                    <div
+                      data-pencil-name="Label"
+                      class="text-[11.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                    >
+                      Kuartal
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Create Invoice"
+                  class="box-border w-fit shrink-0 h-[34px] [box-shadow:0px_5px_14px_#0A84FF52] flex flex-row gap-[6px] p-[0px_14px] justify-center items-center bg-[#0A84FF] rounded-[100px]"
+                >
+                  <svg
+                    data-pencil-name="Icon"
+                    viewBox="0 0 15 15"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="plus"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[15px] shrink-0 h-[15px] overflow-visible"
+                  >
+                    <path
+                      d="M7.394 2.52q-.103 .014-.187 .054-.081 .037-.165 .136-.08 .095-.121 .179-.036 .081-.036 .352v3.644h-3.93l-.091 .044q-.238 .121-.322 .362-.081 .238 .007 .465 .062 .103 .15 .194 .092 .088 .179 .129 .092 .036 .363 .036h3.644v3.644q0 .271 .036 .363 .041 .087 .129 .179 .091 .088 .201 .143 .114 .051 .249 .051 .136 0 .245-.051 .114-.055 .202-.143 .091-.092 .128-.179 .04-.092 .04-.363v-3.644h3.644q.271 0 .359-.036 .092-.041 .179-.129 .092-.091 .143-.201 .055-.114 .055-.249 0-.135-.044-.256-.106-.209-.315-.315l-.091-.044h-3.93v-3.629q0-.286-.029-.345-.077-.212-.271-.322-.194-.113-.421-.069z"
+                      fill="#ffffff"
+                    />
+                  </svg>
+                  <div
+                    data-pencil-name="Label"
+                    class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                  >
+                    Buat invoice
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-name="KPIs"
+              class="box-border w-full h-fit shrink-0 flex flex-row gap-[12px] justify-start items-start"
+            >
+              <div
+                data-pencil-name="KPI Klien aktif"
+                class="box-border [flex:1_1_0] h-fit flex flex-col gap-[7px] p-[14px] justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-109.983deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px]"
+              >
+                <div
+                  data-pencil-name="KPI Head"
+                  class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-between items-center"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="text-[11.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                  >
+                    Klien aktif
+                  </div>
+                  <svg
+                    data-pencil-name="Icon"
+                    viewBox="0 0 15 15"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="users"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[15px] shrink-0 h-[15px] overflow-visible"
+                  >
+                    <path
+                      d="M5.189 1.289q-.868 .121-1.531 .663-.659 .538-.959 1.333-.194 .524-.194 1.095 0 .3 .044 .542 .047 .238 .15 .524 .165 .494 .502 .908 .34 .41 .772 .681 .392 .242 .788 .348 .399 .102 .864 .102 .242 0 .388-.014 .15-.015 .377-.063 .645-.164 1.183-.596 .542-.436 .857-1.052 .209-.421 .286-.944 .029-.15 .029-.436 0-.286-.029-.436-.106-.703-.498-1.289-.388-.586-1.004-.959-.465-.286-1.051-.392-.164-.03-.487-.037-.322-.007-.487 .022zM9.84 1.351q-.15 .044-.271 .15-.121 .103-.165 .286-.044 .18 0 .344 .044 .165 .165 .271 .121 .103 .363 .194 .267 .088 .432 .187 .165 .095 .329 .279 .363 .358 .487 .823 .129 .466 .015 .931-.11 .465-.447 .824-.337 .359-.835 .523-.208 .077-.307 .154-.095 .073-.172 .224-.059 .106-.059 .256 0 .146 .059 .253 .091 .208 .3 .315 .135 .062 .271 .054 .135-.011 .359-.084 .377-.121 .652-.293 .278-.172 .549-.458 .839-.838 .916-1.981 .106-1.274-.751-2.278-.524-.629-1.366-.915-.359-.121-.524-.059zM5.834 2.52q.436 .029 .838 .307 .407 .278 .623 .707 .22 .425 .198 .945-.022 .516-.308 .923-.165 .252-.406 .443-.238 .186-.495 .289-.209 .062-.307 .084-.096 .022-.352 .022-.256 0-.355-.022-.095-.022-.304-.084-.421-.15-.729-.502-.308-.351-.428-.787-.118-.494 .014-.974 .136-.48 .487-.824 .356-.348 .85-.484 .091-.029 .264-.051 .172-.022 .23-.007zM3.314 8.789q-1.032 .15-1.769 .886-.586 .586-.809 1.41-.077 .257-.091 .473-.015 .216-.015 .879v.824l.044 .12q.062 .103 .15 .194 .227 .209 .542 .158 .315-.051 .45-.337l.044-.106 .015-.853q.015-.663 .029-.828 .015-.165 .077-.374 .15-.406 .502-.728 .351-.323 .787-.444 .165-.043 .575-.058 .414-.015 1.78-.015 1.366 0 1.776 .015 .414 .015 .579 .058 .45 .121 .809 .462 .363 .337 .494 .769 .063 .179 .07 .348 .007 .165 .022 .795l.015 .853 .044 .106q.135 .286 .45 .337 .315 .051 .542-.158 .088-.091 .15-.194l.044-.12v-.824q0-.663-.014-.879-.015-.216-.092-.473-.088-.344-.253-.659-.285-.557-.791-.967-.501-.414-1.098-.578l-.048-.015q-.179-.062-.315-.077-.165-.015-.601-.015l-1.724-.014q-2.205 0-2.37 .029zM11.73 8.851q-.257 .059-.392 .293-.132 .231-.059 .487 .063 .209 .227 .33 .074 .044 .301 .135 .267 .088 .432 .187 .165 .095 .348 .293 .359 .374 .479 .839 .03 .121 .037 .263 .007 .143 .022 .759l.015 .853 .044 .106q.135 .286 .45 .337 .315 .051 .542-.158 .088-.091 .15-.194l.044-.12 .015-.693q0-.688-.029-1.025-.03-.337-.136-.637-.15-.451-.458-.868-.307-.421-.696-.707-.333-.242-.747-.384-.41-.143-.589-.096z"
+                      fill="#ebebf5"
+                      fill-opacity="0.3608"
+                    />
+                  </svg>
+                </div>
+                <div
+                  data-pencil-name="Value"
+                  class="text-[25px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold tracking-[-0.7px] text-left [white-space:nowrap]"
+                >
+                  128
+                </div>
+                <div
+                  data-pencil-name="Note"
+                  class="box-border w-fit h-fit shrink-0 flex flex-row gap-[5px] justify-start items-center"
+                >
+                  <div
+                    data-pencil-name="Dot"
+                    class="box-border w-[5px] shrink-0 h-[5px] bg-[#30D158] rounded-[50%]"
+                  ></div>
+                  <div
+                    data-pencil-name="Note Text"
+                    class="text-[11px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                  >
+                    +6 bulan ini
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="KPI Belum dibayar"
+                class="box-border [flex:1_1_0] h-fit flex flex-col gap-[7px] p-[14px] justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-109.983deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px]"
+              >
+                <div
+                  data-pencil-name="KPI Head"
+                  class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-between items-center"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="text-[11.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                  >
+                    Belum dibayar
+                  </div>
+                  <svg
+                    data-pencil-name="Icon"
+                    viewBox="0 0 15 15"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="file-text"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[15px] shrink-0 h-[15px] overflow-visible"
+                  >
+                    <path
+                      d="M3.571 .645q-.63 .043-1.095 .479-.465 .436-.572 1.066-.029 .179-.029 5.31 0 5.131 .029 5.31 .107 .571 .502 .993 .399 .417 .97 .538 .118 .014 .718 .029h3.406 3.406q.6-.015 .718-.029 .571-.121 .966-.538 .4-.422 .506-.993 .029-.179 .029-4.072 0-3.893-.029-4.072-.092-.557-.436-.989-.121-.15-1.337-1.366-.959-.945-1.186-1.146-.224-.206-.447-.312-.33-.165-.721-.208-.151-.03-2.67-.03-2.52 0-2.728 .03zM8.13 3.241v1.362l.044 .15q.091 .242 .264 .436 .172 .194 .38 .3 .151 .077 .242 .092 .136 .029 .436 .044h2.369v6.555q0 .465-.04 .557-.037 .088-.128 .187-.088 .095-.176 .142l-.106 .044h-7.83l-.106-.044q-.088-.047-.179-.142-.088-.099-.129-.187-.036-.092-.036-.751v-4.486-4.486q0-.659 .029-.733 .062-.135 .18-.249 .12-.113 .256-.142 .091-.015 2.296-.015h2.219zM10.499 3.256l1.11 1.109h-2.234v-1.109q0-1.11 0-1.125zM4.801 5.039q-.198 .062-.311 .227-.11 .165-.11 .359 0 .256 .194 .45 .092 .088 .165 .121 .077 .03 .271 .044 .135 0 .615 0 .48 0 .615 0 .194-.014 .268-.044 .077-.033 .168-.121 .194-.194 .194-.45 0-.256-.179-.436-.077-.073-.18-.135l-.091-.044h-.78q-.78 0-.839 .029zM4.845 7.515q-.15 .044-.286 .179-.179 .165-.186 .399-.008 .231 .135 .414 .143 .18 .381 .223 .106 .03 2.611 .03 2.505 0 2.611-.03 .253-.043 .396-.252 .142-.213 .099-.469-.015-.103-.055-.176-.037-.077-.121-.15-.081-.077-.169-.124l-.106-.044-2.611-.015q-2.626 0-2.699 .015zM4.904 10.005q-.315 .058-.458 .344-.139 .286-.008 .571 .048 .074 .129 .151 .084 .073 .172 .12l.106 .044h5.31l.106-.044q.088-.047 .169-.12 .084-.077 .121-.151 .04-.076 .055-.194 .043-.212-.055-.392-.096-.179-.304-.285l-.107-.044h-2.581q-2.564 0-2.655 0z"
+                      fill="#ebebf5"
+                      fill-opacity="0.3608"
+                    />
+                  </svg>
+                </div>
+                <div
+                  data-pencil-name="Value"
+                  class="text-[25px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold tracking-[-0.7px] text-left [white-space:nowrap]"
+                >
+                  Rp 84,5 jt
+                </div>
+                <div
+                  data-pencil-name="Note"
+                  class="box-border w-fit h-fit shrink-0 flex flex-row gap-[5px] justify-start items-center"
+                >
+                  <div
+                    data-pencil-name="Dot"
+                    class="box-border w-[5px] shrink-0 h-[5px] bg-[#FF9F0A] rounded-[50%]"
+                  ></div>
+                  <div
+                    data-pencil-name="Note Text"
+                    class="text-[11px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                  >
+                    14 invoice terbuka
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="KPI Jatuh tempo"
+                class="box-border [flex:1_1_0] h-fit flex flex-col gap-[7px] p-[14px] justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-109.983deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px]"
+              >
+                <div
+                  data-pencil-name="KPI Head"
+                  class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-between items-center"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="text-[11.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                  >
+                    Jatuh tempo
+                  </div>
+                  <svg
+                    data-pencil-name="Icon"
+                    viewBox="0 0 15 15"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="alarm-clock"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[15px] shrink-0 h-[15px] overflow-visible"
+                  >
+                    <path
+                      d="M2.926 1.289q-.077 .015-.161 .077-.081 .059-1.055 1.033l-.077 .091q-.553 .553-.703 .703-.209 .227-.256 .319-.044 .088-.044 .223v.015q0 .256 .194 .45 .121 .121 .3 .158 .18 .037 .345-.022 .076-.029 .249-.187 .172-.157 .893-.879l.117-.121q.557-.553 .707-.717 .209-.227 .253-.315 .047-.092 .047-.213v-.029q0-.106-.007-.15-.007-.044-.037-.121-.047-.088-.146-.176-.095-.091-.194-.128-.095-.04-.224-.04-.128 0-.201 .029zM11.657 1.289q-.107 .048-.206 .139-.095 .088-.135 .172-.037 .081-.044 .125-.007 .044-.007 .15v.029q0 .121 .044 .213 .047 .088 .256 .315 .15 .164 .707 .717l.117 .121q.721 .722 .894 .879 .172 .158 .249 .187 .164 .059 .344 .022 .179-.037 .3-.158 .194-.194 .194-.45v-.015q0-.135-.044-.208-.047-.107-.256-.334-.165-.164-.736-.732l-.088-.092q-1.007-1.018-1.106-1.062-.095-.047-.245-.047-.151 0-.238 .029zM7.2 2.52q-.868 .029-1.681 .336-.81 .308-1.513 .865-.212 .164-.52 .479-.307 .315-.472 .524-.451 .615-.722 1.26-.267 .644-.373 1.41-.029 .212-.037 .685-.007 .472 .022 .695 .063 .466 .18 .872 .135 .465 .366 .945 .234 .48 .52 .853 .15 .213 .143 .22-.008 .007-.564 .545-.359 .345-.465 .466-.136 .15-.165 .227-.029 .073-.029 .23 0 .158 .044 .264 .106 .209 .337 .3 .234 .088 .457 .015 .063-.029 .15-.103 .092-.076 .334-.304l.794-.765 .151 .106q.867 .659 1.992 .945 .362 .092 .663 .121 .3 .029 .673 .029 .374 0 .553-.014 .766-.077 1.502-.359 .736-.286 1.318-.736l.136-.107 .586 .572q.391 .388 .501 .487 .114 .099 .191 .128 .223 .073 .454-.015 .234-.091 .34-.3 .044-.106 .044-.264 0-.157-.029-.23-.029-.077-.165-.227-.091-.107-.45-.466l-.571-.571 .15-.194q.329-.465 .593-1.04 .264-.579 .381-1.164 .198-1.019 .033-2.04-.227-1.352-1.066-2.476-.165-.209-.472-.524-.308-.315-.52-.479-1.648-1.308-3.794-1.201zM8.145 3.794q.721 .106 1.373 .45 .652 .345 1.153 .879 .506 .531 .802 1.187 .301 .652 .378 1.384 .029 .227 .014 .579-.014 .351-.044 .564-.241 1.391-1.23 2.384-1.037 1.032-2.567 1.245-.15 .029-.524 .029-.374 0-.524-.029-1.53-.213-2.567-1.245-.824-.824-1.124-1.952-.3-1.081-.029-2.175 .271-1.139 1.08-1.978 .553-.586 1.289-.938 .736-.355 1.545-.413 .136-.015 .48 0 .344 .014 .495 .029zM7.335 5.024q-.271 .092-.406 .33l-.044 .092v2.64q0 .194 .029 .271 .029 .073 .143 .201 .113 .129 .622 .63 .51 .502 .638 .623 .128 .121 .205 .15 .223 .073 .454-.015 .234-.091 .34-.3 .044-.106 .044-.256v-.015q0-.135-.022-.209-.022-.077-.157-.227-.106-.102-.45-.465l-.616-.615v-2.413l-.044-.092q-.106-.194-.3-.286-.092-.044-.242-.051-.15-.007-.194 .007z"
+                      fill="#ebebf5"
+                      fill-opacity="0.3608"
+                    />
+                  </svg>
+                </div>
+                <div
+                  data-pencil-name="Value"
+                  class="text-[25px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold tracking-[-0.7px] text-left [white-space:nowrap]"
+                >
+                  3 invoice
+                </div>
+                <div
+                  data-pencil-name="Note"
+                  class="box-border w-fit h-fit shrink-0 flex flex-row gap-[5px] justify-start items-center"
+                >
+                  <div
+                    data-pencil-name="Dot"
+                    class="box-border w-[5px] shrink-0 h-[5px] bg-[#FF453A] rounded-[50%]"
+                  ></div>
+                  <div
+                    data-pencil-name="Note Text"
+                    class="text-[11px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                  >
+                    Rp 12,4 jt
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="KPI Diterima bulan ini"
+                class="box-border [flex:1_1_0] h-fit flex flex-col gap-[7px] p-[14px] justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-109.983deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px]"
+              >
+                <div
+                  data-pencil-name="KPI Head"
+                  class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-between items-center"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="text-[11.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                  >
+                    Diterima bulan ini
+                  </div>
+                  <svg
+                    data-pencil-name="Icon"
+                    viewBox="0 0 15 15"
+                    preserveAspectRatio="xMidYMid meet"
+                    data-icon-name="trending-up"
+                    data-icon-set="lucide"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[15px] shrink-0 h-[15px] overflow-visible"
+                  >
+                    <path
+                      d="M9.855 3.765q-.15 .044-.279 .164-.128 .121-.172 .271-.058 .209 .03 .422 .091 .208 .271 .315 .106 .043 .329 .058 .227 .015 1.081 .015h1.124l-3.794 3.794-1.395-1.377q-1.381-1.381-1.48-1.425-.095-.047-.231-.055-.135-.007-.234 .033-.095 .037-.403 .33-.307 .289-1.853 1.835-2.113 2.116-2.161 2.189-.087 .209-.051 .407 .037 .194 .172 .315 .165 .165 .389 .187 .227 .022 .406-.099 .077-.059 1.89-1.875l1.816-1.828 2.52 2.505q.271 .253 .377 .315 .073 .044 .194 .044h.088q.106 0 .212-.058 .136-.092 .509-.465l3.915-3.901 .015 2.399 .044 .106q.047 .088 .121 .172 .076 .081 .15 .121 .077 .037 .179 .051 .256 .044 .465-.098 .213-.143 .271-.396 .015-.121 0-2.054v-1.952l-.044-.106q-.106-.209-.315-.315l-.091-.044-1.996-.015q-1.992 0-2.069 .015z"
+                      fill="#ebebf5"
+                      fill-opacity="0.3608"
+                    />
+                  </svg>
+                </div>
+                <div
+                  data-pencil-name="Value"
+                  class="text-[25px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold tracking-[-0.7px] text-left [white-space:nowrap]"
+                >
+                  Rp 52,1 jt
+                </div>
+                <div
+                  data-pencil-name="Note"
+                  class="box-border w-fit h-fit shrink-0 flex flex-row gap-[5px] justify-start items-center"
+                >
+                  <div
+                    data-pencil-name="Dot"
+                    class="box-border w-[5px] shrink-0 h-[5px] bg-[#30D158] rounded-[50%]"
+                  ></div>
+                  <div
+                    data-pencil-name="Note Text"
+                    class="text-[11px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                  >
+                    +18,2% dari Oktober
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-name="Columns"
+              class="box-border w-full [flex:1_1_0] flex flex-row gap-[16px] justify-start items-start"
+            >
+              <div
+                data-pencil-name="Left Column"
+                class="box-border [flex:1_1_0] h-full flex flex-col gap-[16px] justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Invoice Card"
+                  class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-111.675deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px] overflow-hidden"
+                >
+                  <div
+                    data-pencil-name="Card Head"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[12px_16px] justify-between items-center"
+                  >
+                    <div
+                      data-pencil-name="Head Left"
+                      class="box-border w-fit shrink-0 h-fit flex flex-row gap-[8px] justify-start items-center"
+                    >
+                      <div
+                        data-pencil-name="Title"
+                        class="text-[13px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Invoice terbaru
+                      </div>
+                      <div
+                        data-pencil-name="Open Count"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-0 p-[2px_7px] justify-start items-start bg-[#FFFFFF14] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Label"
+                          class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          14 terbuka
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="See All"
+                      class="box-border w-fit shrink-0 h-fit flex flex-row gap-[5px] p-[5px_9px] justify-start items-center bg-[#00000000] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-103.079deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[100px]"
+                    >
+                      <div
+                        data-pencil-name="Label"
+                        class="text-[11px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Lihat semua
+                      </div>
+                      <svg
+                        data-pencil-name="Icon"
+                        viewBox="0 0 12 12"
+                        preserveAspectRatio="xMidYMid meet"
+                        data-icon-name="arrow-up-right"
+                        data-icon-set="lucide"
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="box-border w-[12px] shrink-0 h-[12px] overflow-visible"
+                      >
+                        <path
+                          d="M3.384 3.012q-.12 .035-.223 .132-.102 .096-.138 .216-.046 .167 .024 .337 .073 .167 .217 .252 .073 .024 .167 .035 .146 .012 .565 .024h3.287l-2.1 2.1q-1.415 1.415-1.764 1.776-.346 .36-.372 .407-.094 .205-.012 .398 .085 .191 .276 .276 .193 .082 .398-.012 .047-.026 .407-.372 .361-.349 1.776-1.764l2.1-2.1v1.895q0 1.908 .024 1.981 .023 .155 .131 .252 .17 .167 .396 .149 .229-.017 .36-.211l.024-.023q.038-.047 .05-.155 .011-.132 .023-.589v-4.609l-.035-.082q-.024-.096-.109-.181-.084-.085-.181-.109l-.082-.035h-2.581q-2.567 0-2.628 .012z"
+                          fill="#ebebf5"
+                          fill-opacity="0.3608"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Table Head"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[12px] p-[6px_16px] justify-start items-center [border-width:1px_0px_1px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="TH KLIEN"
+                      class="box-border [flex:1_1_0] h-fit flex flex-row gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Label"
+                        class="text-[9.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.8px] text-left [white-space:nowrap]"
+                      >
+                        KLIEN
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="TH JATUH TEMPO"
+                      class="box-border w-[100px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Label"
+                        class="text-[9.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.8px] text-left [white-space:nowrap]"
+                      >
+                        JATUH TEMPO
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="TH JUMLAH"
+                      class="box-border w-[124px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Label"
+                        class="text-[9.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.8px] text-left [white-space:nowrap]"
+                      >
+                        JUMLAH
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="TH STATUS"
+                      class="box-border w-[96px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Label"
+                        class="text-[9.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.8px] text-left [white-space:nowrap]"
+                      >
+                        STATUS
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Row Nusantara Studio"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[12px] p-[9px_16px] justify-start items-center [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Client"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[2px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Client Name"
+                        class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Nusantara Studio
+                      </div>
+                      <div
+                        data-pencil-name="Invoice Meta"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        INV-2026-0148 · Agensi
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Due"
+                      class="box-border w-[100px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Due Text"
+                        class="text-[11.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        28 Nov
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Amount"
+                      class="box-border w-[124px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Amount Text"
+                        class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Rp 24.500.000
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Status Cell"
+                      class="box-border w-[96px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Status Lunas"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-[5px] p-[3px_8px] justify-start items-center bg-[#30D1581F] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Dot"
+                          class="box-border w-[5px] shrink-0 h-[5px] bg-[#30D158] rounded-[50%]"
+                        ></div>
+                        <div
+                          data-pencil-name="Label"
+                          class="text-[10.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          Lunas
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Row Karya Arsitek"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[12px] p-[9px_16px] justify-start items-center [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Client"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[2px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Client Name"
+                        class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Karya Arsitek
+                      </div>
+                      <div
+                        data-pencil-name="Invoice Meta"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        INV-2026-0147 · Konsultan
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Due"
+                      class="box-border w-[100px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Due Text"
+                        class="text-[11.5px]/[normal] box-border text-[#FF453A] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        28 Nov
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Amount"
+                      class="box-border w-[124px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Amount Text"
+                        class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Rp 12.400.000
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Status Cell"
+                      class="box-border w-[96px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Status Jatuh tempo"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-[5px] p-[3px_8px] justify-start items-center bg-[#FF453A1F] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Dot"
+                          class="box-border w-[5px] shrink-0 h-[5px] bg-[#FF453A] rounded-[50%]"
+                        ></div>
+                        <div
+                          data-pencil-name="Label"
+                          class="text-[10.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          Jatuh tempo
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Row Pasar Digital"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[12px] p-[9px_16px] justify-start items-center [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Client"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[2px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Client Name"
+                        class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Pasar Digital
+                      </div>
+                      <div
+                        data-pencil-name="Invoice Meta"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        INV-2026-0146 · Agensi
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Due"
+                      class="box-border w-[100px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Due Text"
+                        class="text-[11.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        30 Nov
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Amount"
+                      class="box-border w-[124px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Amount Text"
+                        class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Rp 8.750.000
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Status Cell"
+                      class="box-border w-[96px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Status Sebagian"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-[5px] p-[3px_8px] justify-start items-center bg-[#FFD60A1F] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Dot"
+                          class="box-border w-[5px] shrink-0 h-[5px] bg-[#FFD60A] rounded-[50%]"
+                        ></div>
+                        <div
+                          data-pencil-name="Label"
+                          class="text-[10.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          Sebagian
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Row Rumah Kopi"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[12px] p-[9px_16px] justify-start items-center [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Client"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[2px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Client Name"
+                        class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Rumah Kopi
+                      </div>
+                      <div
+                        data-pencil-name="Invoice Meta"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        INV-2026-0145 · F&amp;B
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Due"
+                      class="box-border w-[100px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Due Text"
+                        class="text-[11.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        2 Des
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Amount"
+                      class="box-border w-[124px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Amount Text"
+                        class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Rp 5.200.000
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Status Cell"
+                      class="box-border w-[96px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Status Terkirim"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-[5px] p-[3px_8px] justify-start items-center bg-[#FFFFFF12] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Dot"
+                          class="box-border w-[5px] shrink-0 h-[5px] bg-[#EBEBF55C] rounded-[50%]"
+                        ></div>
+                        <div
+                          data-pencil-name="Label"
+                          class="text-[10.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          Terkirim
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Row Studio Cahaya"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[12px] p-[9px_16px] justify-start items-center [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Client"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[2px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Client Name"
+                        class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Studio Cahaya
+                      </div>
+                      <div
+                        data-pencil-name="Invoice Meta"
+                        class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        INV-2026-0144 · Interior
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Due"
+                      class="box-border w-[100px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Due Text"
+                        class="text-[11.5px]/[normal] box-border text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        4 Des
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Amount"
+                      class="box-border w-[124px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Amount Text"
+                        class="text-[12.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Rp 31.000.000
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Status Cell"
+                      class="box-border w-[96px] shrink-0 h-fit flex flex-row gap-0 justify-end items-start"
+                    >
+                      <div
+                        data-pencil-name="Status Lunas"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-[5px] p-[3px_8px] justify-start items-center bg-[#30D1581F] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Dot"
+                          class="box-border w-[5px] shrink-0 h-[5px] bg-[#30D158] rounded-[50%]"
+                        ></div>
+                        <div
+                          data-pencil-name="Label"
+                          class="text-[10.5px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          Lunas
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Activity Card"
+                  class="box-border w-full [flex:1_1_0] flex flex-col gap-0 justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-108.962deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px] overflow-hidden"
+                >
+                  <div
+                    data-pencil-name="Card Head"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[12px_16px] justify-between items-center"
+                  >
+                    <div
+                      data-pencil-name="Title"
+                      class="text-[13px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      Aktivitas terbaru
+                    </div>
+                    <div
+                      data-pencil-name="Hint"
+                      class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                    >
+                      7 hari terakhir
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Act 2 jam lalu"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[10px] p-[11px_16px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Act Icon"
+                      class="box-border w-[24px] shrink-0 h-[24px] flex flex-row gap-0 p-[10px_16px] justify-center items-center bg-[#FFFFFF12] rounded-[100px]"
+                    >
+                      <div
+                        data-pencil-name="Dot"
+                        class="box-border w-[7px] shrink-0 h-[7px] bg-[#0A84FF] rounded-[50%]"
+                      ></div>
+                    </div>
+                    <div
+                      data-pencil-name="Act Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[2px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Act Text"
+                        class="text-[11.5px]/[normal] box-border w-full text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                      >
+                        Rina Prasetyo menandatangani INV-2026-0148
+                      </div>
+                      <div
+                        data-pencil-name="Act By"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        oleh klien · 2 jam lalu
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Act 5 jam lalu"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[10px] p-[11px_16px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Act Icon"
+                      class="box-border w-[24px] shrink-0 h-[24px] flex flex-row gap-0 p-[10px_16px] justify-center items-center bg-[#FFFFFF12] rounded-[100px]"
+                    >
+                      <div
+                        data-pencil-name="Dot"
+                        class="box-border w-[7px] shrink-0 h-[7px] bg-[#30D158] rounded-[50%]"
+                      ></div>
+                    </div>
+                    <div
+                      data-pencil-name="Act Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[2px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Act Text"
+                        class="text-[11.5px]/[normal] box-border w-full text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                      >
+                        Pembayaran Rp 5.200.000 dicatat untuk INV-2026-0145
+                      </div>
+                      <div
+                        data-pencil-name="Act By"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        oleh Sari · 5 jam lalu
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Act Kemarin"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[10px] p-[11px_16px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Act Icon"
+                      class="box-border w-[24px] shrink-0 h-[24px] flex flex-row gap-0 p-[10px_16px] justify-center items-center bg-[#FFFFFF12] rounded-[100px]"
+                    >
+                      <div
+                        data-pencil-name="Dot"
+                        class="box-border w-[7px] shrink-0 h-[7px] bg-[#EBEBF55C] rounded-[50%]"
+                      ></div>
+                    </div>
+                    <div
+                      data-pencil-name="Act Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[2px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Act Text"
+                        class="text-[11.5px]/[normal] box-border w-full text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                      >
+                        Tugas “Review desain kemasan” ditandai selesai
+                      </div>
+                      <div
+                        data-pencil-name="Act By"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        oleh Bagas · Kemarin
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Act Kemarin"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[10px] p-[11px_16px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Act Icon"
+                      class="box-border w-[24px] shrink-0 h-[24px] flex flex-row gap-0 p-[10px_16px] justify-center items-center bg-[#FFFFFF12] rounded-[100px]"
+                    >
+                      <div
+                        data-pencil-name="Dot"
+                        class="box-border w-[7px] shrink-0 h-[7px] bg-[#BF5AF2] rounded-[50%]"
+                      ></div>
+                    </div>
+                    <div
+                      data-pencil-name="Act Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[2px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Act Text"
+                        class="text-[11.5px]/[normal] box-border w-full text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                      >
+                        Klien baru Rumah Kopi ditambahkan
+                      </div>
+                      <div
+                        data-pencil-name="Act By"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        oleh Andi · Kemarin
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="Right Column"
+                class="box-border w-[340px] shrink-0 h-full flex flex-col gap-[16px] justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Tasks Card"
+                  class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-138.699deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px] overflow-hidden"
+                >
+                  <div
+                    data-pencil-name="Card Head"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[12px_14px] justify-between items-center"
+                  >
+                    <div
+                      data-pencil-name="Title"
+                      class="text-[13px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      Tugas saya
+                    </div>
+                    <div
+                      data-pencil-name="Chips"
+                      class="box-border w-fit shrink-0 h-fit flex flex-row gap-[2px] p-[2px] justify-start items-start bg-[#FFFFFF0F] rounded-[100px]"
+                    >
+                      <div
+                        data-pencil-name="Chip Hari ini"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-0 p-[3px_7px] justify-start items-start bg-[#FFFFFF1C] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Label"
+                          class="text-[10px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                        >
+                          Hari ini
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Chip Semua"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-0 p-[3px_7px] justify-start items-start bg-[#00000000] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Label"
+                          class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          Semua
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Task Kirim invoice termin 2"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[6px_14px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Check"
+                      class="box-border w-[15px] shrink-0 h-[15px] flex flex-row gap-0 justify-center items-center bg-[#00000000] [border:1px_solid_#FFFFFF3D] rounded-[4px]"
+                    ></div>
+                    <div
+                      data-pencil-name="Task Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] p-[6px_14px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Task Title"
+                        class="text-[12px]/[normal] box-border w-full text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                      >
+                        Kirim invoice termin 2
+                      </div>
+                      <div
+                        data-pencil-name="Task Client"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        Nusantara Studio
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Task Time"
+                      class="text-[10px]/[normal] box-border text-[#FF453A] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                    >
+                      12.00
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Task Review desain kemasan"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[6px_14px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Check"
+                      class="box-border w-[15px] shrink-0 h-[15px] flex flex-row gap-0 justify-center items-center bg-[#00000000] [border:1px_solid_#FFFFFF3D] rounded-[4px]"
+                    ></div>
+                    <div
+                      data-pencil-name="Task Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] p-[6px_14px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Task Title"
+                        class="text-[12px]/[normal] box-border w-full text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                      >
+                        Review desain kemasan
+                      </div>
+                      <div
+                        data-pencil-name="Task Client"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        Pasar Digital
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Task Time"
+                      class="text-[10px]/[normal] box-border text-[#FF9F0A] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                    >
+                      14.00
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Task Rapat kickoff proyek"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[6px_14px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Check"
+                      class="box-border w-[15px] shrink-0 h-[15px] flex flex-row gap-0 justify-center items-center bg-[#00000000] [border:1px_solid_#FFFFFF3D] rounded-[4px]"
+                    ></div>
+                    <div
+                      data-pencil-name="Task Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] p-[6px_14px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Task Title"
+                        class="text-[12px]/[normal] box-border w-full text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                      >
+                        Rapat kickoff proyek
+                      </div>
+                      <div
+                        data-pencil-name="Task Client"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        Karya Arsitek
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Task Time"
+                      class="text-[10px]/[normal] box-border text-[#FF9F0A] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                    >
+                      15.30
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Task BAST &amp; tanda tangan"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[6px_14px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Check"
+                      class="box-border w-[15px] shrink-0 h-[15px] flex flex-row gap-0 justify-center items-center bg-[#00000000] [border:1px_solid_#FFFFFF3D] rounded-[4px]"
+                    ></div>
+                    <div
+                      data-pencil-name="Task Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] p-[6px_14px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Task Title"
+                        class="text-[12px]/[normal] box-border w-full text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                      >
+                        BAST &amp; tanda tangan
+                      </div>
+                      <div
+                        data-pencil-name="Task Client"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        Rumah Kopi
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Task Time"
+                      class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                    >
+                      Besok
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Task Update harga katalog"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[6px_14px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Check"
+                      class="box-border w-[15px] shrink-0 h-[15px] flex flex-row gap-0 justify-center items-center bg-[#00000000] [border:1px_solid_#FFFFFF3D] rounded-[4px]"
+                    ></div>
+                    <div
+                      data-pencil-name="Task Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] p-[6px_14px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Task Title"
+                        class="text-[12px]/[normal] box-border w-full text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                      >
+                        Update harga katalog
+                      </div>
+                      <div
+                        data-pencil-name="Task Client"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        Internal
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Task Time"
+                      class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                    >
+                      Besok
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Task Moodboard kemasan"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[9px] p-[6px_14px] justify-start items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Check"
+                      class="box-border w-[15px] shrink-0 h-[15px] flex flex-row gap-0 justify-center items-center bg-[#30D158] rounded-[4px]"
+                    >
+                      <svg
+                        data-pencil-name="Check Icon"
+                        viewBox="0 0 10 10"
+                        preserveAspectRatio="xMidYMid meet"
+                        data-icon-name="check"
+                        data-icon-set="lucide"
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="box-border w-[10px] shrink-0 h-[10px] overflow-visible"
+                      >
+                        <path
+                          d="M8.201 2.109q-.052 .01-.093 .042-.039 .029-2.197 2.19l-2.161 2.148-.92-.92q-.921-.918-.987-.947-.063-.032-.158-.032-.096 0-.166 .027-.069 .024-.135 .08-.063 .054-.095 .122-.019 .052-.024 .081-.005 .029-.005 .1v.029q-.01 .081 .029 .142 .051 .078 .261 .288 .139 .151 .691 .701l1.07 1.059q.2 .191 .278 .242 .051 .039 .132 .029l.068 .01q.051 0 .1-.02 .061-.051 .23-.205 .171-.156 .571-.544l1.631-1.631q1.489-1.499 1.929-1.938 .439-.442 .461-.491 .029-.061 .029-.171 0-.071-.005-.1-.004-.029-.024-.081-.032-.058-.098-.117-.063-.061-.129-.085-.064-.027-.149-.027-.085 0-.134 .019z"
+                          fill="#08080c"
+                        />
+                      </svg>
+                    </div>
+                    <div
+                      data-pencil-name="Task Text"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-[1px] p-[6px_14px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Task Title"
+                        class="text-[12px]/[normal] box-border w-full text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                      >
+                        Moodboard kemasan
+                      </div>
+                      <div
+                        data-pencil-name="Task Client"
+                        class="text-[10px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                      >
+                        Pasar Digital
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Task Time"
+                      class="text-[10px]/[normal] box-border text-[#30D158] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                    >
+                      Selesai
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Tasks Footer"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[8px_14px] justify-between items-center [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#FFFFFF17]"
+                  >
+                    <div
+                      data-pencil-name="Remaining"
+                      class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                    >
+                      1 dari 6 selesai
+                    </div>
+                    <div
+                      data-pencil-name="All Tasks"
+                      class="text-[10.5px]/[normal] box-border text-[#0A84FF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      Semua tugas
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Invoice Status Card"
+                  class="box-border w-full [flex:1_1_0] flex flex-col gap-0 justify-start items-start bg-[#FFFFFF0A] [border-width:1px] [border-style:solid] [border-color:transparent] [border-image:linear-gradient(-119.326deg,_#FFFFFF57_14.645%,_#FFFFFF0F_39.393%,_#FFFFFF0F_60.607%,_#FFFFFF57_85.355%)_1] rounded-[18px] overflow-hidden"
+                >
+                  <div
+                    data-pencil-name="Card Head"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[12px_14px] justify-between items-center"
+                  >
+                    <div
+                      data-pencil-name="Title"
+                      class="text-[13px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                    >
+                      Status invoice
+                    </div>
+                    <div
+                      data-pencil-name="Total"
+                      class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                    >
+                      56 total
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Status Body"
+                    class="box-border w-full [flex:1_1_0] flex flex-col gap-[8px] p-[10px_14px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Stat Lunas"
+                      class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Stat Top"
+                        class="box-border w-full h-fit shrink-0 flex flex-row gap-[6px] justify-start items-center"
+                      >
+                        <div
+                          data-pencil-name="Dot"
+                          class="box-border w-[6px] shrink-0 h-[6px] bg-[#30D158] rounded-[50%]"
+                        ></div>
+                        <div
+                          data-pencil-name="Stat Label"
+                          class="text-[11.5px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                        >
+                          Lunas
+                        </div>
+                        <div
+                          data-pencil-name="Stat Count"
+                          class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                        >
+                          40 invoice
+                        </div>
+                        <div
+                          data-pencil-name="Stat Amount"
+                          class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                        >
+                          Rp 61,3 jt
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Track"
+                        class="box-border w-full h-[3px] shrink-0 flex flex-row gap-0 justify-start items-start bg-[#FFFFFF14] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Fill"
+                          class="box-border w-[237px] shrink-0 h-[3px] bg-[#30D158] rounded-[100px]"
+                        ></div>
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Stat Sebagian"
+                      class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Stat Top"
+                        class="box-border w-full h-fit shrink-0 flex flex-row gap-[6px] justify-start items-center"
+                      >
+                        <div
+                          data-pencil-name="Dot"
+                          class="box-border w-[6px] shrink-0 h-[6px] bg-[#FFD60A] rounded-[50%]"
+                        ></div>
+                        <div
+                          data-pencil-name="Stat Label"
+                          class="text-[11.5px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                        >
+                          Sebagian
+                        </div>
+                        <div
+                          data-pencil-name="Stat Count"
+                          class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                        >
+                          6 invoice
+                        </div>
+                        <div
+                          data-pencil-name="Stat Amount"
+                          class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                        >
+                          Rp 9,8 jt
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Track"
+                        class="box-border w-full h-[3px] shrink-0 flex flex-row gap-0 justify-start items-start bg-[#FFFFFF14] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Fill"
+                          class="box-border w-[34px] shrink-0 h-[3px] bg-[#FFD60A] rounded-[100px]"
+                        ></div>
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Stat Terkirim"
+                      class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Stat Top"
+                        class="box-border w-full h-fit shrink-0 flex flex-row gap-[6px] justify-start items-center"
+                      >
+                        <div
+                          data-pencil-name="Dot"
+                          class="box-border w-[6px] shrink-0 h-[6px] bg-[#EBEBF55C] rounded-[50%]"
+                        ></div>
+                        <div
+                          data-pencil-name="Stat Label"
+                          class="text-[11.5px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                        >
+                          Terkirim
+                        </div>
+                        <div
+                          data-pencil-name="Stat Count"
+                          class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                        >
+                          5 invoice
+                        </div>
+                        <div
+                          data-pencil-name="Stat Amount"
+                          class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                        >
+                          Rp 8,4 jt
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Track"
+                        class="box-border w-full h-[3px] shrink-0 flex flex-row gap-0 justify-start items-start bg-[#FFFFFF14] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Fill"
+                          class="box-border w-[28px] shrink-0 h-[3px] bg-[#8E8E93] rounded-[100px]"
+                        ></div>
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Stat Jatuh tempo"
+                      class="box-border w-full h-fit shrink-0 flex flex-col gap-[5px] justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Stat Top"
+                        class="box-border w-full h-fit shrink-0 flex flex-row gap-[6px] justify-start items-center"
+                      >
+                        <div
+                          data-pencil-name="Dot"
+                          class="box-border w-[6px] shrink-0 h-[6px] bg-[#FF453A] rounded-[50%]"
+                        ></div>
+                        <div
+                          data-pencil-name="Stat Label"
+                          class="text-[11.5px]/[normal] box-border [flex:1_1_0] text-[#EBEBF5A6] font-[Inter,system-ui,sans-serif] font-medium text-left"
+                        >
+                          Jatuh tempo
+                        </div>
+                        <div
+                          data-pencil-name="Stat Count"
+                          class="text-[10.5px]/[normal] box-border text-[#EBEBF55C] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                        >
+                          3 invoice
+                        </div>
+                        <div
+                          data-pencil-name="Stat Amount"
+                          class="text-[11px]/[normal] box-border text-[#FFFFFF] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                        >
+                          Rp 12,4 jt
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Track"
+                        class="box-border w-full h-[3px] shrink-0 flex flex-row gap-0 justify-start items-start bg-[#FFFFFF14] rounded-[100px]"
+                      >
+                        <div
+                          data-pencil-name="Fill"
+                          class="box-border w-[17px] shrink-0 h-[3px] bg-[#FF453A] rounded-[100px]"
+                        ></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  </body>
+</html>
