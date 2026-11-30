@@ -32,6 +32,9 @@ export type ClientMinAggregateOutputType = {
   phone: string | null
   address: string | null
   logoUrl: string | null
+  signatureUrl: string | null
+  signerName: string | null
+  signerTitle: string | null
   bank: string | null
   accountNumber: string | null
   accountName: string | null
@@ -53,6 +56,9 @@ export type ClientMaxAggregateOutputType = {
   phone: string | null
   address: string | null
   logoUrl: string | null
+  signatureUrl: string | null
+  signerName: string | null
+  signerTitle: string | null
   bank: string | null
   accountNumber: string | null
   accountName: string | null
@@ -74,6 +80,9 @@ export type ClientCountAggregateOutputType = {
   phone: number
   address: number
   logoUrl: number
+  signatureUrl: number
+  signerName: number
+  signerTitle: number
   bank: number
   accountNumber: number
   accountName: number
@@ -97,6 +106,9 @@ export type ClientMinAggregateInputType = {
   phone?: true
   address?: true
   logoUrl?: true
+  signatureUrl?: true
+  signerName?: true
+  signerTitle?: true
   bank?: true
   accountNumber?: true
   accountName?: true
@@ -118,6 +130,9 @@ export type ClientMaxAggregateInputType = {
   phone?: true
   address?: true
   logoUrl?: true
+  signatureUrl?: true
+  signerName?: true
+  signerTitle?: true
   bank?: true
   accountNumber?: true
   accountName?: true
@@ -139,6 +154,9 @@ export type ClientCountAggregateInputType = {
   phone?: true
   address?: true
   logoUrl?: true
+  signatureUrl?: true
+  signerName?: true
+  signerTitle?: true
   bank?: true
   accountNumber?: true
   accountName?: true
@@ -233,6 +251,9 @@ export type ClientGroupByOutputType = {
   phone: string | null
   address: string | null
   logoUrl: string | null
+  signatureUrl: string | null
+  signerName: string | null
+  signerTitle: string | null
   bank: string | null
   accountNumber: string | null
   accountName: string | null
@@ -275,6 +296,9 @@ export type ClientWhereInput = {
   phone?: Prisma.StringNullableFilter<"Client"> | string | null
   address?: Prisma.StringNullableFilter<"Client"> | string | null
   logoUrl?: Prisma.StringNullableFilter<"Client"> | string | null
+  signatureUrl?: Prisma.StringNullableFilter<"Client"> | string | null
+  signerName?: Prisma.StringNullableFilter<"Client"> | string | null
+  signerTitle?: Prisma.StringNullableFilter<"Client"> | string | null
   bank?: Prisma.StringNullableFilter<"Client"> | string | null
   accountNumber?: Prisma.StringNullableFilter<"Client"> | string | null
   accountName?: Prisma.StringNullableFilter<"Client"> | string | null
@@ -307,6 +331,9 @@ export type ClientOrderByWithRelationInput = {
   phone?: Prisma.SortOrderInput | Prisma.SortOrder
   address?: Prisma.SortOrderInput | Prisma.SortOrder
   logoUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  signatureUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  signerName?: Prisma.SortOrderInput | Prisma.SortOrder
+  signerTitle?: Prisma.SortOrderInput | Prisma.SortOrder
   bank?: Prisma.SortOrderInput | Prisma.SortOrder
   accountNumber?: Prisma.SortOrderInput | Prisma.SortOrder
   accountName?: Prisma.SortOrderInput | Prisma.SortOrder
@@ -342,6 +369,9 @@ export type ClientWhereUniqueInput = Prisma.AtLeast<{
   phone?: Prisma.StringNullableFilter<"Client"> | string | null
   address?: Prisma.StringNullableFilter<"Client"> | string | null
   logoUrl?: Prisma.StringNullableFilter<"Client"> | string | null
+  signatureUrl?: Prisma.StringNullableFilter<"Client"> | string | null
+  signerName?: Prisma.StringNullableFilter<"Client"> | string | null
+  signerTitle?: Prisma.StringNullableFilter<"Client"> | string | null
   bank?: Prisma.StringNullableFilter<"Client"> | string | null
   accountNumber?: Prisma.StringNullableFilter<"Client"> | string | null
   accountName?: Prisma.StringNullableFilter<"Client"> | string | null
@@ -374,6 +404,9 @@ export type ClientOrderByWithAggregationInput = {
   phone?: Prisma.SortOrderInput | Prisma.SortOrder
   address?: Prisma.SortOrderInput | Prisma.SortOrder
   logoUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  signatureUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  signerName?: Prisma.SortOrderInput | Prisma.SortOrder
+  signerTitle?: Prisma.SortOrderInput | Prisma.SortOrder
   bank?: Prisma.SortOrderInput | Prisma.SortOrder
   accountNumber?: Prisma.SortOrderInput | Prisma.SortOrder
   accountName?: Prisma.SortOrderInput | Prisma.SortOrder
@@ -401,6 +434,9 @@ export type ClientScalarWhereWithAggregatesInput = {
   phone?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
   address?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
   logoUrl?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
+  signatureUrl?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
+  signerName?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
+  signerTitle?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
   bank?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
   accountNumber?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
   accountName?: Prisma.StringNullableWithAggregatesFilter<"Client"> | string | null
@@ -422,6 +458,9 @@ export type ClientCreateInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -454,6 +493,9 @@ export type ClientUncheckedCreateInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -486,6 +528,9 @@ export type ClientUpdateInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -518,6 +563,9 @@ export type ClientUncheckedUpdateInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -550,6 +598,9 @@ export type ClientCreateManyInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -571,6 +622,9 @@ export type ClientUpdateManyMutationInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -592,6 +646,9 @@ export type ClientUncheckedUpdateManyInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -623,6 +680,9 @@ export type ClientCountOrderByAggregateInput = {
   phone?: Prisma.SortOrder
   address?: Prisma.SortOrder
   logoUrl?: Prisma.SortOrder
+  signatureUrl?: Prisma.SortOrder
+  signerName?: Prisma.SortOrder
+  signerTitle?: Prisma.SortOrder
   bank?: Prisma.SortOrder
   accountNumber?: Prisma.SortOrder
   accountName?: Prisma.SortOrder
@@ -644,6 +704,9 @@ export type ClientMaxOrderByAggregateInput = {
   phone?: Prisma.SortOrder
   address?: Prisma.SortOrder
   logoUrl?: Prisma.SortOrder
+  signatureUrl?: Prisma.SortOrder
+  signerName?: Prisma.SortOrder
+  signerTitle?: Prisma.SortOrder
   bank?: Prisma.SortOrder
   accountNumber?: Prisma.SortOrder
   accountName?: Prisma.SortOrder
@@ -665,6 +728,9 @@ export type ClientMinOrderByAggregateInput = {
   phone?: Prisma.SortOrder
   address?: Prisma.SortOrder
   logoUrl?: Prisma.SortOrder
+  signatureUrl?: Prisma.SortOrder
+  signerName?: Prisma.SortOrder
+  signerTitle?: Prisma.SortOrder
   bank?: Prisma.SortOrder
   accountNumber?: Prisma.SortOrder
   accountName?: Prisma.SortOrder
@@ -848,6 +914,9 @@ export type ClientCreateWithoutUsersInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -879,6 +948,9 @@ export type ClientUncheckedCreateWithoutUsersInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -926,6 +998,9 @@ export type ClientUpdateWithoutUsersInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -957,6 +1032,9 @@ export type ClientUncheckedUpdateWithoutUsersInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -988,6 +1066,9 @@ export type ClientCreateWithoutUserDataInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1019,6 +1100,9 @@ export type ClientUncheckedCreateWithoutUserDataInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1066,6 +1150,9 @@ export type ClientUpdateWithoutUserDataInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1097,6 +1184,9 @@ export type ClientUncheckedUpdateWithoutUserDataInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1128,6 +1218,9 @@ export type ClientCreateWithoutRolesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1159,6 +1252,9 @@ export type ClientUncheckedCreateWithoutRolesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1206,6 +1302,9 @@ export type ClientUpdateWithoutRolesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1237,6 +1336,9 @@ export type ClientUncheckedUpdateWithoutRolesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1268,6 +1370,9 @@ export type ClientCreateWithoutBranchesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1299,6 +1404,9 @@ export type ClientUncheckedCreateWithoutBranchesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1346,6 +1454,9 @@ export type ClientUpdateWithoutBranchesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1377,6 +1488,9 @@ export type ClientUncheckedUpdateWithoutBranchesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1408,6 +1522,9 @@ export type ClientCreateWithoutAnnouncementsInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1439,6 +1556,9 @@ export type ClientUncheckedCreateWithoutAnnouncementsInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1486,6 +1606,9 @@ export type ClientUpdateWithoutAnnouncementsInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1517,6 +1640,9 @@ export type ClientUncheckedUpdateWithoutAnnouncementsInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1548,6 +1674,9 @@ export type ClientCreateWithoutCustomersInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1579,6 +1708,9 @@ export type ClientUncheckedCreateWithoutCustomersInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1626,6 +1758,9 @@ export type ClientUpdateWithoutCustomersInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1657,6 +1792,9 @@ export type ClientUncheckedUpdateWithoutCustomersInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1688,6 +1826,9 @@ export type ClientCreateWithoutInvoicesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1719,6 +1860,9 @@ export type ClientUncheckedCreateWithoutInvoicesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1766,6 +1910,9 @@ export type ClientUpdateWithoutInvoicesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1797,6 +1944,9 @@ export type ClientUncheckedUpdateWithoutInvoicesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1828,6 +1978,9 @@ export type ClientCreateWithoutTasksInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1859,6 +2012,9 @@ export type ClientUncheckedCreateWithoutTasksInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1906,6 +2062,9 @@ export type ClientUpdateWithoutTasksInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1937,6 +2096,9 @@ export type ClientUncheckedUpdateWithoutTasksInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -1968,6 +2130,9 @@ export type ClientCreateWithoutDocumentsInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -1999,6 +2164,9 @@ export type ClientUncheckedCreateWithoutDocumentsInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -2046,6 +2214,9 @@ export type ClientUpdateWithoutDocumentsInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -2077,6 +2248,9 @@ export type ClientUncheckedUpdateWithoutDocumentsInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -2108,6 +2282,9 @@ export type ClientCreateWithoutInvitesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -2139,6 +2316,9 @@ export type ClientUncheckedCreateWithoutInvitesInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -2186,6 +2366,9 @@ export type ClientUpdateWithoutInvitesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -2217,6 +2400,9 @@ export type ClientUncheckedUpdateWithoutInvitesInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -2248,6 +2434,9 @@ export type ClientCreateWithoutLogsInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -2279,6 +2468,9 @@ export type ClientUncheckedCreateWithoutLogsInput = {
   phone?: string | null
   address?: string | null
   logoUrl?: string | null
+  signatureUrl?: string | null
+  signerName?: string | null
+  signerTitle?: string | null
   bank?: string | null
   accountNumber?: string | null
   accountName?: string | null
@@ -2326,6 +2518,9 @@ export type ClientUpdateWithoutLogsInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -2357,6 +2552,9 @@ export type ClientUncheckedUpdateWithoutLogsInput = {
   phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   logoUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signatureUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  signerTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bank?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountNumber?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   accountName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -2509,6 +2707,9 @@ export type ClientSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs =
   phone?: boolean
   address?: boolean
   logoUrl?: boolean
+  signatureUrl?: boolean
+  signerName?: boolean
+  signerTitle?: boolean
   bank?: boolean
   accountNumber?: boolean
   accountName?: boolean
@@ -2542,6 +2743,9 @@ export type ClientSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extens
   phone?: boolean
   address?: boolean
   logoUrl?: boolean
+  signatureUrl?: boolean
+  signerName?: boolean
+  signerTitle?: boolean
   bank?: boolean
   accountNumber?: boolean
   accountName?: boolean
@@ -2563,6 +2767,9 @@ export type ClientSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extens
   phone?: boolean
   address?: boolean
   logoUrl?: boolean
+  signatureUrl?: boolean
+  signerName?: boolean
+  signerTitle?: boolean
   bank?: boolean
   accountNumber?: boolean
   accountName?: boolean
@@ -2584,6 +2791,9 @@ export type ClientSelectScalar = {
   phone?: boolean
   address?: boolean
   logoUrl?: boolean
+  signatureUrl?: boolean
+  signerName?: boolean
+  signerTitle?: boolean
   bank?: boolean
   accountNumber?: boolean
   accountName?: boolean
@@ -2597,7 +2807,7 @@ export type ClientSelectScalar = {
   updatedAt?: boolean
 }
 
-export type ClientOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "slug" | "email" | "phone" | "address" | "logoUrl" | "bank" | "accountNumber" | "accountName" | "branch" | "invoiceColor" | "invoicePrefix" | "taxDefault" | "paymentTerm" | "isActive" | "createdAt" | "updatedAt", ExtArgs["result"]["client"]>
+export type ClientOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "slug" | "email" | "phone" | "address" | "logoUrl" | "signatureUrl" | "signerName" | "signerTitle" | "bank" | "accountNumber" | "accountName" | "branch" | "invoiceColor" | "invoicePrefix" | "taxDefault" | "paymentTerm" | "isActive" | "createdAt" | "updatedAt", ExtArgs["result"]["client"]>
 export type ClientInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   users?: boolean | Prisma.Client$usersArgs<ExtArgs>
   userData?: boolean | Prisma.Client$userDataArgs<ExtArgs>
@@ -2638,6 +2848,9 @@ export type $ClientPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs
     phone: string | null
     address: string | null
     logoUrl: string | null
+    signatureUrl: string | null
+    signerName: string | null
+    signerTitle: string | null
     bank: string | null
     accountNumber: string | null
     accountName: string | null
@@ -3090,6 +3303,9 @@ export interface ClientFieldRefs {
   readonly phone: Prisma.FieldRef<"Client", 'String'>
   readonly address: Prisma.FieldRef<"Client", 'String'>
   readonly logoUrl: Prisma.FieldRef<"Client", 'String'>
+  readonly signatureUrl: Prisma.FieldRef<"Client", 'String'>
+  readonly signerName: Prisma.FieldRef<"Client", 'String'>
+  readonly signerTitle: Prisma.FieldRef<"Client", 'String'>
   readonly bank: Prisma.FieldRef<"Client", 'String'>
   readonly accountNumber: Prisma.FieldRef<"Client", 'String'>
   readonly accountName: Prisma.FieldRef<"Client", 'String'>

@@ -35,7 +35,19 @@ export default async function PublicInvoicePage({
     getCustomerDetail(found.workspaceId, invoice.clientId),
     prisma.client.findUnique({
       where: { id: found.workspaceId },
-      select: { name: true, email: true, phone: true, address: true },
+select: {
+          name: true,
+          email: true,
+          phone: true,
+          address: true,
+          logoUrl: true,
+          signatureUrl: true,
+          signerName: true,
+          signerTitle: true,
+          bank: true,
+          accountNumber: true,
+          accountName: true,
+        },
     }),
   ]);
 

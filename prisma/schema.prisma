@@ -249,6 +249,9 @@ model Client {
   phone         String?
   address       String?
   logoUrl       String?
+  signatureUrl  String?
+  signerName    String?
+  signerTitle   String?
   bank          String?
   accountNumber String?
   accountName   String?

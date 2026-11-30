@@ -30,7 +30,19 @@ export default async function InvoicePrintPage({
     getCustomerDetail(workspace.clientId, invoice.clientId),
     prisma.client.findUnique({
       where: { id: workspace.clientId },
-      select: { name: true, email: true, phone: true, address: true },
+select: {
+          name: true,
+          email: true,
+          phone: true,
+          address: true,
+          logoUrl: true,
+          signatureUrl: true,
+          signerName: true,
+          signerTitle: true,
+          bank: true,
+          accountNumber: true,
+          accountName: true,
+        },
     }),
   ]);
 

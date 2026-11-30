@@ -1,6 +1,6 @@
 import { describe, expect, it } from "bun:test";
 
-import { invoiceStatusAfterPayment, itemsTotal } from "@/lib/crm/payments";
+import { invoiceStatusAfterPayment, invoiceTotals, itemsTotal } from "@/lib/crm/payments";
 import { canChangeInvoiceStatus, invoiceMoveHint } from "@/lib/crm/invoiceStatus";
 import { formatDate, formatInitials, nextInvoiceNumber } from "@/lib/crm/format";
 
@@ -76,5 +76,20 @@ describe("invoice status moves", () => {
     expect(invoiceMoveHint("Terkirim", "Lunas")).toContain("pembayaran");
     expect(invoiceMoveHint("Draft", "Jatuh tempo")).toContain("otomatis");
     expect(invoiceMoveHint("Draft", "Terkirim")).toBeNull();
+  });
+});
+
+describe("invoiceTotals", () => {
+  it("separates the PPN line from the subtotal", () => {
+    expect(
+      invoiceTotals([
+        { description: "Langganan", qty: 8, price: 550_000 },
+        { description: "PPN 11%", qty: 1, price: 484_000 },
+      ]),
+    ).toEqual({ subtotal: 4_400_000, tax: 484_000, taxLabel: "PPN 11%", total: 4_884_000 });
+  });
+
+  it("returns zeroes for malformed payloads", () => {
+    expect(invoiceTotals(null)).toEqual({ subtotal: 0, tax: 0, taxLabel: "", total: 0 });
   });
 });

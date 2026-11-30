@@ -2,6 +2,7 @@ import { redirect } from "next/navigation";
 
 import { BankForm } from "@/components/crm/bankForm";
 import { LogoForm } from "@/components/crm/logoForm";
+import { SignatureForm } from "@/components/crm/signatureForm";
 import { WorkspaceForm } from "@/components/crm/workspaceForm";
 import { SegTabs } from "@/components/crm/tabs";
 import {
@@ -69,6 +70,19 @@ export default async function OfficeProfilePage() {
                 defaults={{
                   logoUrl: settings?.logoUrl ?? null,
                   invoiceColor: accent,
+                }}
+              />
+            </PanelBody>
+          </Panel>
+
+          <Panel>
+            <PanelHead title="Tanda tangan invoice" hint="blok Dibuat Oleh" />
+            <PanelBody>
+              <SignatureForm
+                defaults={{
+                  signatureUrl: settings?.signatureUrl ?? null,
+                  signerName: settings?.signerName ?? "",
+                  signerTitle: settings?.signerTitle ?? "",
                 }}
               />
             </PanelBody>

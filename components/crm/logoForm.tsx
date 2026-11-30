@@ -7,15 +7,7 @@ import { toast } from "sonner";
 
 import { FieldLabel, btnPrimary } from "@/components/crm/primitives";
 import { crmRequest } from "@/lib/crm/client";
-
-function fileToDataUrl(file: File): Promise<string> {
-  const { promise, resolve, reject } = Promise.withResolvers<string>();
-  const reader = new FileReader();
-  reader.onloadend = () => resolve(reader.result as string);
-  reader.onerror = reject;
-  reader.readAsDataURL(file);
-  return promise;
-}
+import { fileToDataUrl } from "@/lib/crm/file";
 
 /**
  * Logo + invoice accent color. The logo is stored as a data URL on the
